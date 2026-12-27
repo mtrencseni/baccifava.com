@@ -24,7 +24,7 @@ BAN = ['ban', 'ben', 'ben', 'ban', 'ben', 'ben', 'ban', 'ben', 'ban', 'ben']  # 
 # ---- head, paths, language ----
 rep('<html lang="en">', '<html lang="hu">')
 rep('<title>I build events for humans | Médea Baccifava</title>',
-    '<title>Eseményeket építek embereknek | Médea Baccifava</title>')
+    '<title>Embereknek építek eseményeket | Médea Baccifava</title>')
 rep('content="Médea Baccifava’s photo essay on building a family of tech conferences in Budapest, from MLOC.JS and RAMP at Prezi in 2013 to Craft and Compass."',
     'content="Médea Baccifava fotóesszéje arról, hogyan építettünk fel egy tech konferenciacsaládot Budapesten, a Prezinél 2013-ban indult MLOC.JS-től és RAMP-tól a Craftig és a Compassig."')
 rep('<div class="lang" role="group" aria-label="Language"><a href="hu/" hreflang="hu" lang="hu" title="Magyar">HU</a><a href="./" hreflang="en" aria-current="true" title="English">EN</a></div>',
@@ -55,7 +55,7 @@ rep('<p class="label">Budapest, Hungary <span>/</span> 2013–2027</p>',
     '<p class="label">Budapest <span>/</span> 2013–2027</p>')
 rep('<p class="cta-title" id="cta-title">I want to meet you!</p>', '<p class="cta-title" id="cta-title">Találkozzunk!</p>')
 rep('<small>Budapest</small>', '<small>Budapest</small>')
-rep('<h1 id="title">I build<br>events for<br><span>humans<svg', '<h1 id="title">Eseményeket<br>építek<br><span>embereknek<svg')
+rep('<h1 id="title">I build<br>events for<br><span>humans<svg', '<h1 id="title">Embereknek<br>építek<br><span>eseményeket<svg')
 rep('<p class="dek">Hi, I’m Médea. I helped organize our first JavaScript conference in Budapest in 2013. Come meet the people who built CraftHub with me.</p>',
     '<p class="dek">Szia, Médea vagyok. 2013-ban segítettem megszervezni az első budapesti JavaScript-konferenciánkat. Gyere, ismerd meg azokat, akikkel együtt építettük fel a CraftHubot.</p>')
 rep('aria-label="About Médea Baccifava, co-founder of CraftHub"', 'aria-label="Bemutatkozás: Médea Baccifava, a CraftHub társalapítója"')
