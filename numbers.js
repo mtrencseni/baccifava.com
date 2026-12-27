@@ -65,6 +65,34 @@ const subjects = {
   'AI / ML': [0, 0, 0, 1, 9, 8, 28, 1, 26, 19, 21, 16, 32, 97],
 };
 
+// Visible strings for the English (default) and Hungarian pages.
+const strings = {
+  en: {
+    programs: year => `${year} programs`,
+    edition: 'Edition', speakers: 'Speakers', talks: 'Talks', workshops: 'Workshops',
+    february: 'Feb.', online: 'Online',
+    chapter: year => `Read the ${year} chapter`,
+    speakersByYear: 'Speaker appearances by year', talksByYear: 'Talks by year',
+    topicsTable: (from, to) => `Sessions by topic, ${from} to ${to}`,
+    topic: 'Topic', topics: {}
+  },
+  hu: {
+    programs: year => `${year} programjai`,
+    edition: 'Alkalom', speakers: 'Előadók', talks: 'Előadások', workshops: 'Workshopok',
+    february: 'febr.', online: 'online',
+    // Suffix by last digit: 2013-as, 2014-es, 2015-ös, 2016-os, 2020-as ...
+    chapter: year => `Tovább a ${year}-${['as', 'es', 'es', 'as', 'es', 'ös', 'os', 'es', 'as', 'es'][year % 10]} fejezethez`,
+    speakersByYear: 'Előadói fellépések évenként', talksByYear: 'Előadások évenként',
+    topicsTable: (from, to) => `Programpontok témánként, ${from}–${to}`,
+    topic: 'Téma',
+    topics: {
+      'Backend / scaling': 'Backend / skálázás', 'Leadership': 'Vezetés',
+      'Architecture': 'Architektúra', 'Data': 'Adat', 'Product': 'Termék'
+    }
+  }
+};
+const text = document.documentElement.lang === 'hu' ? strings.hu : strings.en;
+
 const colors = {
   Craft: '#2f7fc4', Compass: '#28609a', Stretch: '#3fa7a0', Amuse: '#b57bc8',
   Crunch: '#9dcaeb', Impact: '#e2b24a', Reinforce: '#6c7fd1',
@@ -84,21 +112,21 @@ const annualRows = calendar.map(year => {
   details.id = 'program-' + year;
   details.innerHTML = `
     <summary><span>${year}</span><svg viewBox="0 0 180 1" preserveAspectRatio="none" aria-hidden="true"></svg><b></b></summary>
-    <table aria-label="${year} programs">
-      <thead><tr><th scope="col">Edition</th><th scope="col">Speakers</th><th scope="col">Talks</th><th scope="col">Workshops</th></tr></thead>
+    <table aria-label="${text.programs(year)}">
+      <thead><tr><th scope="col">${text.edition}</th><th scope="col">${text.speakers}</th><th scope="col">${text.talks}</th><th scope="col">${text.workshops}</th></tr></thead>
       <tbody>${entries.map(([name,edition,speakers,talks,workshops]) => {
-        const label = year === 2020 ? (edition === '2020' ? 'Feb.' : 'Online') : '';
+        const label = year === 2020 ? (edition === '2020' ? text.february : text.online) : '';
         return `<tr><th scope="row">${key(name)}${name} ${label}</th><td>${speakers}</td><td>${talks}</td><td>${workshops}</td></tr>`;
       }).join('')}</tbody>
     </table>
-    <a class="return" href="#y${year}"><svg class="icon up" aria-hidden="true"><use href="#arrow"/></svg>Read the ${year} chapter</a>`;
+    <a class="return" href="#y${year}"><svg class="icon up" aria-hidden="true"><use href="#arrow"/></svg>${text.chapter(year)}</a>`;
   find('#stacks').append(details);
   return { entries, details };
 });
 
 function drawPrograms(metric) {
   const showSpeakers = metric === 'speakers';
-  find('#program .chart-label').textContent = showSpeakers ? 'Speaker appearances by year' : 'Talks by year';
+  find('#program .chart-label').textContent = showSpeakers ? text.speakersByYear : text.talksByYear;
   all('.switch button').forEach(button => button.setAttribute('aria-pressed', button.dataset.metric === metric));
   for (const {entries, details} of annualRows) {
     let total = 0;
@@ -142,10 +170,10 @@ function drawTopics() {
         const level = [1, 5, 10, 15, 20, 25, 30, 50].filter(limit => count >= limit).length;
         return `<td class="tone-${level}">${count}</td>`;
       }).join('');
-      return `<tr><th scope="row">${name}</th>${cells}</tr>`;
+      return `<tr><th scope="row">${text.topics[name] || name}</th>${cells}</tr>`;
     }).join('');
-    tables.push(`<table aria-label="Sessions by topic, ${range[0]} to ${range.at(-1)}">
-      <thead><tr><th scope="col">Topic</th>${heading}</tr></thead><tbody>${rows}</tbody></table>`);
+    tables.push(`<table aria-label="${text.topicsTable(range[0], range.at(-1))}">
+      <thead><tr><th scope="col">${text.topic}</th>${heading}</tr></thead><tbody>${rows}</tbody></table>`);
   }
   find('#topics').innerHTML = tables.join('');
 }

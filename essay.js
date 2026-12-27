@@ -9,6 +9,7 @@ const photos = all('figure');
 const thumbnails = find('.thumbnails');
 let currentYear = 0;
 let currentPhoto = 0;
+const enlarge = document.documentElement.lang === 'hu' ? 'Fotó nagyítása: ' : 'Enlarge photo: ';
 
 // Keep the active year visible within the narrow, scrollable ruler.
 function followStory() {
@@ -72,7 +73,7 @@ photos.forEach((figure, index) => {
   original.style.maxWidth = original.getAttribute('width') + 'px';
   original.style.maxHeight = original.getAttribute('height') + 'px';
   const zoom = document.createElement('button');
-  zoom.setAttribute('aria-label', 'Enlarge photo: ' + original.alt);
+  zoom.setAttribute('aria-label', enlarge + original.alt);
   const thumb = document.createElement('button');
   thumb.append(original.cloneNode(), caption(figure));
   thumbnails.append(thumb);

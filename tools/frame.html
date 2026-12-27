@@ -1,0 +1,4 @@
+<!doctype html><meta charset="utf-8"><title>frame</title>
+<!-- Phone-width preview: frame.html?p=hu/&w=390&h=844 loads /<p> in a same-origin iframe of that size. -->
+<body style="margin:0;background:#888"><iframe id="f" style="border:0;background:#fff"></iframe>
+<script>const q=new URLSearchParams(location.search);f.style.width=(q.get('w')||390)+'px';f.style.height=(q.get('h')||844)+'px';f.src='/'+(q.get('p')||'');</script>

@@ -642,3 +642,15 @@ dialog:not(#viewer) .circle { border-color: #aaa }
 .co summary { cursor: pointer; color: var(--strong); font: 500 13px var(--mono) }
 .co details ul { margin-top: 8px }
 .names-head { margin-top: clamp(48px, 6vw, 110px); margin-bottom: 1.5em }
+/* 2013: no photos survive, so the first year is a short typographic list */
+.first-year { align-self: center; border-top: 2px solid var(--orange); padding-top: 18px }
+.first-year ol { list-style: none; padding: 0; margin: 14px 0 0; display: grid; gap: 22px }
+.first-year li { display: grid; grid-template-columns: 7.5em minmax(0,1fr); column-gap: 1em }
+.first-year b { font: 500 13px/1.9 var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--muted-c); grid-row: span 2 }
+.first-year strong { font-size: clamp(28px, 2.6vw, 48px); letter-spacing: -.05em; line-height: 1 }
+.first-year span { color: var(--muted-c); margin-top: 4px }
+.chapter .first-year { border-left: 0; padding-left: 0; font-style: normal; color: inherit }
+.chapter .first-year strong { color: var(--black) }
+/* chapters without a dated photo: text only */
+.opening.solo { grid-template-columns: minmax(0, 1fr) }
+.opening.solo > div { max-width: 44em }

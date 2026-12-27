@@ -1,0 +1,5 @@
+- `mb-1.svg`, **Didone ligature**: a high-contrast serif M and B with hairline serifs; the thick right stem of the M is also the spine of the B.
+- `mb-2.svg`, **One line weight**: a rounded monoline m and B; the second arch of the m runs straight on as the top of the B, and all curves share one radius.
+- `mb-3.svg`, **M inside B**: a solid, heavy B with the M cut out of it as negative space.
+- `mb-4.svg`, **Stencil**: five solid pieces (two bars, a triangle, two half-rounds) separated by equal gaps; the triangle makes the M, the half-rounds make the B.
+- `mb-5.svg`, **Stacked block**: an extra-wide M set on top of an extra-wide B of the same width and height, together forming a square.
