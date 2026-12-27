@@ -783,3 +783,45 @@ dialog:not(#viewer) .circle { border-color: #aaa }
 .first-year strong { display: flex; align-items: center; gap: .35em }
 .first-year .mini-av { width: 1em; height: 1em; border-width: 2px }
 .chapter .first-year strong img.mini-av { width: clamp(30px, 2.4vw, 44px); height: clamp(30px, 2.4vw, 44px); min-width: 0; max-width: none; aspect-ratio: 1; border-radius: 50%; margin: 0 }
+/* Polaroid + "I want to meet you!" card pinned top right of the cover */
+.print-wrap { position: absolute; z-index: 2; top: clamp(22px, 3.2vw, 56px); right: var(--edge); width: min(15vw, max(13vw, 23svh), 284px) }
+.print-wrap .print { position: static; width: 100% }
+.cta { position: relative; margin: -6px -10px 0 8px; padding: 1.4em 1em .9em; background: #fbe6ee; color: #14303f;
+  transform: rotate(-3deg); box-shadow: 0 10px 26px #03060c55; font-size: clamp(11px, .72vw, 14px); display: grid; gap: .45em }
+.cta::before { content: ""; position: absolute; top: -9px; left: 50%; width: 64px; height: 18px; transform: translateX(-50%) rotate(2deg);
+  background: rgba(212, 250, 250, .85); box-shadow: 0 1px 2px rgba(0,0,0,.15) }
+.cta-title { margin: 0 0 .1em; font: 600 2.05em/1 Caveat, "Segoe Script", "Bradley Hand", cursive; color: #d94f7f }
+.cta a { display: flex; align-items: center; gap: .55em; color: #14303f; text-decoration: none; line-height: 1.25; min-height: 28px }
+.cta a:hover span { text-decoration: underline; text-underline-offset: .2em }
+.cta svg { width: 1.15em; height: 1.15em; flex: none; fill: none; stroke: #d94f7f; stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round }
+.cta small { color: #6b4a58; font-size: .85em }
+@media (max-width: 800px) { .print-wrap { width: 20vw } .print-wrap .print { width: 100% } .cta { font-size: 11px } }
+@media (max-width: 600px) {
+  .print-wrap { width: clamp(104px, min(29vw, 16svh), 142px); top: 14px; right: 16px }
+  .cta { margin: -4px -6px 0 4px; padding: 1.1em .6em .5em; font-size: 9px }
+  .cta a:not(:first-of-type) { display: none }   /* phones: email only, the card stays small */
+  .cta a span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+}
+@media (max-width: 600px) {
+  .cta { grid-auto-flow: column; justify-content: start; align-items: center; gap: .4em; padding: .7em .5em .45em; margin-top: -2px }
+  .cta-title { font-size: 1.7em; margin: 0 }
+  .cta a span { display: none }
+  .cta a { min-height: 0 }
+}
+.stat-ic { display: block; width: 1.5em; height: 1.5em; margin-bottom: .45em; fill: none; stroke: var(--orange); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round }
+@media (max-width: 600px) { .totals div:first-child .stat-ic { margin-left: auto } }
+/* audience chart: logos in a fixed-width slot so the years line up */
+.attendance .conf-logo { width: 6em; height: 1.35em; flex: none; -webkit-mask-position: left center; mask-position: left center }
+.attendance a span { gap: .8em }
+/* conference logos in the "On the program" legend */
+.legend .lg-logo { display: inline-block; height: 1.15em; width: 6.2em; vertical-align: middle; -webkit-mask: var(--m) left center / contain no-repeat; mask: var(--m) left center / contain no-repeat }
+.lg-craft { --m: url(shared/logos/craft-logo.png); width: 3.4em !important; height: 1.4em !important }
+.lg-compass { --m: url(shared/logos/compass-logo.svg); height: 1.5em !important }
+.lg-stretch { --m: url(shared/logos/stretch-logo.svg) }
+.lg-amuse { --m: url(shared/logos/amuse-logo.png) }
+.lg-crunch { --m: url(shared/logos/crunch-logo.svg) }
+.lg-impact { --m: url(shared/logos/impact-logo-black.png) }
+.lg-reinforce { --m: url(shared/logos/reinforce-logo.png) }
+@media (max-width: 600px) { .cover { padding-top: 205px } }
+.attendance a { grid-template-columns: 10.6em minmax(0,1fr) 6.2em }
+@media (max-width: 600px) { .attendance a { grid-template-columns: 9.4em minmax(0,1fr) 5.6em } .attendance .conf-logo { width: 5.2em } }

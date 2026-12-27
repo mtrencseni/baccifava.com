@@ -116,7 +116,10 @@ const brands = Object.keys(colors);
 const calendar = [...new Set(programs.map(row => Number(row[1].slice(0, 4))))].sort((a, b) => b - a);
 for (const name in subjects) subjects[name].reverse();
 const key = name => `<i style="background:${colors[name]}" aria-hidden="true"></i>`;
-find('.legend').innerHTML = brands.map(name => `<span>${key(name)}${name}</span>`).join('');
+const logoed = ['Craft', 'Compass', 'Stretch', 'Amuse', 'Crunch', 'Impact', 'Reinforce'];
+find('.legend').innerHTML = brands.map(name => logoed.includes(name)
+  ? `<span>${key(name)}<i class="lg-logo lg-${name.toLowerCase()}" style="background:${colors[name]}" role="img" aria-label="${name}"></i></span>`
+  : `<span>${key(name)}${name}</span>`).join('');
 
 const annualRows = calendar.map(year => {
   const entries = programs.filter(row => row[1].startsWith(year))
@@ -154,6 +157,8 @@ function drawPrograms(metric) {
 }
 all('.switch button').forEach(button => button.addEventListener('click', () => drawPrograms(button.dataset.metric)));
 drawPrograms('speakers');
+// Open the most recent year by default so readers notice the rows expand.
+if (annualRows[0] && !location.hash) annualRows[0].details.open = true;
 
 // Open the linked year before the browser scrolls to it, including on deep links.
 function revealProgram(hash) {
