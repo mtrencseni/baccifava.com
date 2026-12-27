@@ -23,8 +23,8 @@ BAN = ['ban', 'ben', 'ben', 'ban', 'ben', 'ben', 'ban', 'ben', 'ban', 'ben']  # 
 
 # ---- head, paths, language ----
 rep('<html lang="en">', '<html lang="hu">')
-rep('<title>How we built CraftHub | Médea Baccifava</title>',
-    '<title>Így építettük a CraftHubot | Médea Baccifava</title>')
+rep('<title>I build events for humans | Médea Baccifava</title>',
+    '<title>Eseményeket építek embereknek | Médea Baccifava</title>')
 rep('content="Médea Baccifava’s photo essay on building a family of tech conferences in Budapest, from MLOC.JS and RAMP at Prezi in 2013 to Craft and Compass."',
     'content="Médea Baccifava fotóesszéje arról, hogyan építettünk fel egy tech konferenciacsaládot Budapesten, a Prezinél 2013-ban indult MLOC.JS-től és RAMP-tól a Craftig és a Compassig."')
 rep('<div class="lang" role="group" aria-label="Language"><a href="hu/" hreflang="hu" lang="hu" title="Magyar">HU</a><a href="./" hreflang="en" aria-current="true" title="English">EN</a></div>',
@@ -53,7 +53,7 @@ rep('alt="A view across the audience toward the brightly lit Craft stage"',
     'alt="Kilátás a közönség fölött a ragyogóan kivilágított Craft-színpad felé"', 2)
 rep('<p class="label">Budapest, Hungary <span>/</span> 2013–2027</p>',
     '<p class="label">Budapest <span>/</span> 2013–2027</p>')
-rep('<h1 id="title">How we built<br><span>CraftHub<svg', '<h1 id="title">Így építettük<br>a <span>CraftHubot<svg')
+rep('<h1 id="title">I build<br><span>events for humans<svg', '<h1 id="title">Eseményeket építek<br><span>embereknek<svg')
 rep('<p class="dek">Hi, I’m Médea. I helped organize our first JavaScript conference in Budapest in 2013. Come meet the people who built CraftHub with me.</p>',
     '<p class="dek">Szia, Médea vagyok. 2013-ban segítettem megszervezni az első budapesti JavaScript-konferenciánkat. Gyere, ismerd meg azokat, akikkel együtt építettük fel a CraftHubot.</p>')
 rep('aria-label="About Médea Baccifava, co-founder of CraftHub"', 'aria-label="Bemutatkozás: Médea Baccifava, a CraftHub társalapítója"')

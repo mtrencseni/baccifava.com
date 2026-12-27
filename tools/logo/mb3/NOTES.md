@@ -1,0 +1,8 @@
+- `original.svg` — Aldina reference with the M baseline at 121 and the B baseline at 191, a 70-unit step.
+- `original.png` — Reference rendered at 1000 × 1000 pixels, black on white.
+- `drop-25.svg` — Raised the B by 17.5 units along the shared stem, leaving a 52.5-unit step.
+- `drop-25.png` — 25% reduction rendered at 1000 × 1000 pixels, black on white.
+- `drop-50.svg` — Raised the B by 35 units along the shared stem, leaving a 35-unit step.
+- `drop-50.png` — 50% reduction rendered at 1000 × 1000 pixels, black on white.
+- `drop-75.svg` — Raised the B by 52.5 units to meet the curve under the M’s upper serif, leaving a 17.5-unit step.
+- `drop-75.png` — 75% reduction rendered at 1000 × 1000 pixels, black on white.
