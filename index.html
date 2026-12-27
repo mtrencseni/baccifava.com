@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f2">
+  <title>How we built CraftHub | Médea Baccifava</title>
+  <meta name="description" content="Médea Baccifava’s photo essay on building a family of tech conferences in Budapest, from MLOC.JS and RAMP at Prezi in 2013 to Craft and Compass.">
+  <link rel="preload" as="image" href="shared/photos/craft-2023-01.jpg" fetchpriority="high">
+  <link rel="preload" as="image" href="shared/medea/medea-portrait-crafthub-02.jpg">
+  <link rel="stylesheet" href="style.css">
+  <script src="essay.js" defer></script>
+  <script src="numbers.js" defer></script>
+</head>
+<body id="top">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="star" viewBox="0 0 40 40">
+      <path d="M20 0v40M0 20h40M10 2.68l20 34.64M2.68 10l34.64 20M2.68 30l34.64-20M10 37.32L30 2.68" stroke="currentColor" stroke-width="5.6"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M2.5 12h18m-8-8 8 8-8 8"/></symbol>
+    <symbol id="grid" viewBox="0 0 20 20"><path stroke="none" fill="currentColor" d="M1 1h7.5v7.5H1zM11.5 1H19v7.5h-7.5zM1 11.5h7.5V19H1zM11.5 11.5H19V19h-7.5z"/></symbol>
+    <symbol id="list" viewBox="0 0 24 24"><path stroke-width="2" d="M2 5h3m-3 7h3m-3 7h3M8 5h14M8 12h14M8 19h14"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m4 4 16 16M20 4 4 20"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+  </svg>
+  <a class="skip" href="#y2013">Skip to the story</a>
+  <header class="masthead">
+    <a class="name" href="#top"><svg class="icon star" aria-hidden="true"><use href="#star"/></svg> Médea Baccifava</a>
+    <nav aria-label="Main">
+      <a href="#numbers">By the numbers</a>
+      <a href="#speakers">Speakers</a>
+      <a class="story-link" href="#y2013">The story</a>
+      <button data-open="about">About</button>
+      <button class="index-link" data-open="gallery"><svg class="icon grid" aria-hidden="true"><use href="#grid"/></svg> <span class="long">Photo index</span><span class="short">Photos</span></button>
+      <button class="menu" data-open="overview" aria-label="Open navigation and timeline"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M1 5h22M1 12h22M1 19h22"/></svg></button>
+    </nav>
+  </header>
+  <main>
+    <section class="cover" aria-labelledby="title">
+      <div class="backdrop"><img fetchpriority="high" src="shared/photos/craft-2023-01.jpg" width="2048" height="1365" alt="A view across the audience toward the brightly lit Craft stage"></div>
+      <div class="intro">
+        <p class="label">Budapest, Hungary <span>/</span> 2013–2027</p>
+        <h1 id="title">How we built<br><span>CraftHub<svg class="ink" viewBox="0 0 540 34" preserveAspectRatio="none" aria-hidden="true">
+          <path fill="currentColor" d="M3 24Q93 10 202 6C308 1 415 -1 521 14L537 18 510 16 525 19 467 15C381 11 252 13 154 20Q62 26 9 33L0 30 9 28 1 28Z"/>
+        </svg></span></h1>
+        <p class="dek">Hi, I’m Médea. I helped organize our first JavaScript conference in Budapest in 2013. Come meet the people who built CraftHub with me.</p>
+      </div>
+      <button class="print" data-open="about" aria-label="About Médea Baccifava, co-founder of CraftHub">
+        <img src="shared/medea/medea-portrait-crafthub-02.jpg" width="672" height="672" alt="Médea Baccifava smiling">
+        <span class="byline"><span><strong>Médea Baccifava</strong>Co-founder of CraftHub</span><svg class="icon star" aria-hidden="true"><use href="#star"/></svg></span>
+      </button>
+      <div class="cover-foot">
+        <a class="start" aria-label="Fourteen years in numbers" href="#numbers"><span class="circle"><svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></span><span>Fourteen years in numbers</span></a>
+        <div class="controls">
+          <button class="cover-caption" aria-label="View cover photo"><span aria-live="polite">Craft Conference, 2023</span> <svg class="icon expand" aria-hidden="true"><use href="#expand"/></svg></button>
+          <button class="circle prev" aria-label="Previous cover photo"><svg class="icon left" aria-hidden="true"><use href="#arrow"/></svg></button>
+          <button class="circle next" aria-label="Next cover photo"><svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="numbers" class="feature" aria-labelledby="numbers-title">
+      <p class="label">The programs <span>/</span> 2013–2026</p>
+      <h2 id="numbers-title">By the numbers</h2>
+      <dl class="totals">
+        <div><dt>Attendees at <span>Craft 2026</span></dt><dd>2,000+</dd></div>
+        <div><dt>Distinct speakers</dt><dd>1,372</dd></div>
+        <div><dt>Talks</dt><dd>1,591</dd></div>
+        <div><dt>Workshops</dt><dd>246</dd></div>
+        <div><dt>Listed editions</dt><dd>50</dd></div>
+        <div><dt>Conferences</dt><dd>10</dd></div>
+        <div><dt>Years</dt><dd>14</dd></div>
+      </dl>
+      <p class="note">The totals include the unconfirmed MLOC.JS 2015 program. We matched speakers by name, so the distinct count is approximate. Craft published its own attendance figure.</p>
+
+      <section id="program" class="chart split" aria-labelledby="program-title">
+        <div>
+          <h3 id="program-title">On the program</h3>
+          <p>We went from 43 talks at three conferences in 2013 to 155 at just two in 2026. Our busiest year for speakers was 2021, with 177 appearances across six conferences.</p>
+          <div class="switch" role="group" aria-label="Compare programs by">
+            <button type="button" aria-pressed="true" data-metric="speakers">Speakers</button>
+            <button type="button" aria-pressed="false" data-metric="talks">Talks</button>
+          </div>
+          <div class="legend"></div>
+        </div>
+        <div>
+          <p class="chart-label" id="metric-label" aria-live="polite">Speaker appearances by year</p>
+          <div id="stacks" role="group" aria-labelledby="metric-label"></div>
+          <p class="note">Open a year for each conference’s counts. Each person counts once per edition. Talks include keynotes and panels. Workshops are separate.</p>
+          <p class="note">MLOC.JS 2015 has a lineup, but we can’t confirm the event took place. Craft’s 2018 program lists 16 speakers without sessions. For 2023, we counted 89 speakers on the Craft roster, though its homepage lists 96. Compass totals cover full summits only.</p>
+        </div>
+      </section>
+
+      <section id="attendance" class="chart split" aria-labelledby="attendance-title">
+        <div>
+          <h3 id="attendance-title">In the audience</h3>
+          <p>Almost 300 people came to the first Stretch. A decade later, both Craft and Compass were publishing attendance figures above 1,000.</p>
+        </div>
+        <div>
+          <p class="chart-label">Published attendee figures</p>
+          <div class="attendance">
+            <a href="https://web.archive.org/web/20140117033546/http://stretchcon.com:80/2013/"><span>Stretch 2013</span><svg viewBox="0 0 2000 10" preserveAspectRatio="none" aria-hidden="true"><rect width="300" height="10"/></svg><b>almost 300</b></a>
+            <a href="https://stretchcon.com/2020"><span>Stretch 2020</span><svg viewBox="0 0 2000 10" preserveAspectRatio="none" aria-hidden="true"><rect width="500" height="10"/></svg><b>500</b></a>
+            <a href="https://craft-conf.com/2023"><span>Craft 2023</span><svg viewBox="0 0 2000 10" preserveAspectRatio="none" aria-hidden="true"><rect width="1400" height="10"/></svg><b>1,400+</b></a>
+            <a href="https://stretchcon.com/2023"><span>Compass 2023</span><svg viewBox="0 0 2000 10" preserveAspectRatio="none" aria-hidden="true"><rect width="1300" height="10"/></svg><b>1,300+</b></a>
+            <a href="https://craft-conf.com/2024"><span>Craft 2024</span><svg viewBox="0 0 2000 10" preserveAspectRatio="none" aria-hidden="true"><rect width="2000" height="10"/></svg><b>2,000+</b></a>
+            <a href="https://craft-conf.com/2025"><span>Craft 2025</span><svg viewBox="0 0 2000 10" preserveAspectRatio="none" aria-hidden="true"><rect width="2000" height="10"/></svg><b>2,000+</b></a>
+            <a href="https://web.archive.org/web/20251119014428/https://aidata.compasstechsummit.com/"><span>Compass 2025</span><svg viewBox="0 0 2000 10" preserveAspectRatio="none" aria-hidden="true"><rect width="400" height="10"/></svg><b>400+*</b></a>
+            <a href="https://craft-conf.com/2026"><span>Craft 2026</span><svg viewBox="0 0 2000 10" preserveAspectRatio="none" aria-hidden="true"><rect width="2000" height="10"/></svg><b>2,000+</b></a>
+            <a href="https://compassaitechsummit.com/"><span>Compass 2026</span><svg viewBox="0 0 2000 10" preserveAspectRatio="none" aria-hidden="true"><rect width="1300" height="10"/></svg><b>1,300+</b></a>
+          </div>
+          <p class="note">Each row links to the organizer’s figure. Stretch 2020 refers to February. Most editions have no published count, so there’s no series total.</p>
+          <p class="note">* Compass advertised 400+ ahead of the 2025 summit.</p>
+        </div>
+      </section>
+
+      <section class="chart subjects" aria-labelledby="topics-title">
+        <div class="split">
+          <h3 id="topics-title">What we talked about</h3>
+          <p>We started with JavaScript, scaling and leadership. Craft gave software development a conference of its own. UX, data and product followed. AI and machine learning grew from one session in 2016 to 97 in 2026.</p>
+        </div>
+        <p class="chart-label">Sessions by topic <span>/</span> 2013–2026</p>
+        <div id="topics"></div>
+        <p class="note">Darker cells mean more sessions. These eight topics use one primary tag per titled session, including workshops. We estimated tags from title keywords or conference themes. The counts include the unconfirmed MLOC.JS 2015 program.</p>
+      </section>
+    </section>
+
+    <section id="speakers" class="feature night" aria-labelledby="speakers-title">
+      <p class="label">A few of the names <span>/</span> 2013–2026</p>
+      <h2 id="speakers-title">Who came to Budapest</h2>
+      <ul class="names">
+        <li><a href="#y2013"><span><strong>Douglas Crockford</strong>Popularized JSON</span><span class="event">MLOC.JS <b>2013</b></span></a></li>
+        <li><a href="#y2014"><span><strong>Eric Evans</strong>Author of <i>Domain-Driven Design</i></span><span class="event">Craft <b>2014</b></span></a></li>
+        <li><a href="#y2015"><span><strong>Mary Poppendieck</strong>Co-author of <i>Lean Software Development</i></span><span class="event">Craft <b>2015</b></span></a></li>
+        <li><a href="#y2015"><span><strong>Doug Cutting</strong>Creator of Hadoop and Lucene</span><span class="event">Crunch <b>2015</b></span></a></li>
+        <li><a href="#y2015"><span><strong>James Clear</strong>Author of <i>Atomic Habits</i></span><span class="event">Stretch <b>2015</b></span></a></li>
+        <li><a href="#y2016"><span><strong>Martin Fowler</strong>Author of <i>Refactoring</i></span><span class="event">Craft <b>2016</b></span></a></li>
+        <li><a href="#y2017"><span><strong>Léonie Watson</strong>Web accessibility expert</span><span class="event">Amuse <b>2017</b></span></a></li>
+        <li><a href="#y2018"><span><strong>Marty Cagan</strong>Author of <i>Inspired</i></span><span class="event">Impact <b>2018</b></span></a></li>
+        <li><a href="#y2019"><span><strong>Bjarne Stroustrup</strong>Creator of C++</span><span class="event">Craft <b>2019</b></span></a></li>
+        <li><a href="#y2024"><span><strong>Gergely Orosz</strong>Writer of <i>The Pragmatic Engineer</i></span><span class="event">Craft <b>2024</b></span></a></li>
+        <li><a href="#y2025"><span><strong>Charity Majors</strong>Co-founder of Honeycomb</span><span class="event">Craft <b>2025</b></span></a></li>
+        <li><a href="#y2025"><span><strong>Chip Huyen</strong>Author of <i>AI Engineering</i></span><span class="event">Craft <b>2025</b></span></a></li>
+        <li><a href="#y2025"><span><strong>Kent Beck</strong>Creator of Extreme Programming</span><span class="event">Craft <b>2025</b></span></a></li>
+        <li><a href="#y2026"><span><strong>Andy Cotgreave</strong>Co-author of <i>The Big Book of Dashboards</i></span><span class="event">Compass <b>2026</b></span></a></li>
+      </ul>
+      <section class="chart split companies" aria-labelledby="company-title">
+        <div>
+          <h3 id="company-title">Where speakers worked</h3>
+          <p>ThoughtWorks topped the list with 31 appearances. Speakers from Google, Microsoft, Meta, Amazon, Netflix and Apple made 86 appearances between them.</p>
+        </div>
+        <div>
+          <p class="chart-label">Speaker appearances by company</p>
+          <ul class="company-bars">
+            <li><span>ThoughtWorks</span><svg viewBox="0 0 31 1" preserveAspectRatio="none" aria-hidden="true"><rect width="31" height="1"/></svg><b>31</b></li>
+            <li><span>Google</span><svg viewBox="0 0 31 1" preserveAspectRatio="none" aria-hidden="true"><rect width="29" height="1"/></svg><b>29</b></li>
+            <li><span>Microsoft</span><svg viewBox="0 0 31 1" preserveAspectRatio="none" aria-hidden="true"><rect width="25" height="1"/></svg><b>25</b></li>
+            <li><span>Meta</span><svg viewBox="0 0 31 1" preserveAspectRatio="none" aria-hidden="true"><rect width="19" height="1"/></svg><b>19</b></li>
+            <li><span>Prezi</span><svg viewBox="0 0 31 1" preserveAspectRatio="none" aria-hidden="true"><rect width="16" height="1"/></svg><b>16</b></li>
+            <li><span>IBM</span><svg viewBox="0 0 31 1" preserveAspectRatio="none" aria-hidden="true"><rect width="15" height="1"/></svg><b>15</b></li>
+            <li><span>Ericsson</span><svg viewBox="0 0 31 1" preserveAspectRatio="none" aria-hidden="true"><rect width="14" height="1"/></svg><b>14</b></li>
+            <li><span>Spotify</span><svg viewBox="0 0 31 1" preserveAspectRatio="none" aria-hidden="true"><rect width="12" height="1"/></svg><b>12</b></li>
+            <li><span>Twitter</span><svg viewBox="0 0 31 1" preserveAspectRatio="none" aria-hidden="true"><rect width="11" height="1"/></svg><b>11</b></li>
+            <li><span>Wise</span><svg viewBox="0 0 31 1" preserveAspectRatio="none" aria-hidden="true"><rect width="11" height="1"/></svg><b>11</b></li>
+            <li><span>Uber</span><svg viewBox="0 0 31 1" preserveAspectRatio="none" aria-hidden="true"><rect width="10" height="1"/></svg><b>10</b></li>
+            <li><span>GitHub</span><svg viewBox="0 0 31 1" preserveAspectRatio="none" aria-hidden="true"><rect width="10" height="1"/></svg><b>10</b></li>
+            <li><span>Morgan Stanley</span><svg viewBox="0 0 31 1" preserveAspectRatio="none" aria-hidden="true"><rect width="10" height="1"/></svg><b>10</b></li>
+            <li><span>Amazon</span><svg viewBox="0 0 31 1" preserveAspectRatio="none" aria-hidden="true"><rect width="6" height="1"/></svg><b>6</b></li>
+            <li><span>Netflix</span><svg viewBox="0 0 31 1" preserveAspectRatio="none" aria-hidden="true"><rect width="5" height="1"/></svg><b>5</b></li>
+            <li><span>Apple</span><svg viewBox="0 0 31 1" preserveAspectRatio="none" aria-hidden="true"><rect width="2" height="1"/></svg><b>2</b></li>
+          </ul>
+          <p class="note">Selected companies as listed at each edition. Google includes DeepMind and YouTube, Meta includes Facebook, Amazon includes AWS and Wise includes TransferWise. Of 1,792 speaker appearances, 1,638 list a company.</p>
+        </div>
+      </section>
+    </section>
+
+    <div class="story">
+      <nav class="timeline" aria-label="Jump to a year">
+        <button class="year-list" data-open="overview" aria-label="Open full timeline"><svg class="icon list" aria-hidden="true"><use href="#list"/></svg> <span>Timeline</span></button>
+        <div class="ruler">
+          <a href="#y2013" aria-current="location">2013</a>
+          <a href="#y2014">2014</a>
+          <a href="#y2015">2015</a>
+          <a href="#y2016">2016</a>
+          <a href="#y2017">2017</a>
+          <a href="#y2018">2018</a>
+          <a href="#y2019">2019</a>
+          <a href="#y2020">2020</a>
+          <a href="#y2021">2021</a>
+          <a href="#y2022">2022</a>
+          <a href="#y2023">2023</a>
+          <a href="#y2024">2024</a>
+          <a href="#y2025">2025</a>
+          <a href="#y2026">2026</a>
+          <a href="#y2027">2027</a>
+        </div>
+      </nav>
+      <article aria-label="The CraftHub story">
+        <section id="y2013" class="chapter">
+          <div class="opening">
+            <div>
+              <div class="date"><span>2013</span><p class="label">MLOC.JS · RAMP · Stretch</p><a class="year-stats" href="#program"><b>46</b> speaker appearances <span>·</span> <b>43</b> talks <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+              <h2>It started at Prezi.</h2>
+              <p>I was on the organizing team at Prezi when we joined forces with LogMeIn and Ustream. Together, we put on two sold-out conferences at Design Terminal in Budapest.</p>
+              <p>In February, MLOC.JS brought developers together to talk about writing JavaScript at scale. In July, RAMP took on the other side of the problem. How do you build a backend that can grow from one user to 100 million?</p>
+              <p>People came from 13 countries for RAMP. By December, we had a third conference, Stretch, for people learning to lead teams.</p>
+            </div>
+            <figure id="p102"><img loading="lazy" src="shared/photos/ramp-2013-01.jpg" width="1016" height="582" alt="The empty sunlit hall at Design Terminal on Erzsébet tér"><figcaption><span>01</span>Design Terminal, Budapest · 2013 venue</figcaption></figure>
+          </div>
+        </section>
+
+        <section id="y2014" class="chapter night">
+          <div class="spread">
+            <div class="date"><span>2014</span><p class="label">MLOC.JS · Craft · Redefine · Stretch</p><a class="year-stats" href="#program"><b>109</b> speaker appearances <span>·</span> <b>104</b> talks <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+            <div>
+              <h2>The first Craft</h2>
+              <p>Prezi’s House of Ideas became an early home for the series when we held MLOC.JS there in February. In April, Prezi and Ustream opened the doors at Bálna Budapest for our first conference on the craft of building software.</p>
+              <p>Eric Evans, Douglas Crockford and Dan North were among our first speakers. That October, Prezi hosted Redefine, a design conference at the Uránia National Film Theatre.</p>
+              <aside>[Médea: Opening day at Craft]</aside>
+            </div>
+          </div>
+          <div class="bleed"><figure id="p76"><img loading="lazy" src="shared/photos/craft-undated-01.jpg" width="2000" height="1334" alt="Stage lights cast the Craft audience in deep blue"><figcaption><span>02</span>Craft Conference · Undated</figcaption></figure></div>
+        </section>
+
+        <section id="y2015" class="chapter">
+          <div class="opening">
+            <div>
+              <div class="date"><span>2015</span><p class="label">Craft · Amuse · Crunch · Stretch</p><a class="year-stats" href="#program"><b>125</b> speaker appearances <span>·</span> <b>112</b> talks <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+              <h2>Two openings in October</h2>
+              <p>In April, we took Craft to Várkert Bazár. Then we booked the same three October dates for two new conferences at Millenáris Park.</p>
+              <p>Amuse was for people designing the user experience. Crunch brought together the people working with data.</p>
+              <small class="note">The counts include the announced MLOC.JS program. We haven’t confirmed that it ran.</small>
+            </div>
+            <figure id="p39"><img loading="lazy" src="shared/photos/craft-2015-03.png" width="960" height="398" alt="Várkert Bazár and its long terraces under a blue sky"><figcaption><span>03</span>Várkert Bazár · Craft 2015 venue</figcaption></figure>
+          </div>
+          <div class="pictures duo"><figure id="p10"><img loading="lazy" src="shared/photos/amuse-undated-03.jpg" width="2048" height="1367" alt="A speaker in front of a slide about AI as a design material"><figcaption><span>04</span>Amuse · Undated</figcaption></figure> <figure id="p86"><img loading="lazy" src="shared/photos/crunch-undated-01.jpg" width="1900" height="1268" alt="An audience facing a Crunch presentation"><figcaption><span>05</span>Crunch · Undated</figcaption></figure></div>
+        </section>
+
+        <section id="y2016" class="chapter">
+          <div class="opening reverse">
+            <div>
+              <div class="date"><span>2016</span><p class="label">Craft · Amuse · Crunch · Stretch</p><a class="year-stats" href="#program"><b>140</b> speaker appearances <span>·</span> <b>126</b> talks <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+              <h2>Into the roundhouse</h2>
+              <p>For our third Craft, we moved to the Hungarian Railway History Park. The tracks fan out from a turntable into a semicircle of doors. Behind those doors was our new conference hall.</p>
+              <p>Martin Fowler, Jez Humble and Sam Newman were on the program that April. We’ve held every in-person Craft since then at the park.</p>
+            </div>
+            <figure id="p1"><img loading="lazy" src="shared/photos/amuse-2018-02.jpg" width="1200" height="676" alt="The roundhouse and railway tracks from above"><figcaption><span>06</span>Hungarian Railway History Park · 2018 venue archive</figcaption></figure>
+          </div>
+        </section>
+
+        <section id="y2017" class="chapter">
+          <div class="opening">
+            <div>
+              <div class="date"><span>2017</span><p class="label">Craft · Amuse · Crunch · Stretch</p><a class="year-stats" href="#program"><b>148</b> speaker appearances <span>·</span> <b>124</b> talks <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+              <h2>Back in the fall</h2>
+              <p>In April the hall filled up for Craft. Six months later we were back, this time with Amuse and Crunch. At Amuse, the lineup included Val Head and Léonie Watson. Over at Crunch, Charles Smith from Netflix was speaking.</p>
+              <p>Stretch kept its December dates at Uránia.</p>
+            </div>
+            <figure id="p8"><img loading="lazy" src="shared/photos/amuse-undated-01.jpg" width="1900" height="1268" alt="The steel roof and high windows above an Amuse talk"><figcaption><span>07</span>Amuse · Undated</figcaption></figure>
+          </div>
+        </section>
+
+        <section id="y2018" class="chapter">
+          <div class="opening reverse">
+            <div>
+              <div class="date"><span>2018</span><p class="label">Craft · Amuse · Crunch · Impact · Stretch</p><a class="year-stats" href="#program"><b>176</b> speaker appearances <span>·</span> <b>140</b> talks <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+              <h2>Three on one ticket</h2>
+              <p>On October 29 we added a third conference to the bill at the railway park. Impact put product management on the program, with speakers including Marty Cagan and Casey Winters. One ticket now covered Impact, Amuse and Crunch.</p>
+            </div>
+            <figure id="p0"><img loading="lazy" src="shared/photos/amuse-2018-01.jpg" width="1200" height="676" alt="Rows of people under the iron trusses of the railway hall"><figcaption><span>08</span>Amuse · 2018 venue archive</figcaption></figure>
+          </div>
+        </section>
+
+        <section id="y2019" class="chapter">
+          <div class="opening">
+            <div>
+              <div class="date"><span>2019</span><p class="label">Reinforce · Craft · Amuse · Crunch</p><a class="year-stats" href="#program"><b>144</b> speaker appearances <span>·</span> <b>122</b> talks <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+              <h2>AI at the movies</h2>
+              <p>In March we brought artificial intelligence and machine learning to Uránia for the first Reinforce. The workshops took place at Ericsson House, followed by two days of talks in the theater.</p>
+              <p>By May we were back at the railway park for Craft, with Bjarne Stroustrup and Martin Fowler. In October, Amuse and Crunch shared the hall again.</p>
+            </div>
+            <figure id="p108"><img loading="lazy" src="shared/photos/reinforce-undated-04.jpg" width="1900" height="1266" alt="The ornate vaulted ceiling above a Reinforce talk at Uránia"><figcaption><span>09</span>Reinforce · Undated</figcaption></figure>
+          </div>
+          <div class="pictures pair"><figure id="p105"><img loading="lazy" src="shared/photos/reinforce-undated-01.jpg" width="2560" height="1707" alt="A woman in glasses watching a Reinforce talk"><figcaption><span>10</span>Reinforce · Undated</figcaption></figure> <figure id="p7"><img loading="lazy" src="shared/photos/amuse-crunch-2019-02.jpg" width="2560" height="1707" alt="Blue lights illuminate the roundhouse during Amuse and Crunch"><figcaption><span>11</span>Amuse and Crunch · October 2019</figcaption></figure></div>
+        </section>
+
+        <section id="y2020" class="chapter night">
+          <div class="spread">
+            <div class="date"><span>2020</span><p class="label">Stretch · Stretch Online</p><a class="year-stats" href="#program"><b>45</b> speaker appearances <span>·</span> <b>36</b> talks <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+            <div>
+              <h2>A company of our own</h2>
+              <p>Seven years after MLOC.JS, Gergely Hodicska, Károly Varga and I founded CraftHub. We became an independent company, a spin-off of Prezi and IBM Budapest Lab, formerly Ustream.</p>
+              <p>We held Stretch at Uránia in February. Then COVID-19 changed the calendar. We postponed Reinforce, canceled Amuse and Crunch, and went a year without a Craft conference. We ran our first online hackathon, and in December, we brought Stretch back for a second edition, this time online.</p>
+            </div>
+          </div>
+          <div class="bleed"><figure id="p109"><img loading="lazy" src="shared/photos/stretch-2020-01.jpg" width="2560" height="889" alt="A speaker on the green-lit stage at Uránia"><figcaption><span>12</span>Stretch · February 2020</figcaption></figure></div>
+          <div class="inset"><figure id="m10"><img loading="lazy" src="shared/medea/medea-team-stretch-2020-01.jpg" width="1588" height="848" alt="Médea in the center of the team beside a Stretch Online sign"><figcaption><span>13</span>Médea and the Stretch Online team · 2020 archive</figcaption></figure></div>
+        </section>
+
+        <section id="y2021" class="chapter night">
+          <div class="opening reverse">
+            <div>
+              <div class="date"><span>2021</span><p class="label">Reinforce · Craft · Impact · Amuse · Crunch · Stretch</p><a class="year-stats" href="#program"><b>177</b> speaker appearances <span>·</span> <b>155</b> talks <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+              <h2>Craft goes online</h2>
+              <p>Reinforce went online in March. On May 27, we opened the first online Craft, with sessions running into June. CraftHack and Hack&amp;Heal also made their online debuts.</p>
+              <p>Impact, Amuse and Crunch returned in October. We closed the year with an online Stretch in December.</p>
+            </div>
+            <figure id="m9"><img loading="lazy" src="shared/medea/medea-team-hackheal-2021-01.jpg" width="1452" height="968" alt="Médea leaning over the table at left with the CraftHub team"><figcaption><span>14</span>Médea with the Hack&amp;Heal team · 2021 archive</figcaption></figure>
+          </div>
+        </section>
+
+        <section id="y2022" class="chapter">
+          <div class="spread">
+            <div class="date"><span>2022</span><p class="label">Reinforce · Craft · Crunch · Impact · Amuse · Stretch</p><a class="year-stats" href="#program"><b>153</b> speaker appearances <span>·</span> <b>143</b> talks <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+            <div>
+              <h2>Back on the rails</h2>
+              <p>In June, Craft returned to the railway park, complete with rides on the miniature train. For the first time, people could join us there or online. CraftHack and Hack&amp;Heal went hybrid too.</p>
+            </div>
+          </div>
+          <div class="pictures duo"><figure id="m5"><img loading="lazy" src="shared/medea/medea-stage-hackheal-2022-01.jpg" width="1024" height="684" alt="Médea shaking hands onstage and presenting a check to Kyiv Support"><figcaption><span>15</span>Médea presenting the grand prize to Kyiv Support · Hack&amp;Heal 2022</figcaption></figure> <figure id="m8"><img loading="lazy" src="shared/medea/medea-team-hackheal-2022-01.jpg" width="1770" height="1181" alt="Hack&amp;Heal participants and staff waving, with Médea kneeling in pink"><figcaption><span>16</span>Médea with participants and staff · March 2022</figcaption></figure></div>
+          <div class="bleed"><figure id="p41"><img loading="lazy" src="shared/photos/craft-2022-02.jpg" width="2560" height="1707" alt="A line of attendees riding a miniature train in the railway park"><figcaption><span>17</span>Craft · June 2022</figcaption></figure></div>
+          <div class="pictures duo"><figure id="p43"><img loading="lazy" src="shared/photos/craft-2022-04.jpg" width="2560" height="1709" alt="The audience lit up by the stage at Craft"><figcaption><span>18</span>Craft · June 2022</figcaption></figure> <figure id="p44"><img loading="lazy" src="shared/photos/craft-2022-05.jpg" width="1600" height="840" alt="Organizers standing with the giant Craft letters on the lawn"><figcaption><span>19</span>The organizing team · Craft 2022</figcaption></figure></div>
+          <div class="interlude">
+            <h3>A week at CEU</h3>
+            <p>At the Budapest campus of Central European University, Crunch opened on October 3. Impact followed on the 5th, and the Amuse talks rounded out the week. In November we went back to Uránia for Stretch.</p>
+          </div>
+          <div class="pictures trio"><figure id="p82"><img loading="lazy" src="shared/photos/crunch-2022-02.jpg" width="2560" height="1267" alt="The pink Crunch sign on the edge of the stage"><figcaption><span>20</span>Crunch · October 2022</figcaption></figure> <figure id="p94"><img loading="lazy" src="shared/photos/impact-2022-03.jpg" width="2048" height="947" alt="Large illuminated Impact letters onstage"><figcaption><span>21</span>Impact · October 2022</figcaption></figure> <figure id="p2"><img loading="lazy" src="shared/photos/amuse-2022-01.jpg" width="2048" height="1367" alt="A speaker at Amuse, framed by blue and orange lights"><figcaption><span>22</span>Amuse · October 2022</figcaption></figure></div>
+          <div class="pictures duo"><figure id="p83"><img loading="lazy" src="shared/photos/crunch-2022-03.jpg" width="2048" height="1367" alt="Two attendees laughing together with a laptop"><figcaption><span>23</span>Crunch · October 2022</figcaption></figure> <figure id="p113"><img loading="lazy" src="shared/photos/stretch-2022-04.jpg" width="2048" height="931" alt="The Stretch stage seen from the audience at Uránia"><figcaption><span>24</span>Stretch · 2022</figcaption></figure></div>
+        </section>
+
+        <section id="y2023" class="chapter">
+          <div class="spread">
+            <div class="date"><span>2023</span><p class="label">Craft · Compass Tech Summit</p><a class="year-stats" href="#program"><b>173</b> speaker appearances <span>·</span> <b>152</b> talks <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+            <div>
+              <h2>Five become Compass</h2>
+              <p>We paired Craft with CraftHack for the first time in May. That fall we brought five conferences together in a single event.</p>
+            </div>
+          </div>
+          <div class="panorama"><figure id="p45"><img loading="lazy" src="shared/photos/craft-2023-01.jpg" width="2048" height="1365" alt="A view across the audience toward the brightly lit Craft stage"><figcaption><span>25</span>Craft Conference · May 2023</figcaption></figure></div>
+          <div class="pictures pair"><figure id="p78"><img loading="lazy" src="shared/photos/crafthack-2023-02.jpg" width="2048" height="1367" alt="CraftHack participants beside a vintage railway car"><figcaption><span>26</span>CraftHack · 2023</figcaption></figure> <figure id="p48"><img loading="lazy" src="shared/photos/craft-2023-04.jpg" width="2560" height="1709" alt="Craft volunteers in orange shirts on the main stage"><figcaption><span>27</span>The team onstage · Craft 2023</figcaption></figure></div>
+          <div class="merge">
+            <div class="logos">
+              <img src="shared/logos/stretch-logo.svg" width="300" height="53" alt="Stretch" loading="lazy">
+              <img src="shared/logos/reinforce-logo.png" width="918" height="218" alt="Reinforce" loading="lazy">
+              <img src="shared/logos/amuse-logo.png" width="630" height="123" alt="Amuse" loading="lazy">
+              <img src="shared/logos/crunch-logo.svg" width="367" height="68" alt="Crunch" loading="lazy">
+              <img src="shared/logos/impact-logo-black.png" width="952" height="220" alt="Impact" loading="lazy">
+            </div>
+            <p>On October 5 and 6, Stretch, Reinforce, Amuse, Crunch and Impact merged into <strong>Compass Tech Summit</strong>. Engineering leadership, AI, UX, data and product management now shared one program.</p>
+          </div>
+          <div class="panorama"><figure id="p16"><img loading="lazy" src="shared/photos/compass-2023-07.jpg" width="1920" height="1282" alt="A wide view of the audience at Compass Tech Summit"><figcaption><span>28</span>Compass Tech Summit · Archive</figcaption></figure></div>
+          <div class="pictures trio"><figure id="p11"><img loading="lazy" src="shared/photos/compass-2023-01.jpg" width="2048" height="1367" alt="An attendee listening at Compass with a notebook on her lap"><figcaption><span>29</span>Compass Tech Summit · 2023</figcaption></figure> <figure id="p12"><img loading="lazy" src="shared/photos/compass-2023-02.jpg" width="2048" height="1367" alt="Three speakers seated on the Compass stage"><figcaption><span>30</span>Compass Tech Summit · 2023</figcaption></figure> <figure id="p14"><img loading="lazy" src="shared/photos/compass-2023-04.jpg" width="2048" height="1367" alt="Smiling faces in the Compass audience"><figcaption><span>31</span>Compass Tech Summit · 2023</figcaption></figure></div>
+        </section>
+
+        <section id="y2024" class="chapter">
+          <div class="opening reverse">
+            <div>
+              <div class="date"><span>2024</span><p class="label">Craft · Compass AI and UX Sessions</p><a class="year-stats" href="#program"><b>91</b> speakers <span>·</span> <b>82</b> talks <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+              <h2>Ten years of Craft</h2>
+              <p>A decade after Bálna Budapest, we held the tenth Craft at the railway museum. Gergely Orosz, Kelly Shortridge and Richard Wiseman were among the speakers.</p>
+              <p>We postponed the Compass summit and put on two smaller events instead, an AI session in October and a UX session in November.</p>
+            </div>
+            <figure id="p50"><img loading="lazy" src="shared/photos/craft-2024-01.jpg" width="2047" height="1365" alt="A packed railway hall at the tenth Craft"><figcaption><span>32</span>Craft Conference · May 2024</figcaption></figure>
+          </div>
+          <div class="pictures duo"><figure id="p52"><img loading="lazy" src="shared/photos/craft-2024-03.jpg" width="2048" height="1365" alt="An attendee smiling from a bumper car"><figcaption><span>33</span>Craft Conference · May 2024</figcaption></figure> <figure id="p54"><img loading="lazy" src="shared/photos/craft-2024-05.jpg" width="2048" height="1365" alt="A speaker wearing glasses on the Craft stage"><figcaption><span>34</span>Craft Conference · May 2024</figcaption></figure></div>
+          <div class="pictures duo"><figure id="p31"><img loading="lazy" src="shared/photos/compass-ai-session-2024-03.jpg" width="2048" height="1365" alt="A talk in a wood-paneled lecture hall"><figcaption><span>35</span>Compass AI Session · October 2024</figcaption></figure> <figure id="p32"><img loading="lazy" src="shared/photos/compass-ux-session-2024-01.jpg" width="2048" height="1363" alt="A presentation at the Compass UX Session"><figcaption><span>36</span>Compass UX Session · November 2024</figcaption></figure></div>
+        </section>
+
+        <section id="y2025" class="chapter">
+          <div class="spread">
+            <div class="date"><span>2025</span><p class="label">Craft · Compass AI &amp; Data Summit · Compass UX Session</p><a class="year-stats" href="#program"><b>108</b> speaker appearances <span>·</span> <b>97</b> talks <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+            <div>
+              <h2>From the workshop to the main stage</h2>
+              <p>At the end of May, Craft’s workshops gave way to two days of talks at the railway museum, with Kent Beck, Charity Majors and Chip Huyen on the bill.</p>
+            </div>
+          </div>
+          <div class="pictures duo"><figure id="p63"><img loading="lazy" src="shared/photos/craft-2025-14.jpg" width="2048" height="1365" alt="A group with laptops gathered around a workshop table"><figcaption><span>37</span>Craft Conference · 2025</figcaption></figure> <figure id="p61"><img loading="lazy" src="shared/photos/craft-2025-11.jpg" width="2047" height="1365" alt="A presenter in a bright blue floral blouse beneath the orange Craft emblem"><figcaption><span>38</span>Craft Conference · May 2025</figcaption></figure></div>
+          <div class="bleed"><figure id="p58"><img loading="lazy" src="shared/photos/craft-2025-08.jpg" width="2048" height="1365" alt="Hands raised during a talk at Craft"><figcaption><span>39</span>Craft Conference · May 2025</figcaption></figure></div>
+          <div class="interlude">
+            <h3>Two days at Uránia</h3>
+            <p>Compass returned as the AI &amp; Data Summit. We gave each subject a day of its own, AI on November 12 and data on November 13. A separate UX session followed two weeks later.</p>
+          </div>
+          <div class="panorama"><figure id="p21"><img loading="lazy" src="shared/photos/compass-2025-05.jpg" width="1920" height="1278" alt="The vaulted ceiling at Uránia above the Compass stage"><figcaption><span>40</span>Compass AI &amp; Data Summit · November 2025</figcaption></figure></div>
+          <div class="pictures duo"><figure id="p19"><img loading="lazy" src="shared/photos/compass-2025-03.jpg" width="2048" height="1363" alt="A close view of the audience seated at Uránia"><figcaption><span>41</span>Compass AI &amp; Data Summit · 2025</figcaption></figure> <figure id="p20"><img loading="lazy" src="shared/photos/compass-2025-04.jpg" width="2048" height="1363" alt="The Compass sign in front of two speakers onstage"><figcaption><span>42</span>Compass AI &amp; Data Summit · 2025</figcaption></figure></div>
+        </section>
+
+        <section id="y2026" class="chapter night">
+          <div class="spread">
+            <div class="date"><span>2026</span><p class="label">Craft · Compass AI &amp; Tech Summit</p><a class="year-stats" href="#program"><b>157</b> speaker appearances <span>·</span> <b>155</b> talks <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+            <div>
+              <h2>Two railway halls</h2>
+              <p>Today we run two conferences, Craft and Compass. We held this year’s Craft talks on June 4 and 5 at the Hungarian Railway Museum, with a reported 2,000+ attendees.</p>
+            </div>
+          </div>
+          <div class="pictures trio"><figure id="p71"><img loading="lazy" src="shared/photos/craft-2026-07.jpg" width="2560" height="1703" alt="Guests walking under the colorful Craft entrance arch"><figcaption><span>43</span>Craft Conference · June 2026</figcaption></figure> <figure id="p70"><img loading="lazy" src="shared/photos/craft-2026-06.jpg" width="2560" height="1703" alt="A close-up of patterned Craft lanyards and badges"><figcaption><span>44</span>Craft Conference · June 2026</figcaption></figure> <figure id="p72"><img loading="lazy" src="shared/photos/craft-2026-08.jpg" width="2560" height="1703" alt="Two attendees holding up their Craft passes for a photo"><figcaption><span>45</span>Craft Conference · June 2026</figcaption></figure></div>
+          <div class="panorama"><figure id="p74"><img loading="lazy" src="shared/photos/craft-2026-10.jpg" width="2560" height="1707" alt="A speaker in a red hat projected on the screen at Craft"><figcaption><span>46</span>Craft Conference · June 2026</figcaption></figure></div>
+          <div class="interlude">
+            <h3>Across Budapest</h3>
+            <p>On October 1 and 2, we opened Compass AI &amp; Tech Summit at Eiffel Art Studios, a former railway works. Compass reported 1,300+ attendees under its glass roof.</p>
+          </div>
+          <div class="bleed"><figure id="p25"><img loading="lazy" src="shared/photos/compass-2026-03.jpg" width="2560" height="1709" alt="The crowd beneath the long glass roof of Eiffel Art Studios"><figcaption><span>47</span>Compass AI &amp; Tech Summit · October 2026</figcaption></figure></div>
+          <div class="pictures trio"><figure id="p26"><img loading="lazy" src="shared/photos/compass-2026-04.jpg" width="2560" height="1703" alt="A multicolored sign pointing to the stages at Compass"><figcaption><span>48</span>Compass AI &amp; Tech Summit · 2026</figcaption></figure> <figure id="p27"><img loading="lazy" src="shared/photos/compass-2026-05.jpg" width="2560" height="1707" alt="A CraftHub team member talking with two guests"><figcaption><span>49</span>Compass AI &amp; Tech Summit · 2026</figcaption></figure> <figure id="p24"><img loading="lazy" src="shared/photos/compass-2026-02.jpg" width="2560" height="1703" alt="Two women smiling among attendees wearing headphones"><figcaption><span>50</span>Compass AI &amp; Tech Summit · 2026</figcaption></figure></div>
+        </section>
+
+        <section id="y2027" class="chapter future">
+          <div class="spread">
+            <div class="date"><span>2027</span><p class="label">Craft announced</p></div>
+            <div>
+              <h2>See you at Craft.</h2>
+              <a class="out" href="https://crafthub.events/craft-conference/">Craft Conference 2027 <svg class="icon out" aria-hidden="true"><use href="#arrow"/></svg></a>
+            </div>
+          </div>
+        </section>
+      </article>
+    </div>
+
+  </main>
+  <footer>
+    <a class="name" href="#top"><svg class="icon star" aria-hidden="true"><use href="#star"/></svg> Médea Baccifava</a>
+    <button data-open="about">About</button>
+    <button data-open="gallery"><svg class="icon grid" aria-hidden="true"><use href="#grid"/></svg> Photo index</button>
+    <a href="#top">Back to top <svg class="icon up" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
+
+  <dialog id="overview" aria-labelledby="years-title">
+    <header class="dialog-head"><h2 id="years-title">Explore</h2><button class="circle" data-close aria-label="Close timeline"><svg class="icon close" aria-hidden="true"><use href="#close"/></svg></button></header>
+    <nav class="shortcuts" aria-label="Sections">
+      <a href="#top">Welcome</a><a href="#numbers">By the numbers</a><a href="#speakers">Speakers</a>
+    </nav>
+    <div class="year-entries">
+      <a href="#y2013"><b>2013</b><span><strong>Our first conferences at Prezi</strong>MLOC.JS, RAMP, Stretch</span><svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="#y2014"><b>2014</b><span><strong>The first Craft</strong>MLOC.JS, Craft, Redefine, Stretch</span><svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="#y2015"><b>2015</b><span><strong>Amuse and Crunch debut</strong>Craft, Amuse, Crunch, Stretch</span><svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="#y2016"><b>2016</b><span><strong>Craft moves to the railway park</strong>Craft, Amuse, Crunch, Stretch</span><svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="#y2017"><b>2017</b><span><strong>Two more conferences move in</strong>Craft, Amuse, Crunch, Stretch</span><svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="#y2018"><b>2018</b><span><strong>Impact joins the fall program</strong>Craft, Amuse, Crunch, Impact, Stretch</span><svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="#y2019"><b>2019</b><span><strong>Reinforce opens at Uránia</strong>Reinforce, Craft, Amuse, Crunch</span><svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="#y2020"><b>2020</b><span><strong>CraftHub spins off during COVID-19</strong>Stretch, Stretch Online</span><svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="#y2021"><b>2021</b><span><strong>Our first online Craft</strong>Reinforce, Craft, Impact, Amuse, Crunch, Stretch</span><svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="#y2022"><b>2022</b><span><strong>A hybrid return</strong>Reinforce, Craft, Crunch, Impact, Amuse, Stretch</span><svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="#y2023"><b>2023</b><span><strong>Five conferences merge into Compass</strong>Craft, Compass Tech Summit</span><svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="#y2024"><b>2024</b><span><strong>Ten years of Craft, Compass postponed</strong>Craft, Compass AI and UX Sessions</span><svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="#y2025"><b>2025</b><span><strong>Compass returns to the stage</strong>Craft, Compass AI &amp; Data Summit, Compass UX Session</span><svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="#y2026"><b>2026</b><span><strong>Two railway venues in Budapest</strong>Craft, Compass AI &amp; Tech Summit</span><svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="#y2027"><b>2027</b><span><strong>Announced for 2027</strong>Craft</span><svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </dialog>
+  <dialog id="about" aria-labelledby="about-title">
+    <header class="dialog-head"><h2 id="about-title">About</h2><button class="circle" data-close aria-label="Close about"><svg class="icon close" aria-hidden="true"><use href="#close"/></svg></button></header>
+    <div class="bio">
+      <img src="shared/medea/medea-portrait-crafthub-01.png" alt="Médea in a CraftHub T-shirt" width="500" height="500" loading="lazy">
+      <h3>Médea Baccifava</h3>
+      <p>I’m a co-founder of CraftHub and our head of relationships. I was part of the team at Prezi that organized MLOC.JS in Budapest in 2013.</p>
+      <p>In 2020, Gergely Hodicska, Károly Varga and I founded CraftHub. When I say “we” in this essay, I mean the team that’s been building these conferences with me since the beginning.</p>
+      <a class="out" href="https://crafthub.events/team/">Meet the team <svg class="icon out" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a class="out" href="https://crafthub.events/our-story/">CraftHub history <svg class="icon out" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a class="out" href="https://www.flickr.com/photos/crafthub/albums">CraftHub photo archive <svg class="icon out" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </dialog>
+  <dialog id="gallery" aria-labelledby="gallery-title">
+    <header class="dialog-head"><h2 id="gallery-title">Photo index</h2><button data-close class="circle" aria-label="Close photo index"><svg class="icon close" aria-hidden="true"><use href="#close"/></svg></button></header>
+    <div class="thumbnails"></div>
+  </dialog>
+  <dialog id="viewer" aria-label="Photo viewer">
+    <header class="dialog-head">
+      <button class="view-index"><svg class="icon grid" aria-hidden="true"><use href="#grid"/></svg> Photo index</button>
+      <button data-close class="circle" aria-label="Close photo"><svg class="icon close" aria-hidden="true"><use href="#close"/></svg></button>
+    </header>
+    <div class="frame"></div>
+    <div class="viewer-foot">
+      <div aria-live="polite"><span class="count"></span><span class="viewer-caption"></span></div>
+      <button class="circle prev" aria-label="Previous photo"><svg class="icon left" aria-hidden="true"><use href="#arrow"/></svg></button>
+      <button class="circle next" aria-label="Next photo"><svg class="icon arrow" aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+  </dialog>
+</body>
+</html>
