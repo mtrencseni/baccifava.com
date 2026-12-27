@@ -1,0 +1,2 @@
+<!doctype html><body><iframe id="g" src="/hu/" style="width:320px;height:500px;border:0"></iframe><pre id="out"></pre>
+<script>g.onload=()=>{const d=g.contentDocument;d.getElementById('overview').showModal();setTimeout(()=>{const m=d.querySelector('.menu-about');out.textContent=m.scrollWidth+' '+m.clientWidth+' '+[...m.children].map(a=>Math.round(a.getBoundingClientRect().right)).join(',')},500)}</script>
