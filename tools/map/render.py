@@ -2,7 +2,7 @@
 """Render the speakers world map (static SVG markup) into index.html between
 <!-- worldmap:begin --> and <!-- worldmap:end -->, from data/speaker_countries.csv."""
 import json, math, csv, collections, re, sys, html
-import pycountry
+import pycountry, os
 sys.path.insert(0, '/home/mtrencseni/writing/baccifava-site/tools/map')
 from why_hu import why_hu
 SITE = '/home/mtrencseni/writing/baccifava-site'
@@ -54,6 +54,12 @@ counts = collections.Counter(); names = {}
 for r in csv.DictReader(open(CSV)):
     if r['iso_a3']: counts[r['iso_a3']] += 1; names[r['iso_a3']] = r['country']
 total = sum(counts.values())
+def flag(iso3):
+    c = pycountry.countries.get(alpha_3=iso3)
+    a2 = c.alpha_2.lower() if c else ''
+    return f'<img class="flag" src="shared/flags/{a2}.svg" alt="" width="20" height="15" loading="lazy">' if a2 and os.path.exists(f'{SITE}/shared/flags/{a2}.svg') else ''
+def a2of(iso3):
+    c = pycountry.countries.get(alpha_3=iso3); return c.alpha_2.lower() if c else ''
 import unicodedata
 def key(n):
     n = re.sub(r'^(Dr\.?|Prof\.?)\s+', '', n.strip()); n = re.sub(r',?\s*(Ph\.?D|PhD|MD)\.?$', '', n)
@@ -97,7 +103,7 @@ def clogo(n):
     return ''
 cdetail = {}
 for iso, c in capp.items():
-    cdetail[iso] = {'c': names.get(iso) or cname.get(iso, iso), 'n': ccount[iso], 'a': sum(c.values()), 'r': crank[iso],
+    cdetail[iso] = {'f': a2of(iso), 'c': names.get(iso) or cname.get(iso, iso), 'n': ccount[iso], 'a': sum(c.values()), 'r': crank[iso],
                     't': [{'n': k, 'a': v, 'l': clogo(k)} for k, v in c.most_common(6)]}
 detail = {}
 for iso, ks in per.items():
@@ -109,7 +115,7 @@ for iso, ks in per.items():
         person = {'n': disp[k], 'w': w, 'e': f"{ev[0][0]} {ev[0][1]}" + (f" +{len(ev)-1}" if len(ev) > 1 else '')}
         if why_hu(w) != w: person['wh'] = why_hu(w)  # Hungarian one-liner for map.js on /hu/
         people.append(person)
-    detail[iso] = {'c': names.get(iso, iso), 'n': counts[iso], 'r': rank[iso], 'f': first.get(iso), 'p': people,
+    detail[iso] = {'f': a2of(iso), 'c': names.get(iso, iso), 'n': counts[iso], 'r': rank[iso], 'f': first.get(iso), 'p': people,
                    'co': [c for c, _ in comp[iso].most_common(4)]}
 def the(n): return ('the ' + n) if n in ('United States', 'United Kingdom', 'Netherlands', 'Czech Republic', 'Philippines', 'United Arab Emirates') else n
 def tone(n):
@@ -136,9 +142,9 @@ eu_paths = ''.join(f'<path class="m{tone(n)}"{attr} d="{d}"><title>{lab}</title>
 bx, by = P(19.04, 47.5)
 top = counts.most_common(15)
 mx = top[0][1]
-rows = ''.join(f'<li><span>{html.escape(names[c])}</span><svg viewBox="0 0 {mx} 1" preserveAspectRatio="none" aria-hidden="true"><rect width="{n}" height="1"/></svg><b>{n}</b></li>' for c, n in top)
+rows = ''.join(f'<li><span>{flag(c)}{html.escape(names[c])}</span><svg viewBox="0 0 {mx} 1" preserveAspectRatio="none" aria-hidden="true"><rect width="{n}" height="1"/></svg><b>{n}</b></li>' for c, n in top)
 ctop = sorted(ccount.items(), key=lambda x: -x[1])[:15]; cmx = ctop[0][1]
-crows = ''.join(f'<li><span>{html.escape(cdetail[c]["c"])}</span><svg viewBox="0 0 {cmx} 1" preserveAspectRatio="none" aria-hidden="true"><rect width="{n}" height="1"/></svg><b>{n}</b></li>' for c, n in ctop)
+crows = ''.join(f'<li><span>{flag(c)}{html.escape(cdetail[c]["c"])}</span><svg viewBox="0 0 {cmx} 1" preserveAspectRatio="none" aria-hidden="true"><rect width="{n}" height="1"/></svg><b>{n}</b></li>' for c, n in ctop)
 ncomp = sum(ccount.values())
 ncountries = len(counts)
 legend = ''.join(f'<em><i class="m{t}"></i>{lab}</em>' for t, lab in ((1, '1'), (2, '2–4'), (3, '5–9'), (4, '10–24'), (5, '25–59'), (6, '60–149'), (7, '150+')))

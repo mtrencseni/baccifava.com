@@ -93,6 +93,19 @@ const strings = {
 };
 const text = document.documentElement.lang === 'hu' ? strings.hu : strings.en;
 
+// Small line icons for the topic rows (24x24, stroke = currentColor)
+const topicIcons = {
+  'JavaScript / frontend': '<path d="M8 7 3 12l5 5M16 7l5 5-5 5M14 4l-4 16"/>',
+  'Backend / scaling': '<rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/>',
+  'Leadership': '<path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/>',
+  'Architecture': '<path d="M3 21h18M5 21V10M19 21V10M9 21v-7M15 21v-7M2 10l10-6 10 6z"/>',
+  'UX / design': '<path d="M12 21a9 9 0 1 1 9-9c0 2-1.5 3-3.5 3H15a2 2 0 0 0-1.5 3.3A2.2 2.2 0 0 1 12 21z"/><circle cx="7.5" cy="11" r="1"/><circle cx="11" cy="7" r="1"/><circle cx="16" cy="8.5" r="1"/>',
+  'Data': '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+  'Product': '<path d="M21 8 12 3 3 8v8l9 5 9-5zM3 8l9 5 9-5M12 13v8"/>',
+  'AI / ML': '<rect x="5" y="7" width="14" height="12" rx="3"/><path d="M12 7V3M9 3h6M9.5 12h.01M14.5 12h.01M9.5 15.5h5M2 12v3M22 12v3"/>',
+};
+const topicIcon = name => topicIcons[name] ? `<svg class="topic-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${topicIcons[name]}</svg>` : '';
+
 const colors = {
   Craft: '#2f7fc4', Compass: '#28609a', Stretch: '#3fa7a0', Amuse: '#b57bc8',
   Crunch: '#9dcaeb', Impact: '#e2b24a', Reinforce: '#6c7fd1',
@@ -170,7 +183,7 @@ function drawTopics() {
         const level = [1, 5, 10, 15, 20, 25, 30, 50].filter(limit => count >= limit).length;
         return `<td class="tone-${level}">${count}</td>`;
       }).join('');
-      return `<tr><th scope="row">${text.topics[name] || name}</th>${cells}</tr>`;
+      return `<tr><th scope="row">${topicIcon(name)}${text.topics[name] || name}</th>${cells}</tr>`;
     }).join('');
     tables.push(`<table aria-label="${text.topicsTable(range[0], range.at(-1))}">
       <thead><tr><th scope="col">${text.topic}</th>${heading}</tr></thead><tbody>${rows}</tbody></table>`);

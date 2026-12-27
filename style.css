@@ -765,3 +765,13 @@ dialog:not(#viewer) .circle { border-color: #aaa }
 .bar-logo { width: 1.2em; height: 1.2em; fill: var(--strong) }
 .bar-mono { display: grid; place-items: center; border-radius: 4px; background: var(--sunk); border: 1px solid var(--line); color: var(--strong); font: 700 .55em var(--mono); width: 2.1em; height: 2.1em }
 .company-bars svg.bar-logo { background: none; width: 1.25em; height: 1.25em }
+/* conference logos in "In the audience" (masks, so they take the theme's color) */
+.attendance a span { display: inline-flex; align-items: center; gap: .6em }
+.conf-logo { display: inline-block; height: 1.25em; background: var(--black); -webkit-mask: var(--m) left center / contain no-repeat; mask: var(--m) left center / contain no-repeat }
+.conf-craft { --m: url(shared/logos/craft-logo.png); width: 3.1em; background: var(--orange) }
+.conf-compass { --m: url(shared/logos/compass-logo.svg); width: 4.5em; background: var(--strong) }
+.conf-stretch { --m: url(shared/logos/stretch-logo.svg); width: 5.3em; height: 1em; background: #3fa7a0 }
+#topics th[scope=row] { white-space: nowrap } .topic-ic { width: 1.25em; height: 1.25em; vertical-align: -.28em; margin-right: .5em; color: var(--orange) }
+.flag { width: 1.33em; height: 1em; border-radius: 2px; vertical-align: -.12em; margin-right: .5em; object-fit: cover; box-shadow: 0 0 0 1px var(--line) } .mc-country .flag { width: 18px; height: 13.5px; margin-right: 7px; vertical-align: -2px }
+.country-bars li span { display: flex; align-items: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.country-bars li { grid-template-columns: 10.5em minmax(0,1fr) 2.4em } .map-switch [aria-pressed=true] { background: var(--black); color: var(--paper) }

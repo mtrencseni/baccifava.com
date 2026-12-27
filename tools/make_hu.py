@@ -403,7 +403,7 @@ if '<!-- worldmap:begin -->' in t:
             return f'<title>{cname(name)}: {re.match(r": (\d+)", rest)[1]} előadó</title>'
         return f'<title>{cname(name)}</title>'
     blk = re.sub(r'<title>([^<:]+)(: \d+ speakers?)?</title>', title, blk)
-    blk = re.sub(r'<li><span>([^<]+)</span>', lambda m: f'<li><span>{cname(m[1])}</span>', blk)
+    blk = re.sub(r'<li><span>((?:<img [^>]*>)?)([^<]+)</span>', lambda m: f'<li><span>{m[1]}{cname(m[2])}</span>', blk)  # optional flag
     for o, n in [
         ('<h3 id="map-title">Where our speakers came from</h3>', '<h3 id="map-title">Honnan érkeztek az előadóink</h3>'),
         ('<p>1,367 speakers from 45 countries. The most came from the United States, Hungary and the United Kingdom.</p>',
