@@ -2,7 +2,7 @@
 """Generate the "Speakers by company" wall in index.html from speakers.csv.
 Counts people (not talks), using the company each speaker listed at that edition.
 Rewrites the block between <!-- companies:begin --> and <!-- companies:end -->."""
-import csv, re, collections, html, sys
+import csv, re, collections, html, sys, os
 CSV = '/home/mtrencseni/writing/crafthub-research/data/speakers.csv'
 PAGE = sys.argv[1] if len(sys.argv) > 1 else '/home/mtrencseni/writing/baccifava-site/index.html'
 GROUPS = [
@@ -14,6 +14,13 @@ GROUPS = [
                  ('Mozilla', r'mozilla'), ('Docker', r'docker')]),
 ]
 SHOW = 4
+import json as _json
+_MAN = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'shared', 'people', 'manifest.json') if False else '/home/mtrencseni/writing/baccifava-site/shared/people/manifest.json'
+FACES = _json.load(open(_MAN)) if os.path.exists(_MAN) else {}
+def face(p):
+    f = (FACES.get(p) or {}).get('file')
+    if f: return f'<img class="mini-av" src="shared/people/{f}" alt="" width="28" height="28" loading="lazy">'
+    return f'<span class="mini-av" aria-hidden="true">{"".join(w[0] for w in p.split()[:2]).upper()}</span>'
 # Monochrome brand marks from Simple Icons (CC0), stored in tools/logos-co/.
 import os
 LOGO = {'OpenAI': 'openai', 'Anthropic': 'anthropic', 'NVIDIA': 'nvidia', 'Databricks': 'databricks', 'Google': 'google',
@@ -42,7 +49,7 @@ for group, cos in GROUPS:
             by = collections.defaultdict(list)
             for c, y in sorted(people[p], key=lambda x: (-x[1], x[0])): by[c].append(y)
             ev = '; '.join(f"{c} {', '.join(map(str, sorted(set(ys), reverse=True)))}" for c, ys in by.items())
-            return f'<li><strong>{html.escape(p)}</strong> <span>{html.escape(ev)}</span></li>'
+            return f'<li>{face(p)}<div><strong>{html.escape(p)}</strong> <span>{html.escape(ev)}</span></div></li>'
         shown, rest = order[:SHOW], order[SHOW:]
         more = (f'<details><summary>and {len(rest)} more</summary><ul>{"".join(li(p) for p in rest)}</ul></details>' if rest else '')
         n = len(people)

@@ -207,7 +207,8 @@ h1 span { position: relative }
 #p1, #p0 { max-width: 1200px }
 #p102 img { aspect-ratio: 1016/582 }
 #p39 img { aspect-ratio: 960/398 }
-#p1 img, #p0 img { aspect-ratio: 1200/676 }
+#p0 img { aspect-ratio: 1200/676 }
+#p1 img { aspect-ratio: 1790/1094 }
 #m9 img { aspect-ratio: 1452/968 }
 .inset { max-width: min(75vw, 1280px); margin-inline: auto }
 .note { display: block; margin-top: 1.2em; font-size: clamp(14px,1.08vw,18px); color: var(--muted); line-height: 1.5 }
@@ -775,3 +776,10 @@ dialog:not(#viewer) .circle { border-color: #aaa }
 .flag { width: 1.33em; height: 1em; border-radius: 2px; vertical-align: -.12em; margin-right: .5em; object-fit: cover; box-shadow: 0 0 0 1px var(--line) } .mc-country .flag { width: 18px; height: 13.5px; margin-right: 7px; vertical-align: -2px }
 .country-bars li span { display: flex; align-items: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
 .country-bars li { grid-template-columns: 10.5em minmax(0,1fr) 2.4em } .map-switch [aria-pressed=true] { background: var(--black); color: var(--paper) }
+/* small round speaker photos in company tiles and "On stage" lists */
+.mini-av { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; flex: none; display: inline-grid; place-items: center;
+  background: var(--sunk); border: 1px solid var(--line); color: var(--strong); font: 700 10px var(--mono) }
+.co li { display: flex; gap: 9px; align-items: center }
+.first-year strong { display: flex; align-items: center; gap: .35em }
+.first-year .mini-av { width: 1em; height: 1em; border-width: 2px }
+.chapter .first-year strong img.mini-av { width: clamp(30px, 2.4vw, 44px); height: clamp(30px, 2.4vw, 44px); min-width: 0; max-width: none; aspect-ratio: 1; border-radius: 50%; margin: 0 }
