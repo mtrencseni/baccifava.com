@@ -23,7 +23,7 @@ BAN = ['ban', 'ben', 'ben', 'ban', 'ben', 'ben', 'ban', 'ben', 'ban', 'ben']  # 
 
 # ---- head, paths, language ----
 rep('<html lang="en">', '<html lang="hu">')
-rep('<title>Médea Baccifava · I build events for humans</title>',
+rep('<title>Médea Baccifava · Events for humans</title>',
     '<title>Médea Baccifava · Események, embereknek</title>')
 rep('content="Médea Baccifava’s photo essay on building a family of tech conferences in Budapest, from MLOC.JS and RAMP at Prezi in 2013 to Craft and Compass."',
     'content="Médea Baccifava fotóesszéje arról, hogyan építettünk fel egy tech konferenciacsaládot Budapesten, a Prezinél 2013-ban indult MLOC.JS-től és RAMP-tól a Craftig és a Compassig."')
