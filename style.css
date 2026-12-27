@@ -654,3 +654,29 @@ dialog:not(#viewer) .circle { border-color: #aaa }
 /* chapters without a dated photo: text only */
 .opening.solo { grid-template-columns: minmax(0, 1fr) }
 .opening.solo > div { max-width: 44em }
+/* World map of speaker countries */
+.worldmap { margin-top: clamp(48px, 6vw, 110px) }
+.map { margin: 1.5em 0 0 }
+.map svg { width: 100%; height: auto; display: block }
+.map path { stroke: var(--paper); stroke-width: .6px; vector-effect: non-scaling-stroke; transition: opacity .15s }
+.map path:hover { opacity: .75 }
+.m0 { fill: var(--sunk) } .m1 { fill: #c3eefa } .m2 { fill: #afd5f0 } .m3 { fill: #9dcaeb }
+.m4 { fill: #6aa8db } .m5 { fill: #2f7fc4 } .m6 { fill: #1e4f74 } .m7 { fill: #14303f }
+:root[data-theme=dark] .m0 { fill: #16344a } :root[data-theme=dark] .m1 { fill: #1b4560 } :root[data-theme=dark] .m2 { fill: #215676 }
+:root[data-theme=dark] .m3 { fill: #28689a } :root[data-theme=dark] .m4 { fill: #3f86c6 } :root[data-theme=dark] .m5 { fill: #7db9ea }
+:root[data-theme=dark] .m6 { fill: #afd5f0 } :root[data-theme=dark] .m7 { fill: #e3f4fa }
+.map .bud { fill: #e2b24a; stroke: var(--paper); stroke-width: 2 }
+.map .bud-l { font: 700 4.2px var(--mono); fill: var(--black); paint-order: stroke; stroke: var(--paper); stroke-width: 1.2px }
+.map-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; margin-top: 12px; font: 13px var(--mono); color: var(--muted-c) }
+.map-legend i { display: inline-block; width: 14px; height: 14px; margin-right: 6px; vertical-align: -2px; border-radius: 2px }
+.map-legend i.m1 { background: #c3eefa } .map-legend i.m2 { background: #afd5f0 } .map-legend i.m3 { background: #9dcaeb } .map-legend i.m4 { background: #6aa8db }
+.map-legend i.m5 { background: #2f7fc4 } .map-legend i.m6 { background: #1e4f74 } .map-legend i.m7 { background: #14303f }
+:root[data-theme=dark] .map-legend i.m1 { background: #1b4560 } :root[data-theme=dark] .map-legend i.m2 { background: #215676 } :root[data-theme=dark] .map-legend i.m3 { background: #28689a }
+:root[data-theme=dark] .map-legend i.m4 { background: #3f86c6 } :root[data-theme=dark] .map-legend i.m5 { background: #7db9ea } :root[data-theme=dark] .map-legend i.m6 { background: #afd5f0 } :root[data-theme=dark] .map-legend i.m7 { background: #e3f4fa }
+.map-legend .lab { text-transform: uppercase; letter-spacing: .06em }
+.map-top { margin-top: 2em }
+.map .zoombox { fill: none; stroke: var(--strong); stroke-width: 1px; vector-effect: non-scaling-stroke; stroke-dasharray: 4 3 }
+.map .bud { stroke-width: 1px; vector-effect: non-scaling-stroke }
+.map-legend em { font-style: normal }
+.map.europe { margin: 0 }
+.map.europe svg { border: 1px solid var(--line) }

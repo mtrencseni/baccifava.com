@@ -1,0 +1,5 @@
+- `mb-1.svg` **Common Stem** — The M’s right leg doubles as the spine of the B, balancing a deep V with two full curves.
+- `mb-2.svg` **Drop Cap** — A high-contrast serif M steps down into a B that hangs below its baseline.
+- `mb-3.svg` **Signature** — A forward-leaning M sweeps into a B with a gently bowed crossbar.
+- `mb-4.svg` **Fold** — A wide M sits above a rounded B whose middle stroke folds inward and stops short of the stem.
+- `mb-5.svg` **Inlay** — The M is cut out of the B’s broad spine so the background draws the first initial.
