@@ -55,7 +55,7 @@ rep('<p class="label">Budapest, Hungary <span>/</span> 2013–2027</p>',
     '<p class="label">Budapest <span>/</span> 2013–2027</p>')
 rep('<p class="cta-title" id="cta-title">I want to meet you!</p>', '<p class="cta-title" id="cta-title">Találkozzunk!</p>')
 rep('<small>Budapest</small>', '<small>Budapest</small>')
-rep('<h1 id="title">I build<br><span>events for humans<svg', '<h1 id="title">Eseményeket építek<br><span>embereknek<svg')
+rep('<h1 id="title">I build<br>events for<br><span>humans<svg', '<h1 id="title">Eseményeket<br>építek<br><span>embereknek<svg')
 rep('<p class="dek">Hi, I’m Médea. I helped organize our first JavaScript conference in Budapest in 2013. Come meet the people who built CraftHub with me.</p>',
     '<p class="dek">Szia, Médea vagyok. 2013-ban segítettem megszervezni az első budapesti JavaScript-konferenciánkat. Gyere, ismerd meg azokat, akikkel együtt építettük fel a CraftHubot.</p>')
 rep('aria-label="About Médea Baccifava, co-founder of CraftHub"', 'aria-label="Bemutatkozás: Médea Baccifava, a CraftHub társalapítója"')
