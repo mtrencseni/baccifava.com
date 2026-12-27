@@ -2,3 +2,5 @@
 NOTES.md
 tools/
 .venv/
+.deployignore
+.gitignore
