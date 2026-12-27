@@ -1,0 +1,1436 @@
+<title>Roman MB Monograms</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: contact sheet; each monogram on four grounds, then at masthead and favicon size. */
+:root { --paper:#f3fdfd; --ink:#14303f; --accent:#2f7fc4; --pastel:#c3eefa; --night:#0d1f2b; --night-accent:#7db9ea; --muted:#3f6175; --line:#afd5f0;
+  --sans:"Helvetica Neue",Helvetica,Arial,sans-serif; --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace; color-scheme: light }
+body { background:var(--paper); color:var(--ink); font:16px/1.45 var(--sans); padding-block:40px 64px;
+  padding-left:max(16px, env(safe-area-inset-left, 0px)); padding-right:max(16px, env(safe-area-inset-right, 0px)) }
+header, main { max-width:1500px; margin:0 auto }
+header { margin-bottom:32px }
+h1 { font-size:clamp(36px,5vw,64px); line-height:1; margin:.2em 0 .3em; letter-spacing:-.03em }
+header p { max-width:64ch; margin:0; color:var(--muted) }
+main { display:grid; grid-template-columns:repeat(auto-fill,minmax(270px,1fr)); gap:40px 24px }
+article { display:flex; flex-direction:column; gap:8px; min-width:0 }
+.tiles { display:grid; grid-template-columns:1fr 1fr; gap:6px }
+.t { aspect-ratio:1; display:grid; place-items:center; border:1px solid var(--line) }
+.t svg { width:62%; height:62%; display:block }
+.light { background:var(--paper); color:var(--accent) }
+.dark { background:var(--night); color:var(--night-accent); border-color:var(--night) }
+.pastel { background:var(--pastel); color:var(--ink) }
+.photo { background:url(data:image/jpeg;base64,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) center/cover; color:#fff; border-color:transparent }
+h2 { font-size:21px; margin:8px 0 0; display:flex; gap:10px; align-items:baseline }
+h2 span { font:500 14px var(--mono); color:var(--accent) }
+.by { font:500 12px var(--mono); letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin:0 }
+p { margin:0; color:var(--muted); font-size:15px }
+.mast { display:flex; align-items:center; gap:10px; font-weight:700; font-size:20px; letter-spacing:-.04em; padding:8px 12px; border:1px solid var(--line); background:var(--paper); color:var(--accent) }
+.mast.night { background:var(--night); color:var(--night-accent); border-color:var(--night) }
+.m svg { width:52px; height:52px; display:block }
+.fav { display:flex; align-items:center; gap:10px; font:12px var(--mono); color:var(--muted) }
+.fav span { color:var(--accent); display:block } .f16 svg { width:16px; height:16px; display:block } .f32 svg { width:32px; height:32px; display:block }
+</style>
+<header><h1>Roman monograms</h1>
+<p>Round two, after your Roman references: ten MB monograms drawn from inscriptional capitals, Venetian old style and Italian chancery hands, five by each designer. Each is one shape in a single color, shown on the light page, dark mode, pastel blue and over a photo, then at header and favicon size. Tell me the number you like.</p></header>
+<main><article><div class="tiles">
+<div class="t light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M4 35 H33
+    C35 43 38 50 42 59
+    L75 134 110 51 Q114 42 115 35
+    H144 C173 35 188 46 188 64
+    C188 78 178 89 163 94
+    C183 97 195 109 195 126
+    C195 149 175 165 146 165
+    H97 V160 Q113 159 113 148
+    L111 63 69 167 H65
+    L26 65 21 146 Q20 159 36 160
+    V165 H2 V160 Q12 159 13 146
+    L20 55 C21 45 17 41 4 40 Z
+    M129 43 L130 91 H140
+    C160 91 169 83 169 67
+    C169 48 155 39 129 43 Z
+    M130 99 L131 144
+    C131 154 134 158 147 158
+    C165 158 175 148 175 130
+    C175 110 161 99 140 99 Z"/>
+</svg></div><div class="t dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M4 35 H33
+    C35 43 38 50 42 59
+    L75 134 110 51 Q114 42 115 35
+    H144 C173 35 188 46 188 64
+    C188 78 178 89 163 94
+    C183 97 195 109 195 126
+    C195 149 175 165 146 165
+    H97 V160 Q113 159 113 148
+    L111 63 69 167 H65
+    L26 65 21 146 Q20 159 36 160
+    V165 H2 V160 Q12 159 13 146
+    L20 55 C21 45 17 41 4 40 Z
+    M129 43 L130 91 H140
+    C160 91 169 83 169 67
+    C169 48 155 39 129 43 Z
+    M130 99 L131 144
+    C131 154 134 158 147 158
+    C165 158 175 148 175 130
+    C175 110 161 99 140 99 Z"/>
+</svg></div><div class="t pastel"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M4 35 H33
+    C35 43 38 50 42 59
+    L75 134 110 51 Q114 42 115 35
+    H144 C173 35 188 46 188 64
+    C188 78 178 89 163 94
+    C183 97 195 109 195 126
+    C195 149 175 165 146 165
+    H97 V160 Q113 159 113 148
+    L111 63 69 167 H65
+    L26 65 21 146 Q20 159 36 160
+    V165 H2 V160 Q12 159 13 146
+    L20 55 C21 45 17 41 4 40 Z
+    M129 43 L130 91 H140
+    C160 91 169 83 169 67
+    C169 48 155 39 129 43 Z
+    M130 99 L131 144
+    C131 154 134 158 147 158
+    C165 158 175 148 175 130
+    C175 110 161 99 140 99 Z"/>
+</svg></div><div class="t photo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M4 35 H33
+    C35 43 38 50 42 59
+    L75 134 110 51 Q114 42 115 35
+    H144 C173 35 188 46 188 64
+    C188 78 178 89 163 94
+    C183 97 195 109 195 126
+    C195 149 175 165 146 165
+    H97 V160 Q113 159 113 148
+    L111 63 69 167 H65
+    L26 65 21 146 Q20 159 36 160
+    V165 H2 V160 Q12 159 13 146
+    L20 55 C21 45 17 41 4 40 Z
+    M129 43 L130 91 H140
+    C160 91 169 83 169 67
+    C169 48 155 39 129 43 Z
+    M130 99 L131 144
+    C131 154 134 158 147 158
+    C165 158 175 148 175 130
+    C175 110 161 99 140 99 Z"/>
+</svg></div></div>
+<h2><span>1</span>Lapidaria</h2><p class="by">Astra 6.3</p><p>A broad Roman M shares its right stem with the B, with flared feet and a low central point inspired by the Trajan inscription.</p>
+<div class="mast"><span class="m"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M4 35 H33
+    C35 43 38 50 42 59
+    L75 134 110 51 Q114 42 115 35
+    H144 C173 35 188 46 188 64
+    C188 78 178 89 163 94
+    C183 97 195 109 195 126
+    C195 149 175 165 146 165
+    H97 V160 Q113 159 113 148
+    L111 63 69 167 H65
+    L26 65 21 146 Q20 159 36 160
+    V165 H2 V160 Q12 159 13 146
+    L20 55 C21 45 17 41 4 40 Z
+    M129 43 L130 91 H140
+    C160 91 169 83 169 67
+    C169 48 155 39 129 43 Z
+    M130 99 L131 144
+    C131 154 134 158 147 158
+    C165 158 175 148 175 130
+    C175 110 161 99 140 99 Z"/>
+</svg></span>Médea Baccifava</div>
+<div class="mast night"><span class="m"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M4 35 H33
+    C35 43 38 50 42 59
+    L75 134 110 51 Q114 42 115 35
+    H144 C173 35 188 46 188 64
+    C188 78 178 89 163 94
+    C183 97 195 109 195 126
+    C195 149 175 165 146 165
+    H97 V160 Q113 159 113 148
+    L111 63 69 167 H65
+    L26 65 21 146 Q20 159 36 160
+    V165 H2 V160 Q12 159 13 146
+    L20 55 C21 45 17 41 4 40 Z
+    M129 43 L130 91 H140
+    C160 91 169 83 169 67
+    C169 48 155 39 129 43 Z
+    M130 99 L131 144
+    C131 154 134 158 147 158
+    C165 158 175 148 175 130
+    C175 110 161 99 140 99 Z"/>
+</svg></span>Médea Baccifava</div>
+<div class="fav"><span class="f16"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M4 35 H33
+    C35 43 38 50 42 59
+    L75 134 110 51 Q114 42 115 35
+    H144 C173 35 188 46 188 64
+    C188 78 178 89 163 94
+    C183 97 195 109 195 126
+    C195 149 175 165 146 165
+    H97 V160 Q113 159 113 148
+    L111 63 69 167 H65
+    L26 65 21 146 Q20 159 36 160
+    V165 H2 V160 Q12 159 13 146
+    L20 55 C21 45 17 41 4 40 Z
+    M129 43 L130 91 H140
+    C160 91 169 83 169 67
+    C169 48 155 39 129 43 Z
+    M130 99 L131 144
+    C131 154 134 158 147 158
+    C165 158 175 148 175 130
+    C175 110 161 99 140 99 Z"/>
+</svg></span><span class="f32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M4 35 H33
+    C35 43 38 50 42 59
+    L75 134 110 51 Q114 42 115 35
+    H144 C173 35 188 46 188 64
+    C188 78 178 89 163 94
+    C183 97 195 109 195 126
+    C195 149 175 165 146 165
+    H97 V160 Q113 159 113 148
+    L111 63 69 167 H65
+    L26 65 21 146 Q20 159 36 160
+    V165 H2 V160 Q12 159 13 146
+    L20 55 C21 45 17 41 4 40 Z
+    M129 43 L130 91 H140
+    C160 91 169 83 169 67
+    C169 48 155 39 129 43 Z
+    M130 99 L131 144
+    C131 154 134 158 147 158
+    C165 158 175 148 175 130
+    C175 110 161 99 140 99 Z"/>
+</svg></span> favicon sizes</div></article><article><div class="tiles">
+<div class="t light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" d="
+    M4 40 H26 L54 125 82 40 H100 V45
+    Q92 48 92 56 V144 Q92 152 101 155
+    V160 H67 V155 Q76 152 76 144
+    V81 L50 161 H45 L18 79
+    V144 Q18 152 26 155 V160 H2 V155
+    Q10 152 10 144 V56 Q10 48 4 45 Z"/>
+  <path fill="currentColor" d="
+    M112 88 L122 99 112 110 102 99 Z"/>
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M124 40 H154
+    C178 40 190 51 190 67
+    C190 80 183 89 171 95
+    C186 98 197 109 197 125
+    C197 147 181 160 155 160
+    H124 V155 Q132 152 132 144
+    V56 Q132 48 124 45 Z
+    M148 47 V92 H154
+    C167 92 173 83 173 69
+    C173 56 166 47 153 47 Z
+    M148 100 V145 Q148 153 155 153
+    C171 153 179 144 179 127
+    C179 109 169 100 153 100 Z"/>
+</svg></div><div class="t dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" d="
+    M4 40 H26 L54 125 82 40 H100 V45
+    Q92 48 92 56 V144 Q92 152 101 155
+    V160 H67 V155 Q76 152 76 144
+    V81 L50 161 H45 L18 79
+    V144 Q18 152 26 155 V160 H2 V155
+    Q10 152 10 144 V56 Q10 48 4 45 Z"/>
+  <path fill="currentColor" d="
+    M112 88 L122 99 112 110 102 99 Z"/>
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M124 40 H154
+    C178 40 190 51 190 67
+    C190 80 183 89 171 95
+    C186 98 197 109 197 125
+    C197 147 181 160 155 160
+    H124 V155 Q132 152 132 144
+    V56 Q132 48 124 45 Z
+    M148 47 V92 H154
+    C167 92 173 83 173 69
+    C173 56 166 47 153 47 Z
+    M148 100 V145 Q148 153 155 153
+    C171 153 179 144 179 127
+    C179 109 169 100 153 100 Z"/>
+</svg></div><div class="t pastel"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" d="
+    M4 40 H26 L54 125 82 40 H100 V45
+    Q92 48 92 56 V144 Q92 152 101 155
+    V160 H67 V155 Q76 152 76 144
+    V81 L50 161 H45 L18 79
+    V144 Q18 152 26 155 V160 H2 V155
+    Q10 152 10 144 V56 Q10 48 4 45 Z"/>
+  <path fill="currentColor" d="
+    M112 88 L122 99 112 110 102 99 Z"/>
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M124 40 H154
+    C178 40 190 51 190 67
+    C190 80 183 89 171 95
+    C186 98 197 109 197 125
+    C197 147 181 160 155 160
+    H124 V155 Q132 152 132 144
+    V56 Q132 48 124 45 Z
+    M148 47 V92 H154
+    C167 92 173 83 173 69
+    C173 56 166 47 153 47 Z
+    M148 100 V145 Q148 153 155 153
+    C171 153 179 144 179 127
+    C179 109 169 100 153 100 Z"/>
+</svg></div><div class="t photo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" d="
+    M4 40 H26 L54 125 82 40 H100 V45
+    Q92 48 92 56 V144 Q92 152 101 155
+    V160 H67 V155 Q76 152 76 144
+    V81 L50 161 H45 L18 79
+    V144 Q18 152 26 155 V160 H2 V155
+    Q10 152 10 144 V56 Q10 48 4 45 Z"/>
+  <path fill="currentColor" d="
+    M112 88 L122 99 112 110 102 99 Z"/>
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M124 40 H154
+    C178 40 190 51 190 67
+    C190 80 183 89 171 95
+    C186 98 197 109 197 125
+    C197 147 181 160 155 160
+    H124 V155 Q132 152 132 144
+    V56 Q132 48 124 45 Z
+    M148 47 V92 H154
+    C167 92 173 83 173 69
+    C173 56 166 47 153 47 Z
+    M148 100 V145 Q148 153 155 153
+    C171 153 179 144 179 127
+    C179 109 169 100 153 100 Z"/>
+</svg></div></div>
+<h2><span>2</span>Punto inciso</h2><p class="by">Astra 6.3</p><p>A diamond interpunct separates two narrow capitals with the upright rhythm of Roman numerals.</p>
+<div class="mast"><span class="m"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" d="
+    M4 40 H26 L54 125 82 40 H100 V45
+    Q92 48 92 56 V144 Q92 152 101 155
+    V160 H67 V155 Q76 152 76 144
+    V81 L50 161 H45 L18 79
+    V144 Q18 152 26 155 V160 H2 V155
+    Q10 152 10 144 V56 Q10 48 4 45 Z"/>
+  <path fill="currentColor" d="
+    M112 88 L122 99 112 110 102 99 Z"/>
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M124 40 H154
+    C178 40 190 51 190 67
+    C190 80 183 89 171 95
+    C186 98 197 109 197 125
+    C197 147 181 160 155 160
+    H124 V155 Q132 152 132 144
+    V56 Q132 48 124 45 Z
+    M148 47 V92 H154
+    C167 92 173 83 173 69
+    C173 56 166 47 153 47 Z
+    M148 100 V145 Q148 153 155 153
+    C171 153 179 144 179 127
+    C179 109 169 100 153 100 Z"/>
+</svg></span>Médea Baccifava</div>
+<div class="mast night"><span class="m"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" d="
+    M4 40 H26 L54 125 82 40 H100 V45
+    Q92 48 92 56 V144 Q92 152 101 155
+    V160 H67 V155 Q76 152 76 144
+    V81 L50 161 H45 L18 79
+    V144 Q18 152 26 155 V160 H2 V155
+    Q10 152 10 144 V56 Q10 48 4 45 Z"/>
+  <path fill="currentColor" d="
+    M112 88 L122 99 112 110 102 99 Z"/>
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M124 40 H154
+    C178 40 190 51 190 67
+    C190 80 183 89 171 95
+    C186 98 197 109 197 125
+    C197 147 181 160 155 160
+    H124 V155 Q132 152 132 144
+    V56 Q132 48 124 45 Z
+    M148 47 V92 H154
+    C167 92 173 83 173 69
+    C173 56 166 47 153 47 Z
+    M148 100 V145 Q148 153 155 153
+    C171 153 179 144 179 127
+    C179 109 169 100 153 100 Z"/>
+</svg></span>Médea Baccifava</div>
+<div class="fav"><span class="f16"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" d="
+    M4 40 H26 L54 125 82 40 H100 V45
+    Q92 48 92 56 V144 Q92 152 101 155
+    V160 H67 V155 Q76 152 76 144
+    V81 L50 161 H45 L18 79
+    V144 Q18 152 26 155 V160 H2 V155
+    Q10 152 10 144 V56 Q10 48 4 45 Z"/>
+  <path fill="currentColor" d="
+    M112 88 L122 99 112 110 102 99 Z"/>
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M124 40 H154
+    C178 40 190 51 190 67
+    C190 80 183 89 171 95
+    C186 98 197 109 197 125
+    C197 147 181 160 155 160
+    H124 V155 Q132 152 132 144
+    V56 Q132 48 124 45 Z
+    M148 47 V92 H154
+    C167 92 173 83 173 69
+    C173 56 166 47 153 47 Z
+    M148 100 V145 Q148 153 155 153
+    C171 153 179 144 179 127
+    C179 109 169 100 153 100 Z"/>
+</svg></span><span class="f32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" d="
+    M4 40 H26 L54 125 82 40 H100 V45
+    Q92 48 92 56 V144 Q92 152 101 155
+    V160 H67 V155 Q76 152 76 144
+    V81 L50 161 H45 L18 79
+    V144 Q18 152 26 155 V160 H2 V155
+    Q10 152 10 144 V56 Q10 48 4 45 Z"/>
+  <path fill="currentColor" d="
+    M112 88 L122 99 112 110 102 99 Z"/>
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M124 40 H154
+    C178 40 190 51 190 67
+    C190 80 183 89 171 95
+    C186 98 197 109 197 125
+    C197 147 181 160 155 160
+    H124 V155 Q132 152 132 144
+    V56 Q132 48 124 45 Z
+    M148 47 V92 H154
+    C167 92 173 83 173 69
+    C173 56 166 47 153 47 Z
+    M148 100 V145 Q148 153 155 153
+    C171 153 179 144 179 127
+    C179 109 169 100 153 100 Z"/>
+</svg></span> favicon sizes</div></article><article><div class="tiles">
+<div class="t light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M9 10 Q22 11 36 10
+    C37 17 42 27 47 37
+    L73 91 C86 64 102 31 108 10
+    Q120 11 133 10 V15
+    C121 16 120 19 120 29
+    L123 80 137 80
+    C163 80 179 87 179 105
+    C179 117 169 126 156 130
+    C175 132 188 142 188 157
+    C188 179 168 191 139 191
+    Q102 190 83 191 L84 185
+    C102 184 106 182 106 170
+    V99 Q106 86 90 87 V81
+    Q106 80 105 70 L103 36
+    C89 65 76 93 65 122 L61 123
+    Q58 114 52 100 L26 39
+    L23 99 C23 112 24 113 39 115
+    V121 Q21 120 4 121 V115
+    C12 114 14 112 15 99
+    L20 32 C21 20 20 17 9 15 Z
+    M123 88 V127 H132
+    C151 127 161 120 161 107
+    C161 92 148 83 123 88 Z
+    M123 135 V170
+    C123 180 127 184 140 184
+    C158 184 169 176 169 160
+    C169 142 153 132 123 135 Z"/>
+</svg></div><div class="t dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M9 10 Q22 11 36 10
+    C37 17 42 27 47 37
+    L73 91 C86 64 102 31 108 10
+    Q120 11 133 10 V15
+    C121 16 120 19 120 29
+    L123 80 137 80
+    C163 80 179 87 179 105
+    C179 117 169 126 156 130
+    C175 132 188 142 188 157
+    C188 179 168 191 139 191
+    Q102 190 83 191 L84 185
+    C102 184 106 182 106 170
+    V99 Q106 86 90 87 V81
+    Q106 80 105 70 L103 36
+    C89 65 76 93 65 122 L61 123
+    Q58 114 52 100 L26 39
+    L23 99 C23 112 24 113 39 115
+    V121 Q21 120 4 121 V115
+    C12 114 14 112 15 99
+    L20 32 C21 20 20 17 9 15 Z
+    M123 88 V127 H132
+    C151 127 161 120 161 107
+    C161 92 148 83 123 88 Z
+    M123 135 V170
+    C123 180 127 184 140 184
+    C158 184 169 176 169 160
+    C169 142 153 132 123 135 Z"/>
+</svg></div><div class="t pastel"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M9 10 Q22 11 36 10
+    C37 17 42 27 47 37
+    L73 91 C86 64 102 31 108 10
+    Q120 11 133 10 V15
+    C121 16 120 19 120 29
+    L123 80 137 80
+    C163 80 179 87 179 105
+    C179 117 169 126 156 130
+    C175 132 188 142 188 157
+    C188 179 168 191 139 191
+    Q102 190 83 191 L84 185
+    C102 184 106 182 106 170
+    V99 Q106 86 90 87 V81
+    Q106 80 105 70 L103 36
+    C89 65 76 93 65 122 L61 123
+    Q58 114 52 100 L26 39
+    L23 99 C23 112 24 113 39 115
+    V121 Q21 120 4 121 V115
+    C12 114 14 112 15 99
+    L20 32 C21 20 20 17 9 15 Z
+    M123 88 V127 H132
+    C151 127 161 120 161 107
+    C161 92 148 83 123 88 Z
+    M123 135 V170
+    C123 180 127 184 140 184
+    C158 184 169 176 169 160
+    C169 142 153 132 123 135 Z"/>
+</svg></div><div class="t photo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M9 10 Q22 11 36 10
+    C37 17 42 27 47 37
+    L73 91 C86 64 102 31 108 10
+    Q120 11 133 10 V15
+    C121 16 120 19 120 29
+    L123 80 137 80
+    C163 80 179 87 179 105
+    C179 117 169 126 156 130
+    C175 132 188 142 188 157
+    C188 179 168 191 139 191
+    Q102 190 83 191 L84 185
+    C102 184 106 182 106 170
+    V99 Q106 86 90 87 V81
+    Q106 80 105 70 L103 36
+    C89 65 76 93 65 122 L61 123
+    Q58 114 52 100 L26 39
+    L23 99 C23 112 24 113 39 115
+    V121 Q21 120 4 121 V115
+    C12 114 14 112 15 99
+    L20 32 C21 20 20 17 9 15 Z
+    M123 88 V127 H132
+    C151 127 161 120 161 107
+    C161 92 148 83 123 88 Z
+    M123 135 V170
+    C123 180 127 184 140 184
+    C158 184 169 176 169 160
+    C169 142 153 132 123 135 Z"/>
+</svg></div></div>
+<h2><span>3</span>Aldina</h2><p class="by">Astra 6.3</p><p>The M’s right foot becomes the head of the B in a stepped pair drawn with the soft curves of Venetian Old Style type.</p>
+<div class="mast"><span class="m"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M9 10 Q22 11 36 10
+    C37 17 42 27 47 37
+    L73 91 C86 64 102 31 108 10
+    Q120 11 133 10 V15
+    C121 16 120 19 120 29
+    L123 80 137 80
+    C163 80 179 87 179 105
+    C179 117 169 126 156 130
+    C175 132 188 142 188 157
+    C188 179 168 191 139 191
+    Q102 190 83 191 L84 185
+    C102 184 106 182 106 170
+    V99 Q106 86 90 87 V81
+    Q106 80 105 70 L103 36
+    C89 65 76 93 65 122 L61 123
+    Q58 114 52 100 L26 39
+    L23 99 C23 112 24 113 39 115
+    V121 Q21 120 4 121 V115
+    C12 114 14 112 15 99
+    L20 32 C21 20 20 17 9 15 Z
+    M123 88 V127 H132
+    C151 127 161 120 161 107
+    C161 92 148 83 123 88 Z
+    M123 135 V170
+    C123 180 127 184 140 184
+    C158 184 169 176 169 160
+    C169 142 153 132 123 135 Z"/>
+</svg></span>Médea Baccifava</div>
+<div class="mast night"><span class="m"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M9 10 Q22 11 36 10
+    C37 17 42 27 47 37
+    L73 91 C86 64 102 31 108 10
+    Q120 11 133 10 V15
+    C121 16 120 19 120 29
+    L123 80 137 80
+    C163 80 179 87 179 105
+    C179 117 169 126 156 130
+    C175 132 188 142 188 157
+    C188 179 168 191 139 191
+    Q102 190 83 191 L84 185
+    C102 184 106 182 106 170
+    V99 Q106 86 90 87 V81
+    Q106 80 105 70 L103 36
+    C89 65 76 93 65 122 L61 123
+    Q58 114 52 100 L26 39
+    L23 99 C23 112 24 113 39 115
+    V121 Q21 120 4 121 V115
+    C12 114 14 112 15 99
+    L20 32 C21 20 20 17 9 15 Z
+    M123 88 V127 H132
+    C151 127 161 120 161 107
+    C161 92 148 83 123 88 Z
+    M123 135 V170
+    C123 180 127 184 140 184
+    C158 184 169 176 169 160
+    C169 142 153 132 123 135 Z"/>
+</svg></span>Médea Baccifava</div>
+<div class="fav"><span class="f16"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M9 10 Q22 11 36 10
+    C37 17 42 27 47 37
+    L73 91 C86 64 102 31 108 10
+    Q120 11 133 10 V15
+    C121 16 120 19 120 29
+    L123 80 137 80
+    C163 80 179 87 179 105
+    C179 117 169 126 156 130
+    C175 132 188 142 188 157
+    C188 179 168 191 139 191
+    Q102 190 83 191 L84 185
+    C102 184 106 182 106 170
+    V99 Q106 86 90 87 V81
+    Q106 80 105 70 L103 36
+    C89 65 76 93 65 122 L61 123
+    Q58 114 52 100 L26 39
+    L23 99 C23 112 24 113 39 115
+    V121 Q21 120 4 121 V115
+    C12 114 14 112 15 99
+    L20 32 C21 20 20 17 9 15 Z
+    M123 88 V127 H132
+    C151 127 161 120 161 107
+    C161 92 148 83 123 88 Z
+    M123 135 V170
+    C123 180 127 184 140 184
+    C158 184 169 176 169 160
+    C169 142 153 132 123 135 Z"/>
+</svg></span><span class="f32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M9 10 Q22 11 36 10
+    C37 17 42 27 47 37
+    L73 91 C86 64 102 31 108 10
+    Q120 11 133 10 V15
+    C121 16 120 19 120 29
+    L123 80 137 80
+    C163 80 179 87 179 105
+    C179 117 169 126 156 130
+    C175 132 188 142 188 157
+    C188 179 168 191 139 191
+    Q102 190 83 191 L84 185
+    C102 184 106 182 106 170
+    V99 Q106 86 90 87 V81
+    Q106 80 105 70 L103 36
+    C89 65 76 93 65 122 L61 123
+    Q58 114 52 100 L26 39
+    L23 99 C23 112 24 113 39 115
+    V121 Q21 120 4 121 V115
+    C12 114 14 112 15 99
+    L20 32 C21 20 20 17 9 15 Z
+    M123 88 V127 H132
+    C151 127 161 120 161 107
+    C161 92 148 83 123 88 Z
+    M123 135 V170
+    C123 180 127 184 140 184
+    C158 184 169 176 169 160
+    C169 142 153 132 123 135 Z"/>
+</svg></span> favicon sizes</div></article><article><div class="tiles">
+<div class="t light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M3 131 L4 125
+    C14 123 18 119 23 106
+    L46 47 Q49 38 33 38 L34 32
+    Q51 32 63 29
+    C62 42 64 57 65 66
+    L69 103 125 29
+    C137 26 147 24 157 24
+    C180 24 195 32 193 49
+    C191 66 172 79 149 85
+    C170 88 185 101 183 122
+    C181 151 152 173 119 173
+    C86 173 62 154 40 154
+    C27 154 20 160 20 166
+    C20 170 24 173 31 173
+    C29 179 25 182 19 182
+    C12 182 8 177 8 170
+    C8 156 25 144 47 144
+    C63 144 80 150 95 155
+    L123 45
+    C101 73 78 104 59 133
+    L55 134 47 67 32 107
+    C27 121 29 123 42 125
+    L41 131 Q22 129 3 131 Z
+    M142 33 L111 160
+    C140 169 162 152 163 123
+    C164 100 152 90 135 90
+    L137 82
+    C158 79 173 66 174 48
+    C175 35 163 28 142 33 Z"/>
+</svg></div><div class="t dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M3 131 L4 125
+    C14 123 18 119 23 106
+    L46 47 Q49 38 33 38 L34 32
+    Q51 32 63 29
+    C62 42 64 57 65 66
+    L69 103 125 29
+    C137 26 147 24 157 24
+    C180 24 195 32 193 49
+    C191 66 172 79 149 85
+    C170 88 185 101 183 122
+    C181 151 152 173 119 173
+    C86 173 62 154 40 154
+    C27 154 20 160 20 166
+    C20 170 24 173 31 173
+    C29 179 25 182 19 182
+    C12 182 8 177 8 170
+    C8 156 25 144 47 144
+    C63 144 80 150 95 155
+    L123 45
+    C101 73 78 104 59 133
+    L55 134 47 67 32 107
+    C27 121 29 123 42 125
+    L41 131 Q22 129 3 131 Z
+    M142 33 L111 160
+    C140 169 162 152 163 123
+    C164 100 152 90 135 90
+    L137 82
+    C158 79 173 66 174 48
+    C175 35 163 28 142 33 Z"/>
+</svg></div><div class="t pastel"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M3 131 L4 125
+    C14 123 18 119 23 106
+    L46 47 Q49 38 33 38 L34 32
+    Q51 32 63 29
+    C62 42 64 57 65 66
+    L69 103 125 29
+    C137 26 147 24 157 24
+    C180 24 195 32 193 49
+    C191 66 172 79 149 85
+    C170 88 185 101 183 122
+    C181 151 152 173 119 173
+    C86 173 62 154 40 154
+    C27 154 20 160 20 166
+    C20 170 24 173 31 173
+    C29 179 25 182 19 182
+    C12 182 8 177 8 170
+    C8 156 25 144 47 144
+    C63 144 80 150 95 155
+    L123 45
+    C101 73 78 104 59 133
+    L55 134 47 67 32 107
+    C27 121 29 123 42 125
+    L41 131 Q22 129 3 131 Z
+    M142 33 L111 160
+    C140 169 162 152 163 123
+    C164 100 152 90 135 90
+    L137 82
+    C158 79 173 66 174 48
+    C175 35 163 28 142 33 Z"/>
+</svg></div><div class="t photo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M3 131 L4 125
+    C14 123 18 119 23 106
+    L46 47 Q49 38 33 38 L34 32
+    Q51 32 63 29
+    C62 42 64 57 65 66
+    L69 103 125 29
+    C137 26 147 24 157 24
+    C180 24 195 32 193 49
+    C191 66 172 79 149 85
+    C170 88 185 101 183 122
+    C181 151 152 173 119 173
+    C86 173 62 154 40 154
+    C27 154 20 160 20 166
+    C20 170 24 173 31 173
+    C29 179 25 182 19 182
+    C12 182 8 177 8 170
+    C8 156 25 144 47 144
+    C63 144 80 150 95 155
+    L123 45
+    C101 73 78 104 59 133
+    L55 134 47 67 32 107
+    C27 121 29 123 42 125
+    L41 131 Q22 129 3 131 Z
+    M142 33 L111 160
+    C140 169 162 152 163 123
+    C164 100 152 90 135 90
+    L137 82
+    C158 79 173 66 174 48
+    C175 35 163 28 142 33 Z"/>
+</svg></div></div>
+<h2><span>4</span>Corsiva</h2><p class="by">Astra 6.3</p><p>The lower bowl of a sloping B sweeps back under the M in a single pen flourish.</p>
+<div class="mast"><span class="m"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M3 131 L4 125
+    C14 123 18 119 23 106
+    L46 47 Q49 38 33 38 L34 32
+    Q51 32 63 29
+    C62 42 64 57 65 66
+    L69 103 125 29
+    C137 26 147 24 157 24
+    C180 24 195 32 193 49
+    C191 66 172 79 149 85
+    C170 88 185 101 183 122
+    C181 151 152 173 119 173
+    C86 173 62 154 40 154
+    C27 154 20 160 20 166
+    C20 170 24 173 31 173
+    C29 179 25 182 19 182
+    C12 182 8 177 8 170
+    C8 156 25 144 47 144
+    C63 144 80 150 95 155
+    L123 45
+    C101 73 78 104 59 133
+    L55 134 47 67 32 107
+    C27 121 29 123 42 125
+    L41 131 Q22 129 3 131 Z
+    M142 33 L111 160
+    C140 169 162 152 163 123
+    C164 100 152 90 135 90
+    L137 82
+    C158 79 173 66 174 48
+    C175 35 163 28 142 33 Z"/>
+</svg></span>Médea Baccifava</div>
+<div class="mast night"><span class="m"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M3 131 L4 125
+    C14 123 18 119 23 106
+    L46 47 Q49 38 33 38 L34 32
+    Q51 32 63 29
+    C62 42 64 57 65 66
+    L69 103 125 29
+    C137 26 147 24 157 24
+    C180 24 195 32 193 49
+    C191 66 172 79 149 85
+    C170 88 185 101 183 122
+    C181 151 152 173 119 173
+    C86 173 62 154 40 154
+    C27 154 20 160 20 166
+    C20 170 24 173 31 173
+    C29 179 25 182 19 182
+    C12 182 8 177 8 170
+    C8 156 25 144 47 144
+    C63 144 80 150 95 155
+    L123 45
+    C101 73 78 104 59 133
+    L55 134 47 67 32 107
+    C27 121 29 123 42 125
+    L41 131 Q22 129 3 131 Z
+    M142 33 L111 160
+    C140 169 162 152 163 123
+    C164 100 152 90 135 90
+    L137 82
+    C158 79 173 66 174 48
+    C175 35 163 28 142 33 Z"/>
+</svg></span>Médea Baccifava</div>
+<div class="fav"><span class="f16"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M3 131 L4 125
+    C14 123 18 119 23 106
+    L46 47 Q49 38 33 38 L34 32
+    Q51 32 63 29
+    C62 42 64 57 65 66
+    L69 103 125 29
+    C137 26 147 24 157 24
+    C180 24 195 32 193 49
+    C191 66 172 79 149 85
+    C170 88 185 101 183 122
+    C181 151 152 173 119 173
+    C86 173 62 154 40 154
+    C27 154 20 160 20 166
+    C20 170 24 173 31 173
+    C29 179 25 182 19 182
+    C12 182 8 177 8 170
+    C8 156 25 144 47 144
+    C63 144 80 150 95 155
+    L123 45
+    C101 73 78 104 59 133
+    L55 134 47 67 32 107
+    C27 121 29 123 42 125
+    L41 131 Q22 129 3 131 Z
+    M142 33 L111 160
+    C140 169 162 152 163 123
+    C164 100 152 90 135 90
+    L137 82
+    C158 79 173 66 174 48
+    C175 35 163 28 142 33 Z"/>
+</svg></span><span class="f32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M3 131 L4 125
+    C14 123 18 119 23 106
+    L46 47 Q49 38 33 38 L34 32
+    Q51 32 63 29
+    C62 42 64 57 65 66
+    L69 103 125 29
+    C137 26 147 24 157 24
+    C180 24 195 32 193 49
+    C191 66 172 79 149 85
+    C170 88 185 101 183 122
+    C181 151 152 173 119 173
+    C86 173 62 154 40 154
+    C27 154 20 160 20 166
+    C20 170 24 173 31 173
+    C29 179 25 182 19 182
+    C12 182 8 177 8 170
+    C8 156 25 144 47 144
+    C63 144 80 150 95 155
+    L123 45
+    C101 73 78 104 59 133
+    L55 134 47 67 32 107
+    C27 121 29 123 42 125
+    L41 131 Q22 129 3 131 Z
+    M142 33 L111 160
+    C140 169 162 152 163 123
+    C164 100 152 90 135 90
+    L137 82
+    C158 79 173 66 174 48
+    C175 35 163 28 142 33 Z"/>
+</svg></span> favicon sizes</div></article><article><div class="tiles">
+<div class="t light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M100 3
+    A97 97 0 1 1 100 197
+    A97 97 0 1 1 100 3 Z
+    M100 11
+    A89 89 0 1 0 100 189
+    A89 89 0 1 0 100 11 Z"/>
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M35 54 Q44 45 56 39
+    L83 119 108 26
+    C142 29 164 47 164 69
+    C164 82 156 92 141 97
+    C158 100 169 111 169 126
+    C169 152 140 173 94 174
+    V168 Q108 167 108 153
+    V59 L78 163 H74 L48 73
+    V131 Q48 149 61 156 V163
+    Q44 153 34 141 V135
+    Q40 139 40 130 V68
+    Q40 58 35 60 Z
+    M124 38 V93
+    C141 92 147 85 147 69
+    C147 55 139 44 124 38 Z
+    M124 101 V162
+    C142 155 152 143 152 125
+    C152 108 141 101 124 101 Z"/>
+</svg></div><div class="t dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M100 3
+    A97 97 0 1 1 100 197
+    A97 97 0 1 1 100 3 Z
+    M100 11
+    A89 89 0 1 0 100 189
+    A89 89 0 1 0 100 11 Z"/>
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M35 54 Q44 45 56 39
+    L83 119 108 26
+    C142 29 164 47 164 69
+    C164 82 156 92 141 97
+    C158 100 169 111 169 126
+    C169 152 140 173 94 174
+    V168 Q108 167 108 153
+    V59 L78 163 H74 L48 73
+    V131 Q48 149 61 156 V163
+    Q44 153 34 141 V135
+    Q40 139 40 130 V68
+    Q40 58 35 60 Z
+    M124 38 V93
+    C141 92 147 85 147 69
+    C147 55 139 44 124 38 Z
+    M124 101 V162
+    C142 155 152 143 152 125
+    C152 108 141 101 124 101 Z"/>
+</svg></div><div class="t pastel"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M100 3
+    A97 97 0 1 1 100 197
+    A97 97 0 1 1 100 3 Z
+    M100 11
+    A89 89 0 1 0 100 189
+    A89 89 0 1 0 100 11 Z"/>
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M35 54 Q44 45 56 39
+    L83 119 108 26
+    C142 29 164 47 164 69
+    C164 82 156 92 141 97
+    C158 100 169 111 169 126
+    C169 152 140 173 94 174
+    V168 Q108 167 108 153
+    V59 L78 163 H74 L48 73
+    V131 Q48 149 61 156 V163
+    Q44 153 34 141 V135
+    Q40 139 40 130 V68
+    Q40 58 35 60 Z
+    M124 38 V93
+    C141 92 147 85 147 69
+    C147 55 139 44 124 38 Z
+    M124 101 V162
+    C142 155 152 143 152 125
+    C152 108 141 101 124 101 Z"/>
+</svg></div><div class="t photo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M100 3
+    A97 97 0 1 1 100 197
+    A97 97 0 1 1 100 3 Z
+    M100 11
+    A89 89 0 1 0 100 189
+    A89 89 0 1 0 100 11 Z"/>
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M35 54 Q44 45 56 39
+    L83 119 108 26
+    C142 29 164 47 164 69
+    C164 82 156 92 141 97
+    C158 100 169 111 169 126
+    C169 152 140 173 94 174
+    V168 Q108 167 108 153
+    V59 L78 163 H74 L48 73
+    V131 Q48 149 61 156 V163
+    Q44 153 34 141 V135
+    Q40 139 40 130 V68
+    Q40 58 35 60 Z
+    M124 38 V93
+    C141 92 147 85 147 69
+    C147 55 139 44 124 38 Z
+    M124 101 V162
+    C142 155 152 143 152 125
+    C152 108 141 101 124 101 Z"/>
+</svg></div></div>
+<h2><span>5</span>Sigillo</h2><p class="by">Astra 6.3</p><p>The serifs of the M and both bowls of the B follow the rim of a round signet.</p>
+<div class="mast"><span class="m"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M100 3
+    A97 97 0 1 1 100 197
+    A97 97 0 1 1 100 3 Z
+    M100 11
+    A89 89 0 1 0 100 189
+    A89 89 0 1 0 100 11 Z"/>
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M35 54 Q44 45 56 39
+    L83 119 108 26
+    C142 29 164 47 164 69
+    C164 82 156 92 141 97
+    C158 100 169 111 169 126
+    C169 152 140 173 94 174
+    V168 Q108 167 108 153
+    V59 L78 163 H74 L48 73
+    V131 Q48 149 61 156 V163
+    Q44 153 34 141 V135
+    Q40 139 40 130 V68
+    Q40 58 35 60 Z
+    M124 38 V93
+    C141 92 147 85 147 69
+    C147 55 139 44 124 38 Z
+    M124 101 V162
+    C142 155 152 143 152 125
+    C152 108 141 101 124 101 Z"/>
+</svg></span>Médea Baccifava</div>
+<div class="mast night"><span class="m"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M100 3
+    A97 97 0 1 1 100 197
+    A97 97 0 1 1 100 3 Z
+    M100 11
+    A89 89 0 1 0 100 189
+    A89 89 0 1 0 100 11 Z"/>
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M35 54 Q44 45 56 39
+    L83 119 108 26
+    C142 29 164 47 164 69
+    C164 82 156 92 141 97
+    C158 100 169 111 169 126
+    C169 152 140 173 94 174
+    V168 Q108 167 108 153
+    V59 L78 163 H74 L48 73
+    V131 Q48 149 61 156 V163
+    Q44 153 34 141 V135
+    Q40 139 40 130 V68
+    Q40 58 35 60 Z
+    M124 38 V93
+    C141 92 147 85 147 69
+    C147 55 139 44 124 38 Z
+    M124 101 V162
+    C142 155 152 143 152 125
+    C152 108 141 101 124 101 Z"/>
+</svg></span>Médea Baccifava</div>
+<div class="fav"><span class="f16"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M100 3
+    A97 97 0 1 1 100 197
+    A97 97 0 1 1 100 3 Z
+    M100 11
+    A89 89 0 1 0 100 189
+    A89 89 0 1 0 100 11 Z"/>
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M35 54 Q44 45 56 39
+    L83 119 108 26
+    C142 29 164 47 164 69
+    C164 82 156 92 141 97
+    C158 100 169 111 169 126
+    C169 152 140 173 94 174
+    V168 Q108 167 108 153
+    V59 L78 163 H74 L48 73
+    V131 Q48 149 61 156 V163
+    Q44 153 34 141 V135
+    Q40 139 40 130 V68
+    Q40 58 35 60 Z
+    M124 38 V93
+    C141 92 147 85 147 69
+    C147 55 139 44 124 38 Z
+    M124 101 V162
+    C142 155 152 143 152 125
+    C152 108 141 101 124 101 Z"/>
+</svg></span><span class="f32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M100 3
+    A97 97 0 1 1 100 197
+    A97 97 0 1 1 100 3 Z
+    M100 11
+    A89 89 0 1 0 100 189
+    A89 89 0 1 0 100 11 Z"/>
+  <path fill="currentColor" fill-rule="evenodd" d="
+    M35 54 Q44 45 56 39
+    L83 119 108 26
+    C142 29 164 47 164 69
+    C164 82 156 92 141 97
+    C158 100 169 111 169 126
+    C169 152 140 173 94 174
+    V168 Q108 167 108 153
+    V59 L78 163 H74 L48 73
+    V131 Q48 149 61 156 V163
+    Q44 153 34 141 V135
+    Q40 139 40 130 V68
+    Q40 58 35 60 Z
+    M124 38 V93
+    C141 92 147 85 147 69
+    C147 55 139 44 124 38 Z
+    M124 101 V162
+    C142 155 152 143 152 125
+    C152 108 141 101 124 101 Z"/>
+</svg></span> favicon sizes</div></article><article><div class="tiles">
+<div class="t light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M14.33 19.8L17.16 19.8L35.57 65.14L57.64 19.8L67.65 19.8L67.65 70.76C67.65 76.24 67.65 78.08 67.65 78.41L67.65 80.2C67.65 79.54 59.72 79.54 54.53 80.2L54.53 78.41C57.75 78.08 59.72 76.24 59.72 70.76L59.72 25.72L33.2 80.2L16.74 39.68L13.59 70.76C13.03 76.24 14.42 78.08 17.35 78.41L17.35 80.2C12.63 79.54 8.19 79.54 3 80.2L3 78.41C6.22 78.08 8.59 76.24 9.15 70.76Z
+    M59.72 19.8L74.76 19.8C84.51 19.8 91.34 26.04 91.34 33.99C91.34 41.09 87.29 46.16 82.34 48.19C91.43 49.48 97 55.23 97 64.92C97 74.12 89.02 80.2 77.04 80.2L54.53 80.2L54.53 78.41C57.75 78.08 59.72 76.24 59.72 70.76L59.72 19.8Z
+    M67.65 46.35L72.22 46.35C78.69 46.35 83.98 41.66 83.98 34.63C83.98 27.94 79.27 23.48 72.22 23.48L67.65 23.48Z
+    M67.65 72.98C67.65 75.58 68.83 76.52 73.17 76.52C82.6 76.52 88.88 71.49 88.88 63.27C88.88 55.99 82.91 50.03 73.17 50.03L67.65 50.03Z"/>
+</svg></div><div class="t dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M14.33 19.8L17.16 19.8L35.57 65.14L57.64 19.8L67.65 19.8L67.65 70.76C67.65 76.24 67.65 78.08 67.65 78.41L67.65 80.2C67.65 79.54 59.72 79.54 54.53 80.2L54.53 78.41C57.75 78.08 59.72 76.24 59.72 70.76L59.72 25.72L33.2 80.2L16.74 39.68L13.59 70.76C13.03 76.24 14.42 78.08 17.35 78.41L17.35 80.2C12.63 79.54 8.19 79.54 3 80.2L3 78.41C6.22 78.08 8.59 76.24 9.15 70.76Z
+    M59.72 19.8L74.76 19.8C84.51 19.8 91.34 26.04 91.34 33.99C91.34 41.09 87.29 46.16 82.34 48.19C91.43 49.48 97 55.23 97 64.92C97 74.12 89.02 80.2 77.04 80.2L54.53 80.2L54.53 78.41C57.75 78.08 59.72 76.24 59.72 70.76L59.72 19.8Z
+    M67.65 46.35L72.22 46.35C78.69 46.35 83.98 41.66 83.98 34.63C83.98 27.94 79.27 23.48 72.22 23.48L67.65 23.48Z
+    M67.65 72.98C67.65 75.58 68.83 76.52 73.17 76.52C82.6 76.52 88.88 71.49 88.88 63.27C88.88 55.99 82.91 50.03 73.17 50.03L67.65 50.03Z"/>
+</svg></div><div class="t pastel"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M14.33 19.8L17.16 19.8L35.57 65.14L57.64 19.8L67.65 19.8L67.65 70.76C67.65 76.24 67.65 78.08 67.65 78.41L67.65 80.2C67.65 79.54 59.72 79.54 54.53 80.2L54.53 78.41C57.75 78.08 59.72 76.24 59.72 70.76L59.72 25.72L33.2 80.2L16.74 39.68L13.59 70.76C13.03 76.24 14.42 78.08 17.35 78.41L17.35 80.2C12.63 79.54 8.19 79.54 3 80.2L3 78.41C6.22 78.08 8.59 76.24 9.15 70.76Z
+    M59.72 19.8L74.76 19.8C84.51 19.8 91.34 26.04 91.34 33.99C91.34 41.09 87.29 46.16 82.34 48.19C91.43 49.48 97 55.23 97 64.92C97 74.12 89.02 80.2 77.04 80.2L54.53 80.2L54.53 78.41C57.75 78.08 59.72 76.24 59.72 70.76L59.72 19.8Z
+    M67.65 46.35L72.22 46.35C78.69 46.35 83.98 41.66 83.98 34.63C83.98 27.94 79.27 23.48 72.22 23.48L67.65 23.48Z
+    M67.65 72.98C67.65 75.58 68.83 76.52 73.17 76.52C82.6 76.52 88.88 71.49 88.88 63.27C88.88 55.99 82.91 50.03 73.17 50.03L67.65 50.03Z"/>
+</svg></div><div class="t photo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M14.33 19.8L17.16 19.8L35.57 65.14L57.64 19.8L67.65 19.8L67.65 70.76C67.65 76.24 67.65 78.08 67.65 78.41L67.65 80.2C67.65 79.54 59.72 79.54 54.53 80.2L54.53 78.41C57.75 78.08 59.72 76.24 59.72 70.76L59.72 25.72L33.2 80.2L16.74 39.68L13.59 70.76C13.03 76.24 14.42 78.08 17.35 78.41L17.35 80.2C12.63 79.54 8.19 79.54 3 80.2L3 78.41C6.22 78.08 8.59 76.24 9.15 70.76Z
+    M59.72 19.8L74.76 19.8C84.51 19.8 91.34 26.04 91.34 33.99C91.34 41.09 87.29 46.16 82.34 48.19C91.43 49.48 97 55.23 97 64.92C97 74.12 89.02 80.2 77.04 80.2L54.53 80.2L54.53 78.41C57.75 78.08 59.72 76.24 59.72 70.76L59.72 19.8Z
+    M67.65 46.35L72.22 46.35C78.69 46.35 83.98 41.66 83.98 34.63C83.98 27.94 79.27 23.48 72.22 23.48L67.65 23.48Z
+    M67.65 72.98C67.65 75.58 68.83 76.52 73.17 76.52C82.6 76.52 88.88 71.49 88.88 63.27C88.88 55.99 82.91 50.03 73.17 50.03L67.65 50.03Z"/>
+</svg></div></div>
+<h2><span>6</span>Lapis</h2><p class="by">Opus 5.6</p><p>inscriptional capitals after the Trajan column; the M's right stem is also the B's stem, as in carved Roman ligatures.</p>
+<div class="mast"><span class="m"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M14.33 19.8L17.16 19.8L35.57 65.14L57.64 19.8L67.65 19.8L67.65 70.76C67.65 76.24 67.65 78.08 67.65 78.41L67.65 80.2C67.65 79.54 59.72 79.54 54.53 80.2L54.53 78.41C57.75 78.08 59.72 76.24 59.72 70.76L59.72 25.72L33.2 80.2L16.74 39.68L13.59 70.76C13.03 76.24 14.42 78.08 17.35 78.41L17.35 80.2C12.63 79.54 8.19 79.54 3 80.2L3 78.41C6.22 78.08 8.59 76.24 9.15 70.76Z
+    M59.72 19.8L74.76 19.8C84.51 19.8 91.34 26.04 91.34 33.99C91.34 41.09 87.29 46.16 82.34 48.19C91.43 49.48 97 55.23 97 64.92C97 74.12 89.02 80.2 77.04 80.2L54.53 80.2L54.53 78.41C57.75 78.08 59.72 76.24 59.72 70.76L59.72 19.8Z
+    M67.65 46.35L72.22 46.35C78.69 46.35 83.98 41.66 83.98 34.63C83.98 27.94 79.27 23.48 72.22 23.48L67.65 23.48Z
+    M67.65 72.98C67.65 75.58 68.83 76.52 73.17 76.52C82.6 76.52 88.88 71.49 88.88 63.27C88.88 55.99 82.91 50.03 73.17 50.03L67.65 50.03Z"/>
+</svg></span>Médea Baccifava</div>
+<div class="mast night"><span class="m"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M14.33 19.8L17.16 19.8L35.57 65.14L57.64 19.8L67.65 19.8L67.65 70.76C67.65 76.24 67.65 78.08 67.65 78.41L67.65 80.2C67.65 79.54 59.72 79.54 54.53 80.2L54.53 78.41C57.75 78.08 59.72 76.24 59.72 70.76L59.72 25.72L33.2 80.2L16.74 39.68L13.59 70.76C13.03 76.24 14.42 78.08 17.35 78.41L17.35 80.2C12.63 79.54 8.19 79.54 3 80.2L3 78.41C6.22 78.08 8.59 76.24 9.15 70.76Z
+    M59.72 19.8L74.76 19.8C84.51 19.8 91.34 26.04 91.34 33.99C91.34 41.09 87.29 46.16 82.34 48.19C91.43 49.48 97 55.23 97 64.92C97 74.12 89.02 80.2 77.04 80.2L54.53 80.2L54.53 78.41C57.75 78.08 59.72 76.24 59.72 70.76L59.72 19.8Z
+    M67.65 46.35L72.22 46.35C78.69 46.35 83.98 41.66 83.98 34.63C83.98 27.94 79.27 23.48 72.22 23.48L67.65 23.48Z
+    M67.65 72.98C67.65 75.58 68.83 76.52 73.17 76.52C82.6 76.52 88.88 71.49 88.88 63.27C88.88 55.99 82.91 50.03 73.17 50.03L67.65 50.03Z"/>
+</svg></span>Médea Baccifava</div>
+<div class="fav"><span class="f16"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M14.33 19.8L17.16 19.8L35.57 65.14L57.64 19.8L67.65 19.8L67.65 70.76C67.65 76.24 67.65 78.08 67.65 78.41L67.65 80.2C67.65 79.54 59.72 79.54 54.53 80.2L54.53 78.41C57.75 78.08 59.72 76.24 59.72 70.76L59.72 25.72L33.2 80.2L16.74 39.68L13.59 70.76C13.03 76.24 14.42 78.08 17.35 78.41L17.35 80.2C12.63 79.54 8.19 79.54 3 80.2L3 78.41C6.22 78.08 8.59 76.24 9.15 70.76Z
+    M59.72 19.8L74.76 19.8C84.51 19.8 91.34 26.04 91.34 33.99C91.34 41.09 87.29 46.16 82.34 48.19C91.43 49.48 97 55.23 97 64.92C97 74.12 89.02 80.2 77.04 80.2L54.53 80.2L54.53 78.41C57.75 78.08 59.72 76.24 59.72 70.76L59.72 19.8Z
+    M67.65 46.35L72.22 46.35C78.69 46.35 83.98 41.66 83.98 34.63C83.98 27.94 79.27 23.48 72.22 23.48L67.65 23.48Z
+    M67.65 72.98C67.65 75.58 68.83 76.52 73.17 76.52C82.6 76.52 88.88 71.49 88.88 63.27C88.88 55.99 82.91 50.03 73.17 50.03L67.65 50.03Z"/>
+</svg></span><span class="f32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M14.33 19.8L17.16 19.8L35.57 65.14L57.64 19.8L67.65 19.8L67.65 70.76C67.65 76.24 67.65 78.08 67.65 78.41L67.65 80.2C67.65 79.54 59.72 79.54 54.53 80.2L54.53 78.41C57.75 78.08 59.72 76.24 59.72 70.76L59.72 25.72L33.2 80.2L16.74 39.68L13.59 70.76C13.03 76.24 14.42 78.08 17.35 78.41L17.35 80.2C12.63 79.54 8.19 79.54 3 80.2L3 78.41C6.22 78.08 8.59 76.24 9.15 70.76Z
+    M59.72 19.8L74.76 19.8C84.51 19.8 91.34 26.04 91.34 33.99C91.34 41.09 87.29 46.16 82.34 48.19C91.43 49.48 97 55.23 97 64.92C97 74.12 89.02 80.2 77.04 80.2L54.53 80.2L54.53 78.41C57.75 78.08 59.72 76.24 59.72 70.76L59.72 19.8Z
+    M67.65 46.35L72.22 46.35C78.69 46.35 83.98 41.66 83.98 34.63C83.98 27.94 79.27 23.48 72.22 23.48L67.65 23.48Z
+    M67.65 72.98C67.65 75.58 68.83 76.52 73.17 76.52C82.6 76.52 88.88 71.49 88.88 63.27C88.88 55.99 82.91 50.03 73.17 50.03L67.65 50.03Z"/>
+</svg></span> favicon sizes</div></article><article><div class="tiles">
+<div class="t light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M12.44 25.42L14.37 25.42L28.5 62.54L47.07 25.42L49 25.42L54.48 67.35C55.03 71.55 56.8 72.86 59.04 73.14L59.04 74.58C55.42 74.02 49.08 74.02 45.46 74.58L45.46 73.14C47.7 72.86 48.68 71.55 48.13 67.35L44.37 38.57L26.35 74.58L13.81 41.62L10.23 67.35C9.65 71.55 10.6 72.86 12.85 73.14L12.85 74.58C9.23 74.02 5.62 74.02 2 74.58L2 73.14C4.24 72.86 6.04 71.55 6.62 67.35Z
+    M57.51 46.06C60.4 47.27 63.62 47.27 66.51 46.06C64.42 48.79 62.89 52.09 62.01 56.11C61.13 52.09 59.6 48.79 57.51 46.06Z
+    M66.27 26.38L81.43 26.38C88.58 26.38 93.58 31.37 93.58 37.71C93.58 43.37 90.61 47.36 86.99 49.04C93.82 50.1 98 54.66 98 62.39C98 69.73 92.08 74.58 83.2 74.58L66.27 74.58L66.27 73.14C68.51 72.86 69.88 71.55 69.88 67.35L69.88 33.61C69.88 29.42 68.51 28.11 66.27 27.83Z
+    M76.23 47.51L79.47 47.51C84.05 47.51 87.8 43.8 87.8 38.23C87.8 32.95 84.47 29.43 79.47 29.43L76.23 29.43Z
+    M76.23 68.52C76.23 70.73 77.23 71.53 80.22 71.53C87.03 71.53 91.57 67.55 91.57 61.05C91.57 55.28 87.26 50.56 80.22 50.56L76.23 50.56Z"/>
+</svg></div><div class="t dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M12.44 25.42L14.37 25.42L28.5 62.54L47.07 25.42L49 25.42L54.48 67.35C55.03 71.55 56.8 72.86 59.04 73.14L59.04 74.58C55.42 74.02 49.08 74.02 45.46 74.58L45.46 73.14C47.7 72.86 48.68 71.55 48.13 67.35L44.37 38.57L26.35 74.58L13.81 41.62L10.23 67.35C9.65 71.55 10.6 72.86 12.85 73.14L12.85 74.58C9.23 74.02 5.62 74.02 2 74.58L2 73.14C4.24 72.86 6.04 71.55 6.62 67.35Z
+    M57.51 46.06C60.4 47.27 63.62 47.27 66.51 46.06C64.42 48.79 62.89 52.09 62.01 56.11C61.13 52.09 59.6 48.79 57.51 46.06Z
+    M66.27 26.38L81.43 26.38C88.58 26.38 93.58 31.37 93.58 37.71C93.58 43.37 90.61 47.36 86.99 49.04C93.82 50.1 98 54.66 98 62.39C98 69.73 92.08 74.58 83.2 74.58L66.27 74.58L66.27 73.14C68.51 72.86 69.88 71.55 69.88 67.35L69.88 33.61C69.88 29.42 68.51 28.11 66.27 27.83Z
+    M76.23 47.51L79.47 47.51C84.05 47.51 87.8 43.8 87.8 38.23C87.8 32.95 84.47 29.43 79.47 29.43L76.23 29.43Z
+    M76.23 68.52C76.23 70.73 77.23 71.53 80.22 71.53C87.03 71.53 91.57 67.55 91.57 61.05C91.57 55.28 87.26 50.56 80.22 50.56L76.23 50.56Z"/>
+</svg></div><div class="t pastel"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M12.44 25.42L14.37 25.42L28.5 62.54L47.07 25.42L49 25.42L54.48 67.35C55.03 71.55 56.8 72.86 59.04 73.14L59.04 74.58C55.42 74.02 49.08 74.02 45.46 74.58L45.46 73.14C47.7 72.86 48.68 71.55 48.13 67.35L44.37 38.57L26.35 74.58L13.81 41.62L10.23 67.35C9.65 71.55 10.6 72.86 12.85 73.14L12.85 74.58C9.23 74.02 5.62 74.02 2 74.58L2 73.14C4.24 72.86 6.04 71.55 6.62 67.35Z
+    M57.51 46.06C60.4 47.27 63.62 47.27 66.51 46.06C64.42 48.79 62.89 52.09 62.01 56.11C61.13 52.09 59.6 48.79 57.51 46.06Z
+    M66.27 26.38L81.43 26.38C88.58 26.38 93.58 31.37 93.58 37.71C93.58 43.37 90.61 47.36 86.99 49.04C93.82 50.1 98 54.66 98 62.39C98 69.73 92.08 74.58 83.2 74.58L66.27 74.58L66.27 73.14C68.51 72.86 69.88 71.55 69.88 67.35L69.88 33.61C69.88 29.42 68.51 28.11 66.27 27.83Z
+    M76.23 47.51L79.47 47.51C84.05 47.51 87.8 43.8 87.8 38.23C87.8 32.95 84.47 29.43 79.47 29.43L76.23 29.43Z
+    M76.23 68.52C76.23 70.73 77.23 71.53 80.22 71.53C87.03 71.53 91.57 67.55 91.57 61.05C91.57 55.28 87.26 50.56 80.22 50.56L76.23 50.56Z"/>
+</svg></div><div class="t photo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M12.44 25.42L14.37 25.42L28.5 62.54L47.07 25.42L49 25.42L54.48 67.35C55.03 71.55 56.8 72.86 59.04 73.14L59.04 74.58C55.42 74.02 49.08 74.02 45.46 74.58L45.46 73.14C47.7 72.86 48.68 71.55 48.13 67.35L44.37 38.57L26.35 74.58L13.81 41.62L10.23 67.35C9.65 71.55 10.6 72.86 12.85 73.14L12.85 74.58C9.23 74.02 5.62 74.02 2 74.58L2 73.14C4.24 72.86 6.04 71.55 6.62 67.35Z
+    M57.51 46.06C60.4 47.27 63.62 47.27 66.51 46.06C64.42 48.79 62.89 52.09 62.01 56.11C61.13 52.09 59.6 48.79 57.51 46.06Z
+    M66.27 26.38L81.43 26.38C88.58 26.38 93.58 31.37 93.58 37.71C93.58 43.37 90.61 47.36 86.99 49.04C93.82 50.1 98 54.66 98 62.39C98 69.73 92.08 74.58 83.2 74.58L66.27 74.58L66.27 73.14C68.51 72.86 69.88 71.55 69.88 67.35L69.88 33.61C69.88 29.42 68.51 28.11 66.27 27.83Z
+    M76.23 47.51L79.47 47.51C84.05 47.51 87.8 43.8 87.8 38.23C87.8 32.95 84.47 29.43 79.47 29.43L76.23 29.43Z
+    M76.23 68.52C76.23 70.73 77.23 71.53 80.22 71.53C87.03 71.53 91.57 67.55 91.57 61.05C91.57 55.28 87.26 50.56 80.22 50.56L76.23 50.56Z"/>
+</svg></div></div>
+<h2><span>7</span>Interpunct</h2><p class="by">Opus 5.6</p><p>M·B, a splayed Trajan M and a B separated by the triangular point used between words on Roman inscriptions.</p>
+<div class="mast"><span class="m"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M12.44 25.42L14.37 25.42L28.5 62.54L47.07 25.42L49 25.42L54.48 67.35C55.03 71.55 56.8 72.86 59.04 73.14L59.04 74.58C55.42 74.02 49.08 74.02 45.46 74.58L45.46 73.14C47.7 72.86 48.68 71.55 48.13 67.35L44.37 38.57L26.35 74.58L13.81 41.62L10.23 67.35C9.65 71.55 10.6 72.86 12.85 73.14L12.85 74.58C9.23 74.02 5.62 74.02 2 74.58L2 73.14C4.24 72.86 6.04 71.55 6.62 67.35Z
+    M57.51 46.06C60.4 47.27 63.62 47.27 66.51 46.06C64.42 48.79 62.89 52.09 62.01 56.11C61.13 52.09 59.6 48.79 57.51 46.06Z
+    M66.27 26.38L81.43 26.38C88.58 26.38 93.58 31.37 93.58 37.71C93.58 43.37 90.61 47.36 86.99 49.04C93.82 50.1 98 54.66 98 62.39C98 69.73 92.08 74.58 83.2 74.58L66.27 74.58L66.27 73.14C68.51 72.86 69.88 71.55 69.88 67.35L69.88 33.61C69.88 29.42 68.51 28.11 66.27 27.83Z
+    M76.23 47.51L79.47 47.51C84.05 47.51 87.8 43.8 87.8 38.23C87.8 32.95 84.47 29.43 79.47 29.43L76.23 29.43Z
+    M76.23 68.52C76.23 70.73 77.23 71.53 80.22 71.53C87.03 71.53 91.57 67.55 91.57 61.05C91.57 55.28 87.26 50.56 80.22 50.56L76.23 50.56Z"/>
+</svg></span>Médea Baccifava</div>
+<div class="mast night"><span class="m"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M12.44 25.42L14.37 25.42L28.5 62.54L47.07 25.42L49 25.42L54.48 67.35C55.03 71.55 56.8 72.86 59.04 73.14L59.04 74.58C55.42 74.02 49.08 74.02 45.46 74.58L45.46 73.14C47.7 72.86 48.68 71.55 48.13 67.35L44.37 38.57L26.35 74.58L13.81 41.62L10.23 67.35C9.65 71.55 10.6 72.86 12.85 73.14L12.85 74.58C9.23 74.02 5.62 74.02 2 74.58L2 73.14C4.24 72.86 6.04 71.55 6.62 67.35Z
+    M57.51 46.06C60.4 47.27 63.62 47.27 66.51 46.06C64.42 48.79 62.89 52.09 62.01 56.11C61.13 52.09 59.6 48.79 57.51 46.06Z
+    M66.27 26.38L81.43 26.38C88.58 26.38 93.58 31.37 93.58 37.71C93.58 43.37 90.61 47.36 86.99 49.04C93.82 50.1 98 54.66 98 62.39C98 69.73 92.08 74.58 83.2 74.58L66.27 74.58L66.27 73.14C68.51 72.86 69.88 71.55 69.88 67.35L69.88 33.61C69.88 29.42 68.51 28.11 66.27 27.83Z
+    M76.23 47.51L79.47 47.51C84.05 47.51 87.8 43.8 87.8 38.23C87.8 32.95 84.47 29.43 79.47 29.43L76.23 29.43Z
+    M76.23 68.52C76.23 70.73 77.23 71.53 80.22 71.53C87.03 71.53 91.57 67.55 91.57 61.05C91.57 55.28 87.26 50.56 80.22 50.56L76.23 50.56Z"/>
+</svg></span>Médea Baccifava</div>
+<div class="fav"><span class="f16"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M12.44 25.42L14.37 25.42L28.5 62.54L47.07 25.42L49 25.42L54.48 67.35C55.03 71.55 56.8 72.86 59.04 73.14L59.04 74.58C55.42 74.02 49.08 74.02 45.46 74.58L45.46 73.14C47.7 72.86 48.68 71.55 48.13 67.35L44.37 38.57L26.35 74.58L13.81 41.62L10.23 67.35C9.65 71.55 10.6 72.86 12.85 73.14L12.85 74.58C9.23 74.02 5.62 74.02 2 74.58L2 73.14C4.24 72.86 6.04 71.55 6.62 67.35Z
+    M57.51 46.06C60.4 47.27 63.62 47.27 66.51 46.06C64.42 48.79 62.89 52.09 62.01 56.11C61.13 52.09 59.6 48.79 57.51 46.06Z
+    M66.27 26.38L81.43 26.38C88.58 26.38 93.58 31.37 93.58 37.71C93.58 43.37 90.61 47.36 86.99 49.04C93.82 50.1 98 54.66 98 62.39C98 69.73 92.08 74.58 83.2 74.58L66.27 74.58L66.27 73.14C68.51 72.86 69.88 71.55 69.88 67.35L69.88 33.61C69.88 29.42 68.51 28.11 66.27 27.83Z
+    M76.23 47.51L79.47 47.51C84.05 47.51 87.8 43.8 87.8 38.23C87.8 32.95 84.47 29.43 79.47 29.43L76.23 29.43Z
+    M76.23 68.52C76.23 70.73 77.23 71.53 80.22 71.53C87.03 71.53 91.57 67.55 91.57 61.05C91.57 55.28 87.26 50.56 80.22 50.56L76.23 50.56Z"/>
+</svg></span><span class="f32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M12.44 25.42L14.37 25.42L28.5 62.54L47.07 25.42L49 25.42L54.48 67.35C55.03 71.55 56.8 72.86 59.04 73.14L59.04 74.58C55.42 74.02 49.08 74.02 45.46 74.58L45.46 73.14C47.7 72.86 48.68 71.55 48.13 67.35L44.37 38.57L26.35 74.58L13.81 41.62L10.23 67.35C9.65 71.55 10.6 72.86 12.85 73.14L12.85 74.58C9.23 74.02 5.62 74.02 2 74.58L2 73.14C4.24 72.86 6.04 71.55 6.62 67.35Z
+    M57.51 46.06C60.4 47.27 63.62 47.27 66.51 46.06C64.42 48.79 62.89 52.09 62.01 56.11C61.13 52.09 59.6 48.79 57.51 46.06Z
+    M66.27 26.38L81.43 26.38C88.58 26.38 93.58 31.37 93.58 37.71C93.58 43.37 90.61 47.36 86.99 49.04C93.82 50.1 98 54.66 98 62.39C98 69.73 92.08 74.58 83.2 74.58L66.27 74.58L66.27 73.14C68.51 72.86 69.88 71.55 69.88 67.35L69.88 33.61C69.88 29.42 68.51 28.11 66.27 27.83Z
+    M76.23 47.51L79.47 47.51C84.05 47.51 87.8 43.8 87.8 38.23C87.8 32.95 84.47 29.43 79.47 29.43L76.23 29.43Z
+    M76.23 68.52C76.23 70.73 77.23 71.53 80.22 71.53C87.03 71.53 91.57 67.55 91.57 61.05C91.57 55.28 87.26 50.56 80.22 50.56L76.23 50.56Z"/>
+</svg></span> favicon sizes</div></article><article><div class="tiles">
+<div class="t light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M10.94 21.36L14.94 21.36L28.89 62.8L45.31 21.36L52.6 21.36L52.6 69.96C52.6 75 53.92 78.34 56.08 78.64L56.08 78.64C52.6 78.64 45.49 78.64 41.58 78.64L41.58 78.64C44 78.34 45.49 75 45.49 69.96L45.49 31.25L26.71 78.64L14.76 43.17L14.76 69.96C14.76 75 16.25 78.34 18.67 78.64L18.67 78.64C14.76 78.64 10.94 78.64 7.04 78.64L7.04 78.64C9.46 78.34 10.94 75 10.94 69.96Z
+    M4 18.06L96 18.06L96 21.53L4 21.53Z
+    M4 78.47L96 78.47L96 81.94L4 81.94Z
+    M57.81 21.36L74.12 21.36C81.37 21.36 86.45 27.28 86.45 34.82C86.45 41.55 83.44 46.56 79.76 48.28C86.87 49.38 91.23 54.96 91.23 64.15C91.23 72.87 85.14 78.64 76 78.64L57.81 78.64L57.81 78.64C60.23 78.34 61.72 75 61.72 69.96L61.72 30.04C61.72 25 60.23 21.66 57.81 21.36Z
+    M68.83 46.72L71.92 46.72C76.29 46.72 79.86 42.17 79.86 35.34C79.86 28.83 76.68 24.48 71.92 24.48L68.83 24.48Z
+    M68.83 72.26C68.83 74.65 69.92 75.52 72.76 75.52C79.47 75.52 83.94 70.64 83.94 62.68C83.94 55.62 79.69 49.84 72.76 49.84L68.83 49.84Z"/>
+</svg></div><div class="t dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M10.94 21.36L14.94 21.36L28.89 62.8L45.31 21.36L52.6 21.36L52.6 69.96C52.6 75 53.92 78.34 56.08 78.64L56.08 78.64C52.6 78.64 45.49 78.64 41.58 78.64L41.58 78.64C44 78.34 45.49 75 45.49 69.96L45.49 31.25L26.71 78.64L14.76 43.17L14.76 69.96C14.76 75 16.25 78.34 18.67 78.64L18.67 78.64C14.76 78.64 10.94 78.64 7.04 78.64L7.04 78.64C9.46 78.34 10.94 75 10.94 69.96Z
+    M4 18.06L96 18.06L96 21.53L4 21.53Z
+    M4 78.47L96 78.47L96 81.94L4 81.94Z
+    M57.81 21.36L74.12 21.36C81.37 21.36 86.45 27.28 86.45 34.82C86.45 41.55 83.44 46.56 79.76 48.28C86.87 49.38 91.23 54.96 91.23 64.15C91.23 72.87 85.14 78.64 76 78.64L57.81 78.64L57.81 78.64C60.23 78.34 61.72 75 61.72 69.96L61.72 30.04C61.72 25 60.23 21.66 57.81 21.36Z
+    M68.83 46.72L71.92 46.72C76.29 46.72 79.86 42.17 79.86 35.34C79.86 28.83 76.68 24.48 71.92 24.48L68.83 24.48Z
+    M68.83 72.26C68.83 74.65 69.92 75.52 72.76 75.52C79.47 75.52 83.94 70.64 83.94 62.68C83.94 55.62 79.69 49.84 72.76 49.84L68.83 49.84Z"/>
+</svg></div><div class="t pastel"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M10.94 21.36L14.94 21.36L28.89 62.8L45.31 21.36L52.6 21.36L52.6 69.96C52.6 75 53.92 78.34 56.08 78.64L56.08 78.64C52.6 78.64 45.49 78.64 41.58 78.64L41.58 78.64C44 78.34 45.49 75 45.49 69.96L45.49 31.25L26.71 78.64L14.76 43.17L14.76 69.96C14.76 75 16.25 78.34 18.67 78.64L18.67 78.64C14.76 78.64 10.94 78.64 7.04 78.64L7.04 78.64C9.46 78.34 10.94 75 10.94 69.96Z
+    M4 18.06L96 18.06L96 21.53L4 21.53Z
+    M4 78.47L96 78.47L96 81.94L4 81.94Z
+    M57.81 21.36L74.12 21.36C81.37 21.36 86.45 27.28 86.45 34.82C86.45 41.55 83.44 46.56 79.76 48.28C86.87 49.38 91.23 54.96 91.23 64.15C91.23 72.87 85.14 78.64 76 78.64L57.81 78.64L57.81 78.64C60.23 78.34 61.72 75 61.72 69.96L61.72 30.04C61.72 25 60.23 21.66 57.81 21.36Z
+    M68.83 46.72L71.92 46.72C76.29 46.72 79.86 42.17 79.86 35.34C79.86 28.83 76.68 24.48 71.92 24.48L68.83 24.48Z
+    M68.83 72.26C68.83 74.65 69.92 75.52 72.76 75.52C79.47 75.52 83.94 70.64 83.94 62.68C83.94 55.62 79.69 49.84 72.76 49.84L68.83 49.84Z"/>
+</svg></div><div class="t photo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M10.94 21.36L14.94 21.36L28.89 62.8L45.31 21.36L52.6 21.36L52.6 69.96C52.6 75 53.92 78.34 56.08 78.64L56.08 78.64C52.6 78.64 45.49 78.64 41.58 78.64L41.58 78.64C44 78.34 45.49 75 45.49 69.96L45.49 31.25L26.71 78.64L14.76 43.17L14.76 69.96C14.76 75 16.25 78.34 18.67 78.64L18.67 78.64C14.76 78.64 10.94 78.64 7.04 78.64L7.04 78.64C9.46 78.34 10.94 75 10.94 69.96Z
+    M4 18.06L96 18.06L96 21.53L4 21.53Z
+    M4 78.47L96 78.47L96 81.94L4 81.94Z
+    M57.81 21.36L74.12 21.36C81.37 21.36 86.45 27.28 86.45 34.82C86.45 41.55 83.44 46.56 79.76 48.28C86.87 49.38 91.23 54.96 91.23 64.15C91.23 72.87 85.14 78.64 76 78.64L57.81 78.64L57.81 78.64C60.23 78.34 61.72 75 61.72 69.96L61.72 30.04C61.72 25 60.23 21.66 57.81 21.36Z
+    M68.83 46.72L71.92 46.72C76.29 46.72 79.86 42.17 79.86 35.34C79.86 28.83 76.68 24.48 71.92 24.48L68.83 24.48Z
+    M68.83 72.26C68.83 74.65 69.92 75.52 72.76 75.52C79.47 75.52 83.94 70.64 83.94 62.68C83.94 55.62 79.69 49.84 72.76 49.84L68.83 49.84Z"/>
+</svg></div></div>
+<h2><span>8</span>Numeral</h2><p class="by">Opus 5.6</p><p>upright, condensed letters whose brackets grow into a bar above and a bar below, constructed like a Roman numeral.</p>
+<div class="mast"><span class="m"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M10.94 21.36L14.94 21.36L28.89 62.8L45.31 21.36L52.6 21.36L52.6 69.96C52.6 75 53.92 78.34 56.08 78.64L56.08 78.64C52.6 78.64 45.49 78.64 41.58 78.64L41.58 78.64C44 78.34 45.49 75 45.49 69.96L45.49 31.25L26.71 78.64L14.76 43.17L14.76 69.96C14.76 75 16.25 78.34 18.67 78.64L18.67 78.64C14.76 78.64 10.94 78.64 7.04 78.64L7.04 78.64C9.46 78.34 10.94 75 10.94 69.96Z
+    M4 18.06L96 18.06L96 21.53L4 21.53Z
+    M4 78.47L96 78.47L96 81.94L4 81.94Z
+    M57.81 21.36L74.12 21.36C81.37 21.36 86.45 27.28 86.45 34.82C86.45 41.55 83.44 46.56 79.76 48.28C86.87 49.38 91.23 54.96 91.23 64.15C91.23 72.87 85.14 78.64 76 78.64L57.81 78.64L57.81 78.64C60.23 78.34 61.72 75 61.72 69.96L61.72 30.04C61.72 25 60.23 21.66 57.81 21.36Z
+    M68.83 46.72L71.92 46.72C76.29 46.72 79.86 42.17 79.86 35.34C79.86 28.83 76.68 24.48 71.92 24.48L68.83 24.48Z
+    M68.83 72.26C68.83 74.65 69.92 75.52 72.76 75.52C79.47 75.52 83.94 70.64 83.94 62.68C83.94 55.62 79.69 49.84 72.76 49.84L68.83 49.84Z"/>
+</svg></span>Médea Baccifava</div>
+<div class="mast night"><span class="m"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M10.94 21.36L14.94 21.36L28.89 62.8L45.31 21.36L52.6 21.36L52.6 69.96C52.6 75 53.92 78.34 56.08 78.64L56.08 78.64C52.6 78.64 45.49 78.64 41.58 78.64L41.58 78.64C44 78.34 45.49 75 45.49 69.96L45.49 31.25L26.71 78.64L14.76 43.17L14.76 69.96C14.76 75 16.25 78.34 18.67 78.64L18.67 78.64C14.76 78.64 10.94 78.64 7.04 78.64L7.04 78.64C9.46 78.34 10.94 75 10.94 69.96Z
+    M4 18.06L96 18.06L96 21.53L4 21.53Z
+    M4 78.47L96 78.47L96 81.94L4 81.94Z
+    M57.81 21.36L74.12 21.36C81.37 21.36 86.45 27.28 86.45 34.82C86.45 41.55 83.44 46.56 79.76 48.28C86.87 49.38 91.23 54.96 91.23 64.15C91.23 72.87 85.14 78.64 76 78.64L57.81 78.64L57.81 78.64C60.23 78.34 61.72 75 61.72 69.96L61.72 30.04C61.72 25 60.23 21.66 57.81 21.36Z
+    M68.83 46.72L71.92 46.72C76.29 46.72 79.86 42.17 79.86 35.34C79.86 28.83 76.68 24.48 71.92 24.48L68.83 24.48Z
+    M68.83 72.26C68.83 74.65 69.92 75.52 72.76 75.52C79.47 75.52 83.94 70.64 83.94 62.68C83.94 55.62 79.69 49.84 72.76 49.84L68.83 49.84Z"/>
+</svg></span>Médea Baccifava</div>
+<div class="fav"><span class="f16"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M10.94 21.36L14.94 21.36L28.89 62.8L45.31 21.36L52.6 21.36L52.6 69.96C52.6 75 53.92 78.34 56.08 78.64L56.08 78.64C52.6 78.64 45.49 78.64 41.58 78.64L41.58 78.64C44 78.34 45.49 75 45.49 69.96L45.49 31.25L26.71 78.64L14.76 43.17L14.76 69.96C14.76 75 16.25 78.34 18.67 78.64L18.67 78.64C14.76 78.64 10.94 78.64 7.04 78.64L7.04 78.64C9.46 78.34 10.94 75 10.94 69.96Z
+    M4 18.06L96 18.06L96 21.53L4 21.53Z
+    M4 78.47L96 78.47L96 81.94L4 81.94Z
+    M57.81 21.36L74.12 21.36C81.37 21.36 86.45 27.28 86.45 34.82C86.45 41.55 83.44 46.56 79.76 48.28C86.87 49.38 91.23 54.96 91.23 64.15C91.23 72.87 85.14 78.64 76 78.64L57.81 78.64L57.81 78.64C60.23 78.34 61.72 75 61.72 69.96L61.72 30.04C61.72 25 60.23 21.66 57.81 21.36Z
+    M68.83 46.72L71.92 46.72C76.29 46.72 79.86 42.17 79.86 35.34C79.86 28.83 76.68 24.48 71.92 24.48L68.83 24.48Z
+    M68.83 72.26C68.83 74.65 69.92 75.52 72.76 75.52C79.47 75.52 83.94 70.64 83.94 62.68C83.94 55.62 79.69 49.84 72.76 49.84L68.83 49.84Z"/>
+</svg></span><span class="f32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M10.94 21.36L14.94 21.36L28.89 62.8L45.31 21.36L52.6 21.36L52.6 69.96C52.6 75 53.92 78.34 56.08 78.64L56.08 78.64C52.6 78.64 45.49 78.64 41.58 78.64L41.58 78.64C44 78.34 45.49 75 45.49 69.96L45.49 31.25L26.71 78.64L14.76 43.17L14.76 69.96C14.76 75 16.25 78.34 18.67 78.64L18.67 78.64C14.76 78.64 10.94 78.64 7.04 78.64L7.04 78.64C9.46 78.34 10.94 75 10.94 69.96Z
+    M4 18.06L96 18.06L96 21.53L4 21.53Z
+    M4 78.47L96 78.47L96 81.94L4 81.94Z
+    M57.81 21.36L74.12 21.36C81.37 21.36 86.45 27.28 86.45 34.82C86.45 41.55 83.44 46.56 79.76 48.28C86.87 49.38 91.23 54.96 91.23 64.15C91.23 72.87 85.14 78.64 76 78.64L57.81 78.64L57.81 78.64C60.23 78.34 61.72 75 61.72 69.96L61.72 30.04C61.72 25 60.23 21.66 57.81 21.36Z
+    M68.83 46.72L71.92 46.72C76.29 46.72 79.86 42.17 79.86 35.34C79.86 28.83 76.68 24.48 71.92 24.48L68.83 24.48Z
+    M68.83 72.26C68.83 74.65 69.92 75.52 72.76 75.52C79.47 75.52 83.94 70.64 83.94 62.68C83.94 55.62 79.69 49.84 72.76 49.84L68.83 49.84Z"/>
+</svg></span> favicon sizes</div></article><article><div class="tiles">
+<div class="t light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M9.48 76.65C7.74 77.66 6.69 77.65 7.12 76.61C7.55 75.58 9.31 73.92 11.05 72.9C11.43 72.68 11.98 72.33 13.03 71.07C14.15 69.72 15.28 67.97 16.36 65.9C17.43 63.87 18.34 61.72 19.16 59.6C20.05 57.09 20.94 54.57 21.84 52.06C22.73 49.54 23.63 47.03 24.52 44.51C25.41 42 26.31 39.48 27.2 36.97C27.55 35.98 29.26 34.32 31.02 33.26C32.77 32.19 33.91 32.13 33.56 33.12C32.67 35.63 31.77 38.14 30.88 40.66C29.99 43.17 29.09 45.69 28.2 48.2C27.3 50.72 26.41 53.23 25.5 55.79C24.65 58 23.67 60.3 22.5 62.56C21.34 64.77 19.9 67.12 18.01 69.39C16.03 71.76 13.14 74.51 9.48 76.65Z
+    M27.15 37.4C26.99 36.76 28.3 35.18 30.08 33.88C31.87 32.58 33.45 32.05 33.61 32.69C34.62 36.6 35.62 40.51 36.63 44.42C37.64 48.33 38.64 52.25 39.65 56.16C40.65 60.07 41.66 63.98 42.66 67.89C42.83 68.53 41.52 70.11 39.73 71.41C37.95 72.71 36.37 73.24 36.21 72.6C35.2 68.69 34.19 64.78 33.19 60.87C32.18 56.96 31.18 53.04 30.17 49.13C29.17 45.22 28.16 41.31 27.15 37.4Z
+    M42.51 68.57C41.93 69.68 40.1 71.33 38.4 72.26C36.7 73.19 35.79 73.04 36.36 71.93C38.37 68.02 40.39 64.11 42.4 60.19C44.41 56.28 46.42 52.37 48.43 48.46C50.44 44.55 52.46 40.64 54.47 36.72C55.04 35.61 56.88 33.95 58.58 33.03C60.27 32.1 61.19 32.25 60.61 33.36C58.6 37.27 56.59 41.18 54.58 45.1C52.57 49.01 50.55 52.92 48.54 56.83C46.53 60.74 44.52 64.65 42.51 68.57Z
+    M54.31 37.15C54.47 36.29 56.04 34.64 57.83 33.48C59.61 32.31 60.93 32.07 60.77 32.93C60.09 36.69 59.32 40.42 58.57 44.16C57.86 47.73 57.16 51.3 56.6 54.89C56.08 58.27 55.76 61.34 55.75 63.98C55.76 66.25 56.29 67.76 57.15 68.62C58.03 69.5 59.15 69.57 60 69.34C60.49 69.2 60.4 69.2 60.66 68.94C62.11 67.5 64.14 66.23 65.19 66.12C66.25 66.01 65.92 67.09 64.48 68.53C61.37 71.63 57.95 73.75 55.46 74.43C53.33 75.02 51.84 74.61 50.86 73.63C49.84 72.61 49.27 70.9 49.27 68.46C49.27 65.72 49.61 62.58 50.13 59.16C50.69 55.54 51.4 51.94 52.12 48.35C52.86 44.62 53.63 40.89 54.31 37.15Z
+    M71.4 34.19C71.49 33.38 73.01 31.74 74.8 30.54C76.59 29.35 77.97 29.04 77.88 29.86C77.37 34.58 76.81 39.3 76.2 44.01C75.57 48.85 74.9 53.67 74.19 58.5C73.44 63.55 72.65 68.61 71.84 73.65C71.7 74.5 70.14 76.14 68.36 77.32C66.57 78.49 65.23 78.76 65.37 77.91C66.18 72.87 66.97 67.82 67.72 62.77C68.43 57.96 69.1 53.14 69.73 48.31C70.33 43.61 70.9 38.91 71.4 34.19Z
+    M9 27.83C8.05 29.13 6.05 30.7 4.53 31.35C3.01 32 2.54 31.48 3.49 30.19C6.5 26.05 10.82 21.63 16.51 18.11C21.64 14.95 26.65 13.32 31.66 12.76C36.79 12.17 42.35 12.65 48.45 14.34C53.14 15.68 57.12 16.62 60.79 17.29C64.45 17.95 67.78 18.34 71.1 18.56C74.54 18.79 77.98 18.84 81.43 18.84C87.09 18.85 90.76 21.34 92.45 24.87C94.11 28.35 93.93 33.03 91.2 37.72C87.75 43.65 80.43 49.24 77.31 46.5C86.34 45.83 92.16 48.56 94.99 52.6C97.74 56.52 97.86 61.97 94.13 67.26C88.3 75.5 78.71 78.94 70.94 79.41C65 79.74 59.81 80.77 54.57 82C49.13 83.29 43.72 84.75 38.22 85.79C32.34 86.9 26.03 87.62 18.54 87.46C17.63 87.44 18.13 86.25 19.67 84.8C21.21 83.35 23.2 82.19 24.12 82.21C31.43 82.37 37.54 81.66 43.18 80.6C48.61 79.57 53.94 78.12 59.32 76.86C64.71 75.58 70.15 74.51 76.33 74.16C80.65 73.9 86.03 73.27 88.53 69.74C90.9 66.38 91.4 61.47 88.63 57.53C85.93 53.68 80.4 51.12 76.83 46.6C82.28 44.95 83.86 43.12 85.2 40.82C87.24 37.31 87.65 33.09 86.04 29.71C84.44 26.37 80.98 24.1 75.9 24.09C72.41 24.09 68.92 24.04 65.44 23.81C62.05 23.58 58.67 23.19 54.96 22.51C51.23 21.84 47.21 20.88 42.5 19.54C36.49 17.88 31.16 17.45 26.43 17.99C21.6 18.54 17.89 20.05 15.42 21.57C13.49 22.77 11.37 24.58 9 27.83Z"/>
+</svg></div><div class="t dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M9.48 76.65C7.74 77.66 6.69 77.65 7.12 76.61C7.55 75.58 9.31 73.92 11.05 72.9C11.43 72.68 11.98 72.33 13.03 71.07C14.15 69.72 15.28 67.97 16.36 65.9C17.43 63.87 18.34 61.72 19.16 59.6C20.05 57.09 20.94 54.57 21.84 52.06C22.73 49.54 23.63 47.03 24.52 44.51C25.41 42 26.31 39.48 27.2 36.97C27.55 35.98 29.26 34.32 31.02 33.26C32.77 32.19 33.91 32.13 33.56 33.12C32.67 35.63 31.77 38.14 30.88 40.66C29.99 43.17 29.09 45.69 28.2 48.2C27.3 50.72 26.41 53.23 25.5 55.79C24.65 58 23.67 60.3 22.5 62.56C21.34 64.77 19.9 67.12 18.01 69.39C16.03 71.76 13.14 74.51 9.48 76.65Z
+    M27.15 37.4C26.99 36.76 28.3 35.18 30.08 33.88C31.87 32.58 33.45 32.05 33.61 32.69C34.62 36.6 35.62 40.51 36.63 44.42C37.64 48.33 38.64 52.25 39.65 56.16C40.65 60.07 41.66 63.98 42.66 67.89C42.83 68.53 41.52 70.11 39.73 71.41C37.95 72.71 36.37 73.24 36.21 72.6C35.2 68.69 34.19 64.78 33.19 60.87C32.18 56.96 31.18 53.04 30.17 49.13C29.17 45.22 28.16 41.31 27.15 37.4Z
+    M42.51 68.57C41.93 69.68 40.1 71.33 38.4 72.26C36.7 73.19 35.79 73.04 36.36 71.93C38.37 68.02 40.39 64.11 42.4 60.19C44.41 56.28 46.42 52.37 48.43 48.46C50.44 44.55 52.46 40.64 54.47 36.72C55.04 35.61 56.88 33.95 58.58 33.03C60.27 32.1 61.19 32.25 60.61 33.36C58.6 37.27 56.59 41.18 54.58 45.1C52.57 49.01 50.55 52.92 48.54 56.83C46.53 60.74 44.52 64.65 42.51 68.57Z
+    M54.31 37.15C54.47 36.29 56.04 34.64 57.83 33.48C59.61 32.31 60.93 32.07 60.77 32.93C60.09 36.69 59.32 40.42 58.57 44.16C57.86 47.73 57.16 51.3 56.6 54.89C56.08 58.27 55.76 61.34 55.75 63.98C55.76 66.25 56.29 67.76 57.15 68.62C58.03 69.5 59.15 69.57 60 69.34C60.49 69.2 60.4 69.2 60.66 68.94C62.11 67.5 64.14 66.23 65.19 66.12C66.25 66.01 65.92 67.09 64.48 68.53C61.37 71.63 57.95 73.75 55.46 74.43C53.33 75.02 51.84 74.61 50.86 73.63C49.84 72.61 49.27 70.9 49.27 68.46C49.27 65.72 49.61 62.58 50.13 59.16C50.69 55.54 51.4 51.94 52.12 48.35C52.86 44.62 53.63 40.89 54.31 37.15Z
+    M71.4 34.19C71.49 33.38 73.01 31.74 74.8 30.54C76.59 29.35 77.97 29.04 77.88 29.86C77.37 34.58 76.81 39.3 76.2 44.01C75.57 48.85 74.9 53.67 74.19 58.5C73.44 63.55 72.65 68.61 71.84 73.65C71.7 74.5 70.14 76.14 68.36 77.32C66.57 78.49 65.23 78.76 65.37 77.91C66.18 72.87 66.97 67.82 67.72 62.77C68.43 57.96 69.1 53.14 69.73 48.31C70.33 43.61 70.9 38.91 71.4 34.19Z
+    M9 27.83C8.05 29.13 6.05 30.7 4.53 31.35C3.01 32 2.54 31.48 3.49 30.19C6.5 26.05 10.82 21.63 16.51 18.11C21.64 14.95 26.65 13.32 31.66 12.76C36.79 12.17 42.35 12.65 48.45 14.34C53.14 15.68 57.12 16.62 60.79 17.29C64.45 17.95 67.78 18.34 71.1 18.56C74.54 18.79 77.98 18.84 81.43 18.84C87.09 18.85 90.76 21.34 92.45 24.87C94.11 28.35 93.93 33.03 91.2 37.72C87.75 43.65 80.43 49.24 77.31 46.5C86.34 45.83 92.16 48.56 94.99 52.6C97.74 56.52 97.86 61.97 94.13 67.26C88.3 75.5 78.71 78.94 70.94 79.41C65 79.74 59.81 80.77 54.57 82C49.13 83.29 43.72 84.75 38.22 85.79C32.34 86.9 26.03 87.62 18.54 87.46C17.63 87.44 18.13 86.25 19.67 84.8C21.21 83.35 23.2 82.19 24.12 82.21C31.43 82.37 37.54 81.66 43.18 80.6C48.61 79.57 53.94 78.12 59.32 76.86C64.71 75.58 70.15 74.51 76.33 74.16C80.65 73.9 86.03 73.27 88.53 69.74C90.9 66.38 91.4 61.47 88.63 57.53C85.93 53.68 80.4 51.12 76.83 46.6C82.28 44.95 83.86 43.12 85.2 40.82C87.24 37.31 87.65 33.09 86.04 29.71C84.44 26.37 80.98 24.1 75.9 24.09C72.41 24.09 68.92 24.04 65.44 23.81C62.05 23.58 58.67 23.19 54.96 22.51C51.23 21.84 47.21 20.88 42.5 19.54C36.49 17.88 31.16 17.45 26.43 17.99C21.6 18.54 17.89 20.05 15.42 21.57C13.49 22.77 11.37 24.58 9 27.83Z"/>
+</svg></div><div class="t pastel"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M9.48 76.65C7.74 77.66 6.69 77.65 7.12 76.61C7.55 75.58 9.31 73.92 11.05 72.9C11.43 72.68 11.98 72.33 13.03 71.07C14.15 69.72 15.28 67.97 16.36 65.9C17.43 63.87 18.34 61.72 19.16 59.6C20.05 57.09 20.94 54.57 21.84 52.06C22.73 49.54 23.63 47.03 24.52 44.51C25.41 42 26.31 39.48 27.2 36.97C27.55 35.98 29.26 34.32 31.02 33.26C32.77 32.19 33.91 32.13 33.56 33.12C32.67 35.63 31.77 38.14 30.88 40.66C29.99 43.17 29.09 45.69 28.2 48.2C27.3 50.72 26.41 53.23 25.5 55.79C24.65 58 23.67 60.3 22.5 62.56C21.34 64.77 19.9 67.12 18.01 69.39C16.03 71.76 13.14 74.51 9.48 76.65Z
+    M27.15 37.4C26.99 36.76 28.3 35.18 30.08 33.88C31.87 32.58 33.45 32.05 33.61 32.69C34.62 36.6 35.62 40.51 36.63 44.42C37.64 48.33 38.64 52.25 39.65 56.16C40.65 60.07 41.66 63.98 42.66 67.89C42.83 68.53 41.52 70.11 39.73 71.41C37.95 72.71 36.37 73.24 36.21 72.6C35.2 68.69 34.19 64.78 33.19 60.87C32.18 56.96 31.18 53.04 30.17 49.13C29.17 45.22 28.16 41.31 27.15 37.4Z
+    M42.51 68.57C41.93 69.68 40.1 71.33 38.4 72.26C36.7 73.19 35.79 73.04 36.36 71.93C38.37 68.02 40.39 64.11 42.4 60.19C44.41 56.28 46.42 52.37 48.43 48.46C50.44 44.55 52.46 40.64 54.47 36.72C55.04 35.61 56.88 33.95 58.58 33.03C60.27 32.1 61.19 32.25 60.61 33.36C58.6 37.27 56.59 41.18 54.58 45.1C52.57 49.01 50.55 52.92 48.54 56.83C46.53 60.74 44.52 64.65 42.51 68.57Z
+    M54.31 37.15C54.47 36.29 56.04 34.64 57.83 33.48C59.61 32.31 60.93 32.07 60.77 32.93C60.09 36.69 59.32 40.42 58.57 44.16C57.86 47.73 57.16 51.3 56.6 54.89C56.08 58.27 55.76 61.34 55.75 63.98C55.76 66.25 56.29 67.76 57.15 68.62C58.03 69.5 59.15 69.57 60 69.34C60.49 69.2 60.4 69.2 60.66 68.94C62.11 67.5 64.14 66.23 65.19 66.12C66.25 66.01 65.92 67.09 64.48 68.53C61.37 71.63 57.95 73.75 55.46 74.43C53.33 75.02 51.84 74.61 50.86 73.63C49.84 72.61 49.27 70.9 49.27 68.46C49.27 65.72 49.61 62.58 50.13 59.16C50.69 55.54 51.4 51.94 52.12 48.35C52.86 44.62 53.63 40.89 54.31 37.15Z
+    M71.4 34.19C71.49 33.38 73.01 31.74 74.8 30.54C76.59 29.35 77.97 29.04 77.88 29.86C77.37 34.58 76.81 39.3 76.2 44.01C75.57 48.85 74.9 53.67 74.19 58.5C73.44 63.55 72.65 68.61 71.84 73.65C71.7 74.5 70.14 76.14 68.36 77.32C66.57 78.49 65.23 78.76 65.37 77.91C66.18 72.87 66.97 67.82 67.72 62.77C68.43 57.96 69.1 53.14 69.73 48.31C70.33 43.61 70.9 38.91 71.4 34.19Z
+    M9 27.83C8.05 29.13 6.05 30.7 4.53 31.35C3.01 32 2.54 31.48 3.49 30.19C6.5 26.05 10.82 21.63 16.51 18.11C21.64 14.95 26.65 13.32 31.66 12.76C36.79 12.17 42.35 12.65 48.45 14.34C53.14 15.68 57.12 16.62 60.79 17.29C64.45 17.95 67.78 18.34 71.1 18.56C74.54 18.79 77.98 18.84 81.43 18.84C87.09 18.85 90.76 21.34 92.45 24.87C94.11 28.35 93.93 33.03 91.2 37.72C87.75 43.65 80.43 49.24 77.31 46.5C86.34 45.83 92.16 48.56 94.99 52.6C97.74 56.52 97.86 61.97 94.13 67.26C88.3 75.5 78.71 78.94 70.94 79.41C65 79.74 59.81 80.77 54.57 82C49.13 83.29 43.72 84.75 38.22 85.79C32.34 86.9 26.03 87.62 18.54 87.46C17.63 87.44 18.13 86.25 19.67 84.8C21.21 83.35 23.2 82.19 24.12 82.21C31.43 82.37 37.54 81.66 43.18 80.6C48.61 79.57 53.94 78.12 59.32 76.86C64.71 75.58 70.15 74.51 76.33 74.16C80.65 73.9 86.03 73.27 88.53 69.74C90.9 66.38 91.4 61.47 88.63 57.53C85.93 53.68 80.4 51.12 76.83 46.6C82.28 44.95 83.86 43.12 85.2 40.82C87.24 37.31 87.65 33.09 86.04 29.71C84.44 26.37 80.98 24.1 75.9 24.09C72.41 24.09 68.92 24.04 65.44 23.81C62.05 23.58 58.67 23.19 54.96 22.51C51.23 21.84 47.21 20.88 42.5 19.54C36.49 17.88 31.16 17.45 26.43 17.99C21.6 18.54 17.89 20.05 15.42 21.57C13.49 22.77 11.37 24.58 9 27.83Z"/>
+</svg></div><div class="t photo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M9.48 76.65C7.74 77.66 6.69 77.65 7.12 76.61C7.55 75.58 9.31 73.92 11.05 72.9C11.43 72.68 11.98 72.33 13.03 71.07C14.15 69.72 15.28 67.97 16.36 65.9C17.43 63.87 18.34 61.72 19.16 59.6C20.05 57.09 20.94 54.57 21.84 52.06C22.73 49.54 23.63 47.03 24.52 44.51C25.41 42 26.31 39.48 27.2 36.97C27.55 35.98 29.26 34.32 31.02 33.26C32.77 32.19 33.91 32.13 33.56 33.12C32.67 35.63 31.77 38.14 30.88 40.66C29.99 43.17 29.09 45.69 28.2 48.2C27.3 50.72 26.41 53.23 25.5 55.79C24.65 58 23.67 60.3 22.5 62.56C21.34 64.77 19.9 67.12 18.01 69.39C16.03 71.76 13.14 74.51 9.48 76.65Z
+    M27.15 37.4C26.99 36.76 28.3 35.18 30.08 33.88C31.87 32.58 33.45 32.05 33.61 32.69C34.62 36.6 35.62 40.51 36.63 44.42C37.64 48.33 38.64 52.25 39.65 56.16C40.65 60.07 41.66 63.98 42.66 67.89C42.83 68.53 41.52 70.11 39.73 71.41C37.95 72.71 36.37 73.24 36.21 72.6C35.2 68.69 34.19 64.78 33.19 60.87C32.18 56.96 31.18 53.04 30.17 49.13C29.17 45.22 28.16 41.31 27.15 37.4Z
+    M42.51 68.57C41.93 69.68 40.1 71.33 38.4 72.26C36.7 73.19 35.79 73.04 36.36 71.93C38.37 68.02 40.39 64.11 42.4 60.19C44.41 56.28 46.42 52.37 48.43 48.46C50.44 44.55 52.46 40.64 54.47 36.72C55.04 35.61 56.88 33.95 58.58 33.03C60.27 32.1 61.19 32.25 60.61 33.36C58.6 37.27 56.59 41.18 54.58 45.1C52.57 49.01 50.55 52.92 48.54 56.83C46.53 60.74 44.52 64.65 42.51 68.57Z
+    M54.31 37.15C54.47 36.29 56.04 34.64 57.83 33.48C59.61 32.31 60.93 32.07 60.77 32.93C60.09 36.69 59.32 40.42 58.57 44.16C57.86 47.73 57.16 51.3 56.6 54.89C56.08 58.27 55.76 61.34 55.75 63.98C55.76 66.25 56.29 67.76 57.15 68.62C58.03 69.5 59.15 69.57 60 69.34C60.49 69.2 60.4 69.2 60.66 68.94C62.11 67.5 64.14 66.23 65.19 66.12C66.25 66.01 65.92 67.09 64.48 68.53C61.37 71.63 57.95 73.75 55.46 74.43C53.33 75.02 51.84 74.61 50.86 73.63C49.84 72.61 49.27 70.9 49.27 68.46C49.27 65.72 49.61 62.58 50.13 59.16C50.69 55.54 51.4 51.94 52.12 48.35C52.86 44.62 53.63 40.89 54.31 37.15Z
+    M71.4 34.19C71.49 33.38 73.01 31.74 74.8 30.54C76.59 29.35 77.97 29.04 77.88 29.86C77.37 34.58 76.81 39.3 76.2 44.01C75.57 48.85 74.9 53.67 74.19 58.5C73.44 63.55 72.65 68.61 71.84 73.65C71.7 74.5 70.14 76.14 68.36 77.32C66.57 78.49 65.23 78.76 65.37 77.91C66.18 72.87 66.97 67.82 67.72 62.77C68.43 57.96 69.1 53.14 69.73 48.31C70.33 43.61 70.9 38.91 71.4 34.19Z
+    M9 27.83C8.05 29.13 6.05 30.7 4.53 31.35C3.01 32 2.54 31.48 3.49 30.19C6.5 26.05 10.82 21.63 16.51 18.11C21.64 14.95 26.65 13.32 31.66 12.76C36.79 12.17 42.35 12.65 48.45 14.34C53.14 15.68 57.12 16.62 60.79 17.29C64.45 17.95 67.78 18.34 71.1 18.56C74.54 18.79 77.98 18.84 81.43 18.84C87.09 18.85 90.76 21.34 92.45 24.87C94.11 28.35 93.93 33.03 91.2 37.72C87.75 43.65 80.43 49.24 77.31 46.5C86.34 45.83 92.16 48.56 94.99 52.6C97.74 56.52 97.86 61.97 94.13 67.26C88.3 75.5 78.71 78.94 70.94 79.41C65 79.74 59.81 80.77 54.57 82C49.13 83.29 43.72 84.75 38.22 85.79C32.34 86.9 26.03 87.62 18.54 87.46C17.63 87.44 18.13 86.25 19.67 84.8C21.21 83.35 23.2 82.19 24.12 82.21C31.43 82.37 37.54 81.66 43.18 80.6C48.61 79.57 53.94 78.12 59.32 76.86C64.71 75.58 70.15 74.51 76.33 74.16C80.65 73.9 86.03 73.27 88.53 69.74C90.9 66.38 91.4 61.47 88.63 57.53C85.93 53.68 80.4 51.12 76.83 46.6C82.28 44.95 83.86 43.12 85.2 40.82C87.24 37.31 87.65 33.09 86.04 29.71C84.44 26.37 80.98 24.1 75.9 24.09C72.41 24.09 68.92 24.04 65.44 23.81C62.05 23.58 58.67 23.19 54.96 22.51C51.23 21.84 47.21 20.88 42.5 19.54C36.49 17.88 31.16 17.45 26.43 17.99C21.6 18.54 17.89 20.05 15.42 21.57C13.49 22.77 11.37 24.58 9 27.83Z"/>
+</svg></div></div>
+<h2><span>9</span>Cancelleresca</h2><p class="by">Opus 5.6</p><p>Italian chancery hand drawn with a broad nib at a constant angle; the B's bowls are one stroke that starts above the M and returns below it.</p>
+<div class="mast"><span class="m"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M9.48 76.65C7.74 77.66 6.69 77.65 7.12 76.61C7.55 75.58 9.31 73.92 11.05 72.9C11.43 72.68 11.98 72.33 13.03 71.07C14.15 69.72 15.28 67.97 16.36 65.9C17.43 63.87 18.34 61.72 19.16 59.6C20.05 57.09 20.94 54.57 21.84 52.06C22.73 49.54 23.63 47.03 24.52 44.51C25.41 42 26.31 39.48 27.2 36.97C27.55 35.98 29.26 34.32 31.02 33.26C32.77 32.19 33.91 32.13 33.56 33.12C32.67 35.63 31.77 38.14 30.88 40.66C29.99 43.17 29.09 45.69 28.2 48.2C27.3 50.72 26.41 53.23 25.5 55.79C24.65 58 23.67 60.3 22.5 62.56C21.34 64.77 19.9 67.12 18.01 69.39C16.03 71.76 13.14 74.51 9.48 76.65Z
+    M27.15 37.4C26.99 36.76 28.3 35.18 30.08 33.88C31.87 32.58 33.45 32.05 33.61 32.69C34.62 36.6 35.62 40.51 36.63 44.42C37.64 48.33 38.64 52.25 39.65 56.16C40.65 60.07 41.66 63.98 42.66 67.89C42.83 68.53 41.52 70.11 39.73 71.41C37.95 72.71 36.37 73.24 36.21 72.6C35.2 68.69 34.19 64.78 33.19 60.87C32.18 56.96 31.18 53.04 30.17 49.13C29.17 45.22 28.16 41.31 27.15 37.4Z
+    M42.51 68.57C41.93 69.68 40.1 71.33 38.4 72.26C36.7 73.19 35.79 73.04 36.36 71.93C38.37 68.02 40.39 64.11 42.4 60.19C44.41 56.28 46.42 52.37 48.43 48.46C50.44 44.55 52.46 40.64 54.47 36.72C55.04 35.61 56.88 33.95 58.58 33.03C60.27 32.1 61.19 32.25 60.61 33.36C58.6 37.27 56.59 41.18 54.58 45.1C52.57 49.01 50.55 52.92 48.54 56.83C46.53 60.74 44.52 64.65 42.51 68.57Z
+    M54.31 37.15C54.47 36.29 56.04 34.64 57.83 33.48C59.61 32.31 60.93 32.07 60.77 32.93C60.09 36.69 59.32 40.42 58.57 44.16C57.86 47.73 57.16 51.3 56.6 54.89C56.08 58.27 55.76 61.34 55.75 63.98C55.76 66.25 56.29 67.76 57.15 68.62C58.03 69.5 59.15 69.57 60 69.34C60.49 69.2 60.4 69.2 60.66 68.94C62.11 67.5 64.14 66.23 65.19 66.12C66.25 66.01 65.92 67.09 64.48 68.53C61.37 71.63 57.95 73.75 55.46 74.43C53.33 75.02 51.84 74.61 50.86 73.63C49.84 72.61 49.27 70.9 49.27 68.46C49.27 65.72 49.61 62.58 50.13 59.16C50.69 55.54 51.4 51.94 52.12 48.35C52.86 44.62 53.63 40.89 54.31 37.15Z
+    M71.4 34.19C71.49 33.38 73.01 31.74 74.8 30.54C76.59 29.35 77.97 29.04 77.88 29.86C77.37 34.58 76.81 39.3 76.2 44.01C75.57 48.85 74.9 53.67 74.19 58.5C73.44 63.55 72.65 68.61 71.84 73.65C71.7 74.5 70.14 76.14 68.36 77.32C66.57 78.49 65.23 78.76 65.37 77.91C66.18 72.87 66.97 67.82 67.72 62.77C68.43 57.96 69.1 53.14 69.73 48.31C70.33 43.61 70.9 38.91 71.4 34.19Z
+    M9 27.83C8.05 29.13 6.05 30.7 4.53 31.35C3.01 32 2.54 31.48 3.49 30.19C6.5 26.05 10.82 21.63 16.51 18.11C21.64 14.95 26.65 13.32 31.66 12.76C36.79 12.17 42.35 12.65 48.45 14.34C53.14 15.68 57.12 16.62 60.79 17.29C64.45 17.95 67.78 18.34 71.1 18.56C74.54 18.79 77.98 18.84 81.43 18.84C87.09 18.85 90.76 21.34 92.45 24.87C94.11 28.35 93.93 33.03 91.2 37.72C87.75 43.65 80.43 49.24 77.31 46.5C86.34 45.83 92.16 48.56 94.99 52.6C97.74 56.52 97.86 61.97 94.13 67.26C88.3 75.5 78.71 78.94 70.94 79.41C65 79.74 59.81 80.77 54.57 82C49.13 83.29 43.72 84.75 38.22 85.79C32.34 86.9 26.03 87.62 18.54 87.46C17.63 87.44 18.13 86.25 19.67 84.8C21.21 83.35 23.2 82.19 24.12 82.21C31.43 82.37 37.54 81.66 43.18 80.6C48.61 79.57 53.94 78.12 59.32 76.86C64.71 75.58 70.15 74.51 76.33 74.16C80.65 73.9 86.03 73.27 88.53 69.74C90.9 66.38 91.4 61.47 88.63 57.53C85.93 53.68 80.4 51.12 76.83 46.6C82.28 44.95 83.86 43.12 85.2 40.82C87.24 37.31 87.65 33.09 86.04 29.71C84.44 26.37 80.98 24.1 75.9 24.09C72.41 24.09 68.92 24.04 65.44 23.81C62.05 23.58 58.67 23.19 54.96 22.51C51.23 21.84 47.21 20.88 42.5 19.54C36.49 17.88 31.16 17.45 26.43 17.99C21.6 18.54 17.89 20.05 15.42 21.57C13.49 22.77 11.37 24.58 9 27.83Z"/>
+</svg></span>Médea Baccifava</div>
+<div class="mast night"><span class="m"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M9.48 76.65C7.74 77.66 6.69 77.65 7.12 76.61C7.55 75.58 9.31 73.92 11.05 72.9C11.43 72.68 11.98 72.33 13.03 71.07C14.15 69.72 15.28 67.97 16.36 65.9C17.43 63.87 18.34 61.72 19.16 59.6C20.05 57.09 20.94 54.57 21.84 52.06C22.73 49.54 23.63 47.03 24.52 44.51C25.41 42 26.31 39.48 27.2 36.97C27.55 35.98 29.26 34.32 31.02 33.26C32.77 32.19 33.91 32.13 33.56 33.12C32.67 35.63 31.77 38.14 30.88 40.66C29.99 43.17 29.09 45.69 28.2 48.2C27.3 50.72 26.41 53.23 25.5 55.79C24.65 58 23.67 60.3 22.5 62.56C21.34 64.77 19.9 67.12 18.01 69.39C16.03 71.76 13.14 74.51 9.48 76.65Z
+    M27.15 37.4C26.99 36.76 28.3 35.18 30.08 33.88C31.87 32.58 33.45 32.05 33.61 32.69C34.62 36.6 35.62 40.51 36.63 44.42C37.64 48.33 38.64 52.25 39.65 56.16C40.65 60.07 41.66 63.98 42.66 67.89C42.83 68.53 41.52 70.11 39.73 71.41C37.95 72.71 36.37 73.24 36.21 72.6C35.2 68.69 34.19 64.78 33.19 60.87C32.18 56.96 31.18 53.04 30.17 49.13C29.17 45.22 28.16 41.31 27.15 37.4Z
+    M42.51 68.57C41.93 69.68 40.1 71.33 38.4 72.26C36.7 73.19 35.79 73.04 36.36 71.93C38.37 68.02 40.39 64.11 42.4 60.19C44.41 56.28 46.42 52.37 48.43 48.46C50.44 44.55 52.46 40.64 54.47 36.72C55.04 35.61 56.88 33.95 58.58 33.03C60.27 32.1 61.19 32.25 60.61 33.36C58.6 37.27 56.59 41.18 54.58 45.1C52.57 49.01 50.55 52.92 48.54 56.83C46.53 60.74 44.52 64.65 42.51 68.57Z
+    M54.31 37.15C54.47 36.29 56.04 34.64 57.83 33.48C59.61 32.31 60.93 32.07 60.77 32.93C60.09 36.69 59.32 40.42 58.57 44.16C57.86 47.73 57.16 51.3 56.6 54.89C56.08 58.27 55.76 61.34 55.75 63.98C55.76 66.25 56.29 67.76 57.15 68.62C58.03 69.5 59.15 69.57 60 69.34C60.49 69.2 60.4 69.2 60.66 68.94C62.11 67.5 64.14 66.23 65.19 66.12C66.25 66.01 65.92 67.09 64.48 68.53C61.37 71.63 57.95 73.75 55.46 74.43C53.33 75.02 51.84 74.61 50.86 73.63C49.84 72.61 49.27 70.9 49.27 68.46C49.27 65.72 49.61 62.58 50.13 59.16C50.69 55.54 51.4 51.94 52.12 48.35C52.86 44.62 53.63 40.89 54.31 37.15Z
+    M71.4 34.19C71.49 33.38 73.01 31.74 74.8 30.54C76.59 29.35 77.97 29.04 77.88 29.86C77.37 34.58 76.81 39.3 76.2 44.01C75.57 48.85 74.9 53.67 74.19 58.5C73.44 63.55 72.65 68.61 71.84 73.65C71.7 74.5 70.14 76.14 68.36 77.32C66.57 78.49 65.23 78.76 65.37 77.91C66.18 72.87 66.97 67.82 67.72 62.77C68.43 57.96 69.1 53.14 69.73 48.31C70.33 43.61 70.9 38.91 71.4 34.19Z
+    M9 27.83C8.05 29.13 6.05 30.7 4.53 31.35C3.01 32 2.54 31.48 3.49 30.19C6.5 26.05 10.82 21.63 16.51 18.11C21.64 14.95 26.65 13.32 31.66 12.76C36.79 12.17 42.35 12.65 48.45 14.34C53.14 15.68 57.12 16.62 60.79 17.29C64.45 17.95 67.78 18.34 71.1 18.56C74.54 18.79 77.98 18.84 81.43 18.84C87.09 18.85 90.76 21.34 92.45 24.87C94.11 28.35 93.93 33.03 91.2 37.72C87.75 43.65 80.43 49.24 77.31 46.5C86.34 45.83 92.16 48.56 94.99 52.6C97.74 56.52 97.86 61.97 94.13 67.26C88.3 75.5 78.71 78.94 70.94 79.41C65 79.74 59.81 80.77 54.57 82C49.13 83.29 43.72 84.75 38.22 85.79C32.34 86.9 26.03 87.62 18.54 87.46C17.63 87.44 18.13 86.25 19.67 84.8C21.21 83.35 23.2 82.19 24.12 82.21C31.43 82.37 37.54 81.66 43.18 80.6C48.61 79.57 53.94 78.12 59.32 76.86C64.71 75.58 70.15 74.51 76.33 74.16C80.65 73.9 86.03 73.27 88.53 69.74C90.9 66.38 91.4 61.47 88.63 57.53C85.93 53.68 80.4 51.12 76.83 46.6C82.28 44.95 83.86 43.12 85.2 40.82C87.24 37.31 87.65 33.09 86.04 29.71C84.44 26.37 80.98 24.1 75.9 24.09C72.41 24.09 68.92 24.04 65.44 23.81C62.05 23.58 58.67 23.19 54.96 22.51C51.23 21.84 47.21 20.88 42.5 19.54C36.49 17.88 31.16 17.45 26.43 17.99C21.6 18.54 17.89 20.05 15.42 21.57C13.49 22.77 11.37 24.58 9 27.83Z"/>
+</svg></span>Médea Baccifava</div>
+<div class="fav"><span class="f16"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M9.48 76.65C7.74 77.66 6.69 77.65 7.12 76.61C7.55 75.58 9.31 73.92 11.05 72.9C11.43 72.68 11.98 72.33 13.03 71.07C14.15 69.72 15.28 67.97 16.36 65.9C17.43 63.87 18.34 61.72 19.16 59.6C20.05 57.09 20.94 54.57 21.84 52.06C22.73 49.54 23.63 47.03 24.52 44.51C25.41 42 26.31 39.48 27.2 36.97C27.55 35.98 29.26 34.32 31.02 33.26C32.77 32.19 33.91 32.13 33.56 33.12C32.67 35.63 31.77 38.14 30.88 40.66C29.99 43.17 29.09 45.69 28.2 48.2C27.3 50.72 26.41 53.23 25.5 55.79C24.65 58 23.67 60.3 22.5 62.56C21.34 64.77 19.9 67.12 18.01 69.39C16.03 71.76 13.14 74.51 9.48 76.65Z
+    M27.15 37.4C26.99 36.76 28.3 35.18 30.08 33.88C31.87 32.58 33.45 32.05 33.61 32.69C34.62 36.6 35.62 40.51 36.63 44.42C37.64 48.33 38.64 52.25 39.65 56.16C40.65 60.07 41.66 63.98 42.66 67.89C42.83 68.53 41.52 70.11 39.73 71.41C37.95 72.71 36.37 73.24 36.21 72.6C35.2 68.69 34.19 64.78 33.19 60.87C32.18 56.96 31.18 53.04 30.17 49.13C29.17 45.22 28.16 41.31 27.15 37.4Z
+    M42.51 68.57C41.93 69.68 40.1 71.33 38.4 72.26C36.7 73.19 35.79 73.04 36.36 71.93C38.37 68.02 40.39 64.11 42.4 60.19C44.41 56.28 46.42 52.37 48.43 48.46C50.44 44.55 52.46 40.64 54.47 36.72C55.04 35.61 56.88 33.95 58.58 33.03C60.27 32.1 61.19 32.25 60.61 33.36C58.6 37.27 56.59 41.18 54.58 45.1C52.57 49.01 50.55 52.92 48.54 56.83C46.53 60.74 44.52 64.65 42.51 68.57Z
+    M54.31 37.15C54.47 36.29 56.04 34.64 57.83 33.48C59.61 32.31 60.93 32.07 60.77 32.93C60.09 36.69 59.32 40.42 58.57 44.16C57.86 47.73 57.16 51.3 56.6 54.89C56.08 58.27 55.76 61.34 55.75 63.98C55.76 66.25 56.29 67.76 57.15 68.62C58.03 69.5 59.15 69.57 60 69.34C60.49 69.2 60.4 69.2 60.66 68.94C62.11 67.5 64.14 66.23 65.19 66.12C66.25 66.01 65.92 67.09 64.48 68.53C61.37 71.63 57.95 73.75 55.46 74.43C53.33 75.02 51.84 74.61 50.86 73.63C49.84 72.61 49.27 70.9 49.27 68.46C49.27 65.72 49.61 62.58 50.13 59.16C50.69 55.54 51.4 51.94 52.12 48.35C52.86 44.62 53.63 40.89 54.31 37.15Z
+    M71.4 34.19C71.49 33.38 73.01 31.74 74.8 30.54C76.59 29.35 77.97 29.04 77.88 29.86C77.37 34.58 76.81 39.3 76.2 44.01C75.57 48.85 74.9 53.67 74.19 58.5C73.44 63.55 72.65 68.61 71.84 73.65C71.7 74.5 70.14 76.14 68.36 77.32C66.57 78.49 65.23 78.76 65.37 77.91C66.18 72.87 66.97 67.82 67.72 62.77C68.43 57.96 69.1 53.14 69.73 48.31C70.33 43.61 70.9 38.91 71.4 34.19Z
+    M9 27.83C8.05 29.13 6.05 30.7 4.53 31.35C3.01 32 2.54 31.48 3.49 30.19C6.5 26.05 10.82 21.63 16.51 18.11C21.64 14.95 26.65 13.32 31.66 12.76C36.79 12.17 42.35 12.65 48.45 14.34C53.14 15.68 57.12 16.62 60.79 17.29C64.45 17.95 67.78 18.34 71.1 18.56C74.54 18.79 77.98 18.84 81.43 18.84C87.09 18.85 90.76 21.34 92.45 24.87C94.11 28.35 93.93 33.03 91.2 37.72C87.75 43.65 80.43 49.24 77.31 46.5C86.34 45.83 92.16 48.56 94.99 52.6C97.74 56.52 97.86 61.97 94.13 67.26C88.3 75.5 78.71 78.94 70.94 79.41C65 79.74 59.81 80.77 54.57 82C49.13 83.29 43.72 84.75 38.22 85.79C32.34 86.9 26.03 87.62 18.54 87.46C17.63 87.44 18.13 86.25 19.67 84.8C21.21 83.35 23.2 82.19 24.12 82.21C31.43 82.37 37.54 81.66 43.18 80.6C48.61 79.57 53.94 78.12 59.32 76.86C64.71 75.58 70.15 74.51 76.33 74.16C80.65 73.9 86.03 73.27 88.53 69.74C90.9 66.38 91.4 61.47 88.63 57.53C85.93 53.68 80.4 51.12 76.83 46.6C82.28 44.95 83.86 43.12 85.2 40.82C87.24 37.31 87.65 33.09 86.04 29.71C84.44 26.37 80.98 24.1 75.9 24.09C72.41 24.09 68.92 24.04 65.44 23.81C62.05 23.58 58.67 23.19 54.96 22.51C51.23 21.84 47.21 20.88 42.5 19.54C36.49 17.88 31.16 17.45 26.43 17.99C21.6 18.54 17.89 20.05 15.42 21.57C13.49 22.77 11.37 24.58 9 27.83Z"/>
+</svg></span><span class="f32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M9.48 76.65C7.74 77.66 6.69 77.65 7.12 76.61C7.55 75.58 9.31 73.92 11.05 72.9C11.43 72.68 11.98 72.33 13.03 71.07C14.15 69.72 15.28 67.97 16.36 65.9C17.43 63.87 18.34 61.72 19.16 59.6C20.05 57.09 20.94 54.57 21.84 52.06C22.73 49.54 23.63 47.03 24.52 44.51C25.41 42 26.31 39.48 27.2 36.97C27.55 35.98 29.26 34.32 31.02 33.26C32.77 32.19 33.91 32.13 33.56 33.12C32.67 35.63 31.77 38.14 30.88 40.66C29.99 43.17 29.09 45.69 28.2 48.2C27.3 50.72 26.41 53.23 25.5 55.79C24.65 58 23.67 60.3 22.5 62.56C21.34 64.77 19.9 67.12 18.01 69.39C16.03 71.76 13.14 74.51 9.48 76.65Z
+    M27.15 37.4C26.99 36.76 28.3 35.18 30.08 33.88C31.87 32.58 33.45 32.05 33.61 32.69C34.62 36.6 35.62 40.51 36.63 44.42C37.64 48.33 38.64 52.25 39.65 56.16C40.65 60.07 41.66 63.98 42.66 67.89C42.83 68.53 41.52 70.11 39.73 71.41C37.95 72.71 36.37 73.24 36.21 72.6C35.2 68.69 34.19 64.78 33.19 60.87C32.18 56.96 31.18 53.04 30.17 49.13C29.17 45.22 28.16 41.31 27.15 37.4Z
+    M42.51 68.57C41.93 69.68 40.1 71.33 38.4 72.26C36.7 73.19 35.79 73.04 36.36 71.93C38.37 68.02 40.39 64.11 42.4 60.19C44.41 56.28 46.42 52.37 48.43 48.46C50.44 44.55 52.46 40.64 54.47 36.72C55.04 35.61 56.88 33.95 58.58 33.03C60.27 32.1 61.19 32.25 60.61 33.36C58.6 37.27 56.59 41.18 54.58 45.1C52.57 49.01 50.55 52.92 48.54 56.83C46.53 60.74 44.52 64.65 42.51 68.57Z
+    M54.31 37.15C54.47 36.29 56.04 34.64 57.83 33.48C59.61 32.31 60.93 32.07 60.77 32.93C60.09 36.69 59.32 40.42 58.57 44.16C57.86 47.73 57.16 51.3 56.6 54.89C56.08 58.27 55.76 61.34 55.75 63.98C55.76 66.25 56.29 67.76 57.15 68.62C58.03 69.5 59.15 69.57 60 69.34C60.49 69.2 60.4 69.2 60.66 68.94C62.11 67.5 64.14 66.23 65.19 66.12C66.25 66.01 65.92 67.09 64.48 68.53C61.37 71.63 57.95 73.75 55.46 74.43C53.33 75.02 51.84 74.61 50.86 73.63C49.84 72.61 49.27 70.9 49.27 68.46C49.27 65.72 49.61 62.58 50.13 59.16C50.69 55.54 51.4 51.94 52.12 48.35C52.86 44.62 53.63 40.89 54.31 37.15Z
+    M71.4 34.19C71.49 33.38 73.01 31.74 74.8 30.54C76.59 29.35 77.97 29.04 77.88 29.86C77.37 34.58 76.81 39.3 76.2 44.01C75.57 48.85 74.9 53.67 74.19 58.5C73.44 63.55 72.65 68.61 71.84 73.65C71.7 74.5 70.14 76.14 68.36 77.32C66.57 78.49 65.23 78.76 65.37 77.91C66.18 72.87 66.97 67.82 67.72 62.77C68.43 57.96 69.1 53.14 69.73 48.31C70.33 43.61 70.9 38.91 71.4 34.19Z
+    M9 27.83C8.05 29.13 6.05 30.7 4.53 31.35C3.01 32 2.54 31.48 3.49 30.19C6.5 26.05 10.82 21.63 16.51 18.11C21.64 14.95 26.65 13.32 31.66 12.76C36.79 12.17 42.35 12.65 48.45 14.34C53.14 15.68 57.12 16.62 60.79 17.29C64.45 17.95 67.78 18.34 71.1 18.56C74.54 18.79 77.98 18.84 81.43 18.84C87.09 18.85 90.76 21.34 92.45 24.87C94.11 28.35 93.93 33.03 91.2 37.72C87.75 43.65 80.43 49.24 77.31 46.5C86.34 45.83 92.16 48.56 94.99 52.6C97.74 56.52 97.86 61.97 94.13 67.26C88.3 75.5 78.71 78.94 70.94 79.41C65 79.74 59.81 80.77 54.57 82C49.13 83.29 43.72 84.75 38.22 85.79C32.34 86.9 26.03 87.62 18.54 87.46C17.63 87.44 18.13 86.25 19.67 84.8C21.21 83.35 23.2 82.19 24.12 82.21C31.43 82.37 37.54 81.66 43.18 80.6C48.61 79.57 53.94 78.12 59.32 76.86C64.71 75.58 70.15 74.51 76.33 74.16C80.65 73.9 86.03 73.27 88.53 69.74C90.9 66.38 91.4 61.47 88.63 57.53C85.93 53.68 80.4 51.12 76.83 46.6C82.28 44.95 83.86 43.12 85.2 40.82C87.24 37.31 87.65 33.09 86.04 29.71C84.44 26.37 80.98 24.1 75.9 24.09C72.41 24.09 68.92 24.04 65.44 23.81C62.05 23.58 58.67 23.19 54.96 22.51C51.23 21.84 47.21 20.88 42.5 19.54C36.49 17.88 31.16 17.45 26.43 17.99C21.6 18.54 17.89 20.05 15.42 21.57C13.49 22.77 11.37 24.58 9 27.83Z"/>
+</svg></span> favicon sizes</div></article><article><div class="tiles">
+<div class="t light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M14.22 6.98L19.84 6.98L47.19 39.99L80.16 6.98L85.78 6.98L91.06 81.8C91.52 88.31 93.81 90.55 97 90.87L97 93.02C91.86 92.37 81.75 92.37 76.61 93.02L76.61 90.87C79.8 90.55 81.42 88.31 80.96 81.8L76.43 17.73L43.27 50.94L18.64 21.21L14.36 81.8C13.9 88.31 15.52 90.55 18.71 90.87L18.71 93.02C13.57 92.37 8.14 92.37 3 93.02L3 90.87C6.19 90.55 8.48 88.31 8.94 81.8Z
+    M9.08 6.98L17.03 6.98L16.3 17.26L13.5 17.26C13.92 11.3 12.27 9.45 9.08 9.13Z
+    M90.92 9.13C87.73 9.45 86.08 11.3 86.5 17.26L83.7 17.26L82.97 6.98L90.92 6.98Z
+    M33.59 55.61L48.09 55.61C54.14 55.61 58.37 59.48 58.37 64.4C58.37 68.8 55.86 71.5 52.79 73.2C58.57 74.28 62.11 77.56 62.11 83.56C62.11 89.26 57.1 93.02 49.58 93.02L33.59 93.02L33.59 91.34C35.9 91.01 37.33 90.67 37.33 87.41L37.33 61.22C37.33 57.97 35.9 57.62 33.59 57.3Z
+    M43.69 71.65L46.17 71.65C49.69 71.65 52.57 68.95 52.57 64.9C52.57 61.18 50.01 58.7 46.17 58.7L43.69 58.7Z
+    M43.69 86.43C43.69 89 44.86 89.94 46.82 89.94C52.18 89.94 55.75 87.05 55.75 82.34C55.75 78.16 52.36 74.74 46.82 74.74L43.69 74.74Z"/>
+</svg></div><div class="t dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M14.22 6.98L19.84 6.98L47.19 39.99L80.16 6.98L85.78 6.98L91.06 81.8C91.52 88.31 93.81 90.55 97 90.87L97 93.02C91.86 92.37 81.75 92.37 76.61 93.02L76.61 90.87C79.8 90.55 81.42 88.31 80.96 81.8L76.43 17.73L43.27 50.94L18.64 21.21L14.36 81.8C13.9 88.31 15.52 90.55 18.71 90.87L18.71 93.02C13.57 92.37 8.14 92.37 3 93.02L3 90.87C6.19 90.55 8.48 88.31 8.94 81.8Z
+    M9.08 6.98L17.03 6.98L16.3 17.26L13.5 17.26C13.92 11.3 12.27 9.45 9.08 9.13Z
+    M90.92 9.13C87.73 9.45 86.08 11.3 86.5 17.26L83.7 17.26L82.97 6.98L90.92 6.98Z
+    M33.59 55.61L48.09 55.61C54.14 55.61 58.37 59.48 58.37 64.4C58.37 68.8 55.86 71.5 52.79 73.2C58.57 74.28 62.11 77.56 62.11 83.56C62.11 89.26 57.1 93.02 49.58 93.02L33.59 93.02L33.59 91.34C35.9 91.01 37.33 90.67 37.33 87.41L37.33 61.22C37.33 57.97 35.9 57.62 33.59 57.3Z
+    M43.69 71.65L46.17 71.65C49.69 71.65 52.57 68.95 52.57 64.9C52.57 61.18 50.01 58.7 46.17 58.7L43.69 58.7Z
+    M43.69 86.43C43.69 89 44.86 89.94 46.82 89.94C52.18 89.94 55.75 87.05 55.75 82.34C55.75 78.16 52.36 74.74 46.82 74.74L43.69 74.74Z"/>
+</svg></div><div class="t pastel"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M14.22 6.98L19.84 6.98L47.19 39.99L80.16 6.98L85.78 6.98L91.06 81.8C91.52 88.31 93.81 90.55 97 90.87L97 93.02C91.86 92.37 81.75 92.37 76.61 93.02L76.61 90.87C79.8 90.55 81.42 88.31 80.96 81.8L76.43 17.73L43.27 50.94L18.64 21.21L14.36 81.8C13.9 88.31 15.52 90.55 18.71 90.87L18.71 93.02C13.57 92.37 8.14 92.37 3 93.02L3 90.87C6.19 90.55 8.48 88.31 8.94 81.8Z
+    M9.08 6.98L17.03 6.98L16.3 17.26L13.5 17.26C13.92 11.3 12.27 9.45 9.08 9.13Z
+    M90.92 9.13C87.73 9.45 86.08 11.3 86.5 17.26L83.7 17.26L82.97 6.98L90.92 6.98Z
+    M33.59 55.61L48.09 55.61C54.14 55.61 58.37 59.48 58.37 64.4C58.37 68.8 55.86 71.5 52.79 73.2C58.57 74.28 62.11 77.56 62.11 83.56C62.11 89.26 57.1 93.02 49.58 93.02L33.59 93.02L33.59 91.34C35.9 91.01 37.33 90.67 37.33 87.41L37.33 61.22C37.33 57.97 35.9 57.62 33.59 57.3Z
+    M43.69 71.65L46.17 71.65C49.69 71.65 52.57 68.95 52.57 64.9C52.57 61.18 50.01 58.7 46.17 58.7L43.69 58.7Z
+    M43.69 86.43C43.69 89 44.86 89.94 46.82 89.94C52.18 89.94 55.75 87.05 55.75 82.34C55.75 78.16 52.36 74.74 46.82 74.74L43.69 74.74Z"/>
+</svg></div><div class="t photo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M14.22 6.98L19.84 6.98L47.19 39.99L80.16 6.98L85.78 6.98L91.06 81.8C91.52 88.31 93.81 90.55 97 90.87L97 93.02C91.86 92.37 81.75 92.37 76.61 93.02L76.61 90.87C79.8 90.55 81.42 88.31 80.96 81.8L76.43 17.73L43.27 50.94L18.64 21.21L14.36 81.8C13.9 88.31 15.52 90.55 18.71 90.87L18.71 93.02C13.57 92.37 8.14 92.37 3 93.02L3 90.87C6.19 90.55 8.48 88.31 8.94 81.8Z
+    M9.08 6.98L17.03 6.98L16.3 17.26L13.5 17.26C13.92 11.3 12.27 9.45 9.08 9.13Z
+    M90.92 9.13C87.73 9.45 86.08 11.3 86.5 17.26L83.7 17.26L82.97 6.98L90.92 6.98Z
+    M33.59 55.61L48.09 55.61C54.14 55.61 58.37 59.48 58.37 64.4C58.37 68.8 55.86 71.5 52.79 73.2C58.57 74.28 62.11 77.56 62.11 83.56C62.11 89.26 57.1 93.02 49.58 93.02L33.59 93.02L33.59 91.34C35.9 91.01 37.33 90.67 37.33 87.41L37.33 61.22C37.33 57.97 35.9 57.62 33.59 57.3Z
+    M43.69 71.65L46.17 71.65C49.69 71.65 52.57 68.95 52.57 64.9C52.57 61.18 50.01 58.7 46.17 58.7L43.69 58.7Z
+    M43.69 86.43C43.69 89 44.86 89.94 46.82 89.94C52.18 89.94 55.75 87.05 55.75 82.34C55.75 78.16 52.36 74.74 46.82 74.74L43.69 74.74Z"/>
+</svg></div></div>
+<h2><span>10</span>Litterae inclusae</h2><p class="by">Opus 5.6</p><p>a wide Renaissance M with a small B between its legs, after the nested letters of Roman and Florentine inscriptions.</p>
+<div class="mast"><span class="m"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M14.22 6.98L19.84 6.98L47.19 39.99L80.16 6.98L85.78 6.98L91.06 81.8C91.52 88.31 93.81 90.55 97 90.87L97 93.02C91.86 92.37 81.75 92.37 76.61 93.02L76.61 90.87C79.8 90.55 81.42 88.31 80.96 81.8L76.43 17.73L43.27 50.94L18.64 21.21L14.36 81.8C13.9 88.31 15.52 90.55 18.71 90.87L18.71 93.02C13.57 92.37 8.14 92.37 3 93.02L3 90.87C6.19 90.55 8.48 88.31 8.94 81.8Z
+    M9.08 6.98L17.03 6.98L16.3 17.26L13.5 17.26C13.92 11.3 12.27 9.45 9.08 9.13Z
+    M90.92 9.13C87.73 9.45 86.08 11.3 86.5 17.26L83.7 17.26L82.97 6.98L90.92 6.98Z
+    M33.59 55.61L48.09 55.61C54.14 55.61 58.37 59.48 58.37 64.4C58.37 68.8 55.86 71.5 52.79 73.2C58.57 74.28 62.11 77.56 62.11 83.56C62.11 89.26 57.1 93.02 49.58 93.02L33.59 93.02L33.59 91.34C35.9 91.01 37.33 90.67 37.33 87.41L37.33 61.22C37.33 57.97 35.9 57.62 33.59 57.3Z
+    M43.69 71.65L46.17 71.65C49.69 71.65 52.57 68.95 52.57 64.9C52.57 61.18 50.01 58.7 46.17 58.7L43.69 58.7Z
+    M43.69 86.43C43.69 89 44.86 89.94 46.82 89.94C52.18 89.94 55.75 87.05 55.75 82.34C55.75 78.16 52.36 74.74 46.82 74.74L43.69 74.74Z"/>
+</svg></span>Médea Baccifava</div>
+<div class="mast night"><span class="m"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M14.22 6.98L19.84 6.98L47.19 39.99L80.16 6.98L85.78 6.98L91.06 81.8C91.52 88.31 93.81 90.55 97 90.87L97 93.02C91.86 92.37 81.75 92.37 76.61 93.02L76.61 90.87C79.8 90.55 81.42 88.31 80.96 81.8L76.43 17.73L43.27 50.94L18.64 21.21L14.36 81.8C13.9 88.31 15.52 90.55 18.71 90.87L18.71 93.02C13.57 92.37 8.14 92.37 3 93.02L3 90.87C6.19 90.55 8.48 88.31 8.94 81.8Z
+    M9.08 6.98L17.03 6.98L16.3 17.26L13.5 17.26C13.92 11.3 12.27 9.45 9.08 9.13Z
+    M90.92 9.13C87.73 9.45 86.08 11.3 86.5 17.26L83.7 17.26L82.97 6.98L90.92 6.98Z
+    M33.59 55.61L48.09 55.61C54.14 55.61 58.37 59.48 58.37 64.4C58.37 68.8 55.86 71.5 52.79 73.2C58.57 74.28 62.11 77.56 62.11 83.56C62.11 89.26 57.1 93.02 49.58 93.02L33.59 93.02L33.59 91.34C35.9 91.01 37.33 90.67 37.33 87.41L37.33 61.22C37.33 57.97 35.9 57.62 33.59 57.3Z
+    M43.69 71.65L46.17 71.65C49.69 71.65 52.57 68.95 52.57 64.9C52.57 61.18 50.01 58.7 46.17 58.7L43.69 58.7Z
+    M43.69 86.43C43.69 89 44.86 89.94 46.82 89.94C52.18 89.94 55.75 87.05 55.75 82.34C55.75 78.16 52.36 74.74 46.82 74.74L43.69 74.74Z"/>
+</svg></span>Médea Baccifava</div>
+<div class="fav"><span class="f16"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M14.22 6.98L19.84 6.98L47.19 39.99L80.16 6.98L85.78 6.98L91.06 81.8C91.52 88.31 93.81 90.55 97 90.87L97 93.02C91.86 92.37 81.75 92.37 76.61 93.02L76.61 90.87C79.8 90.55 81.42 88.31 80.96 81.8L76.43 17.73L43.27 50.94L18.64 21.21L14.36 81.8C13.9 88.31 15.52 90.55 18.71 90.87L18.71 93.02C13.57 92.37 8.14 92.37 3 93.02L3 90.87C6.19 90.55 8.48 88.31 8.94 81.8Z
+    M9.08 6.98L17.03 6.98L16.3 17.26L13.5 17.26C13.92 11.3 12.27 9.45 9.08 9.13Z
+    M90.92 9.13C87.73 9.45 86.08 11.3 86.5 17.26L83.7 17.26L82.97 6.98L90.92 6.98Z
+    M33.59 55.61L48.09 55.61C54.14 55.61 58.37 59.48 58.37 64.4C58.37 68.8 55.86 71.5 52.79 73.2C58.57 74.28 62.11 77.56 62.11 83.56C62.11 89.26 57.1 93.02 49.58 93.02L33.59 93.02L33.59 91.34C35.9 91.01 37.33 90.67 37.33 87.41L37.33 61.22C37.33 57.97 35.9 57.62 33.59 57.3Z
+    M43.69 71.65L46.17 71.65C49.69 71.65 52.57 68.95 52.57 64.9C52.57 61.18 50.01 58.7 46.17 58.7L43.69 58.7Z
+    M43.69 86.43C43.69 89 44.86 89.94 46.82 89.94C52.18 89.94 55.75 87.05 55.75 82.34C55.75 78.16 52.36 74.74 46.82 74.74L43.69 74.74Z"/>
+</svg></span><span class="f32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MB">
+  <title>MB</title>
+  <path fill="currentColor" d="M14.22 6.98L19.84 6.98L47.19 39.99L80.16 6.98L85.78 6.98L91.06 81.8C91.52 88.31 93.81 90.55 97 90.87L97 93.02C91.86 92.37 81.75 92.37 76.61 93.02L76.61 90.87C79.8 90.55 81.42 88.31 80.96 81.8L76.43 17.73L43.27 50.94L18.64 21.21L14.36 81.8C13.9 88.31 15.52 90.55 18.71 90.87L18.71 93.02C13.57 92.37 8.14 92.37 3 93.02L3 90.87C6.19 90.55 8.48 88.31 8.94 81.8Z
+    M9.08 6.98L17.03 6.98L16.3 17.26L13.5 17.26C13.92 11.3 12.27 9.45 9.08 9.13Z
+    M90.92 9.13C87.73 9.45 86.08 11.3 86.5 17.26L83.7 17.26L82.97 6.98L90.92 6.98Z
+    M33.59 55.61L48.09 55.61C54.14 55.61 58.37 59.48 58.37 64.4C58.37 68.8 55.86 71.5 52.79 73.2C58.57 74.28 62.11 77.56 62.11 83.56C62.11 89.26 57.1 93.02 49.58 93.02L33.59 93.02L33.59 91.34C35.9 91.01 37.33 90.67 37.33 87.41L37.33 61.22C37.33 57.97 35.9 57.62 33.59 57.3Z
+    M43.69 71.65L46.17 71.65C49.69 71.65 52.57 68.95 52.57 64.9C52.57 61.18 50.01 58.7 46.17 58.7L43.69 58.7Z
+    M43.69 86.43C43.69 89 44.86 89.94 46.82 89.94C52.18 89.94 55.75 87.05 55.75 82.34C55.75 78.16 52.36 74.74 46.82 74.74L43.69 74.74Z"/>
+</svg></span> favicon sizes</div></article></main>

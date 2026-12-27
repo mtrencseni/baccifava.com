@@ -1,0 +1,8 @@
+<!doctype html><body style="margin:0"><iframe id="d" src="/" style="width:1440px;height:1200px;border:0"></iframe>
+<script>
+const q=new URLSearchParams(location.search);
+d.onload=()=>setTimeout(()=>{const D=d.contentDocument,W=d.contentWindow;if(q.get('dark'))D.documentElement.dataset.theme='dark';D.documentElement.style.scrollBehavior='auto';
+const t=D.getElementById('map-title');W.scrollTo(0,t.getBoundingClientRect().top+W.scrollY-20);
+setTimeout(()=>{const p=D.querySelector('.map:not(.europe) path[data-iso="'+(q.get('iso')||'GBR')+'"]');const b=p.getBoundingClientRect();
+const x=b.left+b.width/2,y=b.top+b.height/2;p.dispatchEvent(new W.PointerEvent('pointermove',{bubbles:true,pointerType:'mouse',clientX:x,clientY:y}));},300)},500);
+</script>

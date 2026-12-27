@@ -52,20 +52,54 @@ counts = collections.Counter(); names = {}
 for r in csv.DictReader(open(CSV)):
     if r['iso_a3']: counts[r['iso_a3']] += 1; names[r['iso_a3']] = r['country']
 total = sum(counts.values())
+import unicodedata
+def key(n):
+    n = re.sub(r'^(Dr\.?|Prof\.?)\s+', '', n.strip()); n = re.sub(r',?\s*(Ph\.?D|PhD|MD)\.?$', '', n)
+    return unicodedata.normalize('NFKD', n).encode('ascii', 'ignore').decode().lower().strip()
+who = {key(r['name']): r['iso_a3'] for r in csv.DictReader(open(CSV)) if r['iso_a3']}
+HH = json.load(open('/home/mtrencseni/writing/crafthub-research/data/heavy_hitters.json'))['heavy_hitters']
+why = {key(h['name']): re.split(r'\s*[(;]', h['why'])[0][:70] for h in HH}
+apps = collections.defaultdict(set); comp = collections.defaultdict(collections.Counter); first = {}; disp = {}; lastco = {}
+for r in csv.DictReader(open('/home/mtrencseni/writing/crafthub-research/data/speakers.csv')):
+    k = key(r['name']); iso = who.get(k)
+    if not iso: continue
+    apps[k].add((r['conference'], int(r['year']))); disp.setdefault(k, re.sub(r'^(Dr\.?|Prof\.?)\s+', '', r['name'].strip()))
+    if r['company'].strip(): comp[iso][r['company'].strip()] += 1; lastco[k] = r['company'].strip()
+    first[iso] = min(first.get(iso, 9999), int(r['year']))
+per = collections.defaultdict(list)
+for k, iso in who.items():
+    if k in apps: per[iso].append(k)
+rank = {c: i + 1 for i, (c, _) in enumerate(counts.most_common())}
+detail = {}
+for iso, ks in per.items():
+    ks.sort(key=lambda k: (k not in why, -len(apps[k]), disp[k]))
+    people = []
+    for k in ks[:5]:
+        ev = sorted(apps[k], key=lambda x: -x[1])
+        people.append({'n': disp[k], 'w': why.get(k) or lastco.get(k, ''), 'e': f"{ev[0][0]} {ev[0][1]}" + (f" +{len(ev)-1}" if len(ev) > 1 else '')})
+    detail[iso] = {'c': names.get(iso, iso), 'n': counts[iso], 'r': rank[iso], 'f': first.get(iso), 'p': people,
+                   'co': [c for c, _ in comp[iso].most_common(4)]}
 def the(n): return ('the ' + n) if n in ('United States', 'United Kingdom', 'Netherlands', 'Czech Republic', 'Philippines', 'United Arab Emirates') else n
 def tone(n):
     if not n: return 0
     return 1 + sum(n >= t for t in (2, 5, 10, 25, 60, 150))  # 1..7
-paths = []
+paths = []; geo = []
 for g in topo['objects']['countries']['geometries']:
     name = g['properties']['name']
     if name == 'Antarctica' or not g.get('arcs'): continue
     code = a3(g.get('id')) or {'Kosovo': 'XKX', 'N. Cyprus': 'CYP', 'Somaliland': 'SOM'}.get(name)
     n = counts.get(code, 0)
     label = f"{html.escape(names.get(code, name))}: {n} speaker{'s' if n != 1 else ''}" if n else html.escape(name)
-    paths.append(f'<path class="m{tone(n)}" d="{d_of(g)}"><title>{label}</title></path>')
+    d = d_of(g)
+    attr = f' data-iso="{code}"' if n else ''
+    paths.append(f'<path class="m{tone(n)}"{attr} d="{d}"><title>{label}</title></path>')
+    geo.append((code, n, d, label))
 ex0, ey0 = P(-11, 71); ex1, ey1 = P(41, 34)
 ex0 = P(-11, 50)[0]; ex1 = P(41, 50)[0]
+def in_eu(d):
+    xs = [float(v) for v in re.findall(r'[ML]([-\d.]+) ', d)]; ys = [float(v) for v in re.findall(r'[ML][-\d.]+ ([-\d.]+)', d)]
+    return xs and min(xs) < ex1 and max(xs) > ex0 and min(ys) < ey1 and max(ys) > ey0
+eu_paths = ''.join(f'<path class="m{tone(n)}"' + (f' data-iso="{c}"' if n else '') + f' d="{d}"><title>{lab}</title></path>' for c, n, d, lab in geo if in_eu(d))
 # Budapest marker
 bx, by = P(19.04, 47.5)
 top = counts.most_common(15)
@@ -84,10 +118,12 @@ block = f'''<!-- worldmap:begin -->
         </svg></figure>
         <div class="map-legend"><em class="lab">Speakers</em>{legend}</div>
         <div class="split map-top">
-          <figure class="map europe"><p class="chart-label">Europe</p><svg viewBox="{ex0:.1f} {ey0:.1f} {ex1-ex0:.1f} {ey1-ey0:.1f}" role="img" aria-label="Europe, zoomed in"><use href="#world-countries"/><circle class="bud" cx="{bx:.1f}" cy="{by:.1f}" r="2.2"/><text class="bud-l" x="{bx + 3.5:.1f}" y="{by + 1.6:.1f}">Budapest</text></svg></figure>
+          <figure class="map europe"><p class="chart-label">Europe</p><svg viewBox="{ex0:.1f} {ey0:.1f} {ex1-ex0:.1f} {ey1-ey0:.1f}" role="img" aria-label="Europe, zoomed in"><g class="countries">{eu_paths}</g><circle class="bud" cx="{bx:.1f}" cy="{by:.1f}" r="2.2"/><text class="bud-l" x="{bx + 3.5:.1f}" y="{by + 1.6:.1f}">Budapest</text></svg></figure>
           <div><p class="chart-label">Top 15 countries</p><ul class="company-bars country-bars">{rows}</ul></div>
         </div>
-        <p class="note">Countries are our best guess for where each speaker was based, from what we know about them and the company they listed. Hover a country for its count.</p>
+        <div class="map-card" hidden aria-live="polite"></div>
+        <script type="application/json" id="map-data">{json.dumps(detail, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')}</script>
+        <p class="note">Countries are our best guess for where each speaker was based, from what we know about them and the company they listed. Hover or tap a country to see who came from there.</p>
       </section>
       <!-- worldmap:end -->'''
 h = open(f'{SITE}/index.html').read()
