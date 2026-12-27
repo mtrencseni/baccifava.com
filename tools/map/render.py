@@ -123,7 +123,7 @@ block = f'''<!-- worldmap:begin -->
         </div>
         <div class="map-card" hidden aria-live="polite"></div>
         <script type="application/json" id="map-data">{json.dumps(detail, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')}</script>
-        <p class="note">Countries are our best guess for where each speaker was based, from what we know about them and the company they listed. Hover or tap a country to see who came from there.</p>
+        <p class="note">Hover or tap a country to see who came from there.</p>
       </section>
       <!-- worldmap:end -->'''
 h = open(f'{SITE}/index.html').read()

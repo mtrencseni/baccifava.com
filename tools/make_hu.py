@@ -480,7 +480,28 @@ for en, hu in [
      'Médea az AI Stage házigazdájaként a Compass AI & Tech Summit 2026-on'),
 ]:
     tr(en, hu)
-rep(' · 2020</figcaption>', ' · 2020</figcaption>')  # 'Médea és a Stretch Online csapata · 2020' (prefix handled above)
+
+# "Presented at Craft, April 2014:" lines in the names list (talk titles in <q> stay English)
+AT = {'Craft': 'a Crafton', 'Compass': 'a Compasson', 'Stretch': 'a Stretchen', 'Crunch': 'a Crunchon',
+      'Amuse': 'az Amuse-on', 'Impact': 'az Impacton', 'Reinforce': 'a Reinforce-on', 'MLOC.JS': 'az MLOC.JS-en',
+      'RAMP': 'a RAMP-on', 'Redefine': 'a Redefine-on'}
+MONTH_IN = {'January': 'januárjában', 'February': 'februárjában', 'March': 'márciusában', 'April': 'áprilisában',
+            'May': 'májusában', 'June': 'júniusában', 'July': 'júliusában', 'August': 'augusztusában',
+            'September': 'szeptemberében', 'October': 'októberében', 'November': 'novemberében', 'December': 'decemberében'}
+def presented(m):
+    conf, month, year = m[1], m[2], m[3]
+    if conf not in AT or month not in MONTH_IN: MISSING.append('presented: ' + m[0]); return m[0]
+    return f'Előadása {AT[conf]}, {year} {MONTH_IN[month]}:'
+t = re.sub(r'Presented at ([^,<]+), (\w+) (\d{4}):', presented, t)
+
+# Short chart notes (current wording)
+rep('<p class="note">Open a year for each conference’s counts.</p>', '<p class="note">Nyiss le egy évet, hogy lásd a konferenciánkénti számokat.</p>')
+rep('<p class="note">Each row links to the organizer’s figure.</p>', '<p class="note">Minden sor a szervező által közölt adatra mutat.</p>')
+rep('<p class="note">Darker cells mean more sessions.</p>', '<p class="note">A sötétebb cella több programpontot jelent.</p>')
+rep('<p class="note">Hover or tap a country to see who came from there.</p>',
+    '<p class="note">Vidd az egeret egy ország fölé, vagy koppints rá, és megmutatjuk, kik jöttek onnan.</p>')
+rep('<p class="note">Google includes DeepMind and YouTube, Meta includes Facebook, Amazon includes AWS.</p>',
+    '<p class="note">A Google-be beleszámít a DeepMind és a YouTube, a Metába a Facebook, az Amazonba az AWS.</p>')
 
 # hreflang alternates
 alt = '  <link rel="alternate" hreflang="en" href="https://baccifava.com/">\n  <link rel="alternate" hreflang="hu" href="https://baccifava.com/hu/">\n'
@@ -496,18 +517,18 @@ for m in MISSING: print("not found:", m)
 # Prints every text node, alt, aria-label and title in hu/index.html that is also on the
 # English page and still contains something other than names, numbers and conference names.
 from html.parser import HTMLParser
-NAME_TAGS = {'strong', 'h4', 'i', 'b', 'em', 'code'}          # names, book titles, counts, logos
+NAME_TAGS = {'strong', 'h4', 'i', 'b', 'em', 'code', 'q'}     # names, book/talk titles, counts
 ATTRS = ('alt', 'aria-label', 'title', 'content')
 KNOWN = set("""Craft Conference Compass Tech Summit AI Data UX Session Sessions Stage Stretch Online Amuse Crunch
 Impact Reinforce MLOC.JS RAMP Redefine CraftHack Hack&Heal JunctionX Budapest Médea Baccifava CraftHub Prezi
 LogMeIn Ustream IBM Bosch BOSCH powered by & · / , ; : ( ) + * HU EN Magyar English Google Cloud Netflix AWS
-Airbnb Uber JavaScript frontend ML""".split())
+Airbnb Uber JavaScript frontend ML ThoughtWorks Wise Morgan Stanley""".split())
 IGNORE = {'#f3fdfd', 'width=device-width, initial-scale=1', 'JavaScript / frontend', 'UX / design', 'AI / ML'}
 class Strings(HTMLParser):
     def __init__(self):
-        super().__init__(); self.out = []; self.stack = []; self.skip = 0
+        super().__init__(); self.out = []; self.stack = []; self.skip = 0; self.names = set()
     def handle_starttag(self, tag, attrs):
-        if tag in ('script', 'style', 'symbol', 'svg') and tag != 'svg': self.skip += 1
+        if tag in ('script', 'style', 'symbol'): self.skip += 1
         if tag not in ('meta', 'link', 'img', 'br', 'input', 'use', 'path', 'rect', 'circle'): self.stack.append(tag)
         for k, v in attrs:
             if k in ATTRS and v and not (tag == 'meta' and k == 'content' and attrs[0][1] in ('viewport', 'theme-color')):
@@ -518,13 +539,18 @@ class Strings(HTMLParser):
             while self.stack and self.stack.pop() != tag: pass
     def handle_data(self, d):
         d = ' '.join(d.split())
-        if d and not self.skip and not (self.stack and self.stack[-1] in NAME_TAGS): self.out.append(d)
+        if not d or self.skip: return
+        if self.stack and self.stack[-1] in NAME_TAGS:
+            self.names.update(w for w in re.findall(r"[A-Za-zÀ-ž][\w.&'’-]*", d) if w[0].isupper())
+        else: self.out.append(d)
 def strings(html):
-    p = Strings(); p.feed(html); return p.out
+    p = Strings(); p.feed(html); NAMES.update(p.names); return p.out
+NAMES = set()
 def residue(s):
     body = s.split(': ', 1)[1] if s.startswith('@') else s
     toks = re.findall(r"[A-Za-zÀ-ž][\w.&'’-]*", body)
-    return [w for w in toks if w not in KNOWN and not re.fullmatch(r"[A-Z][\w.&-]*\d*", w) or w.lower() == w and w not in KNOWN]
+    if body in COUNTRY.values(): return []                  # country names spelled the same in Hungarian
+    return [w for w in toks if w not in KNOWN and not (w[0].isupper() and w in NAMES) and not re.fullmatch(r'[A-Z]{1,3}', w)]
 english = set(strings(open(SRC, encoding="utf-8").read()))
 left = [s for s in dict.fromkeys(strings(t)) if s in english and s.split(': ', 1)[-1] not in IGNORE and residue(s)]
 print(f"leftover English strings: {len(left)}")
