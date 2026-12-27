@@ -6,3 +6,4 @@
 - `drop-50.png` — 50% reduction rendered at 1000 × 1000 pixels, black on white.
 - `drop-75.svg` — Raised the B by 52.5 units to meet the curve under the M’s upper serif, leaving a 17.5-unit step.
 - `drop-75.png` — 75% reduction rendered at 1000 × 1000 pixels, black on white.
+- `waist.svg` and `waist.png` — Both lower M serifs align with the B’s bowl junction at y=121 (y=125 after centering), leaving a 61-unit step.

@@ -1,0 +1,254 @@
+<title>MB Logo Alignment</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: two variants side by side, large and at header size. */
+:root { --paper:#f3fdfd; --ink:#14303f; --accent:#2f7fc4; --night:#0d1f2b; --night-accent:#7db9ea; --muted:#3f6175; --line:#afd5f0; color-scheme: light }
+body { background:var(--paper); color:var(--ink); font:16px/1.45 "Helvetica Neue",Helvetica,Arial,sans-serif; padding-block:40px 64px; padding-left:max(16px, env(safe-area-inset-left, 0px)); padding-right:max(16px, env(safe-area-inset-right, 0px)) }
+header, main { max-width:1100px; margin:0 auto } h1 { font-size:clamp(32px,4.5vw,56px); letter-spacing:-.03em; margin:0 0 .3em }
+header p { color:var(--muted); margin:0 0 28px; max-width:60ch }
+main { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:32px }
+article { display:flex; flex-direction:column; gap:10px; min-width:0 }
+.tiles { display:grid; grid-template-columns:1fr 1fr; gap:8px } .t { aspect-ratio:1; display:grid; place-items:center; border:1px solid var(--line) }
+.t svg { width:70%; height:70%; display:block } .light { background:var(--paper); color:var(--accent) } .dark { background:var(--night); color:var(--night-accent); border-color:var(--night) }
+h2 { font-size:21px; margin:6px 0 0 } p { margin:0; color:var(--muted) }
+.mast { display:flex; align-items:center; gap:10px; font-weight:700; font-size:24px; letter-spacing:-.05em; padding:10px 14px; border:1px solid var(--line); color:var(--accent) }
+.mast.night { background:var(--night); color:var(--night-accent); border-color:var(--night) } .m svg { width:1.5em; height:1.5em; display:block }
+</style>
+<header><h1>MB alignment</h1><p>Two versions of the Aldina monogram: the half-drop version that is live now, and the version where the M's lower-right serif lines up with the middle of the B. Tell me A or B.</p></header>
+<main><article><div class="tiles"><div class="t light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path transform="translate(1.25 16.75)" fill="currentColor" fill-rule="evenodd" d="
+    M9 10 Q22 11 36 10
+    C37 17 42 27 47 37
+    L73 91 C86 64 102 31 108 10
+    Q120 11 133 10 V15
+    C121 16 120 19 120 29
+    L121 45 135 45
+    C161 45 177 52 177 70
+    C177 82 167 91 154 95
+    C173 97 186 107 186 122
+    C186 144 166 156 137 156
+    Q100 155 81 156 L82 150
+    C100 149 104 147 104 135
+    V99 Q104 86 90 87 V81
+    Q104 80 104 70 V53 C104 47.5 103.33 41.67 103 36
+    C89 65 76 93 65 122 L61 123
+    Q58 114 52 100 L26 39
+    L23 99 C23 112 24 113 39 115
+    V121 Q21 120 4 121 V115
+    C12 114 14 112 15 99
+    L20 32 C21 20 20 17 9 15 Z
+    M121 53 V92 H130
+    C149 92 159 85 159 72
+    C159 57 146 48 121 53 Z
+    M121 100 V135
+    C121 145 125 149 138 149
+    C156 149 167 141 167 125
+    C167 107 151 97 121 100 Z"/>
+</svg></div><div class="t dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path transform="translate(1.25 16.75)" fill="currentColor" fill-rule="evenodd" d="
+    M9 10 Q22 11 36 10
+    C37 17 42 27 47 37
+    L73 91 C86 64 102 31 108 10
+    Q120 11 133 10 V15
+    C121 16 120 19 120 29
+    L121 45 135 45
+    C161 45 177 52 177 70
+    C177 82 167 91 154 95
+    C173 97 186 107 186 122
+    C186 144 166 156 137 156
+    Q100 155 81 156 L82 150
+    C100 149 104 147 104 135
+    V99 Q104 86 90 87 V81
+    Q104 80 104 70 V53 C104 47.5 103.33 41.67 103 36
+    C89 65 76 93 65 122 L61 123
+    Q58 114 52 100 L26 39
+    L23 99 C23 112 24 113 39 115
+    V121 Q21 120 4 121 V115
+    C12 114 14 112 15 99
+    L20 32 C21 20 20 17 9 15 Z
+    M121 53 V92 H130
+    C149 92 159 85 159 72
+    C159 57 146 48 121 53 Z
+    M121 100 V135
+    C121 145 125 149 138 149
+    C156 149 167 141 167 125
+    C167 107 151 97 121 100 Z"/>
+</svg></div></div><h2>A · Half drop (live now)</h2><p>The B hangs half as far below the M as in the original.</p><div class="mast"><span class="m"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path transform="translate(1.25 16.75)" fill="currentColor" fill-rule="evenodd" d="
+    M9 10 Q22 11 36 10
+    C37 17 42 27 47 37
+    L73 91 C86 64 102 31 108 10
+    Q120 11 133 10 V15
+    C121 16 120 19 120 29
+    L121 45 135 45
+    C161 45 177 52 177 70
+    C177 82 167 91 154 95
+    C173 97 186 107 186 122
+    C186 144 166 156 137 156
+    Q100 155 81 156 L82 150
+    C100 149 104 147 104 135
+    V99 Q104 86 90 87 V81
+    Q104 80 104 70 V53 C104 47.5 103.33 41.67 103 36
+    C89 65 76 93 65 122 L61 123
+    Q58 114 52 100 L26 39
+    L23 99 C23 112 24 113 39 115
+    V121 Q21 120 4 121 V115
+    C12 114 14 112 15 99
+    L20 32 C21 20 20 17 9 15 Z
+    M121 53 V92 H130
+    C149 92 159 85 159 72
+    C159 57 146 48 121 53 Z
+    M121 100 V135
+    C121 145 125 149 138 149
+    C156 149 167 141 167 125
+    C167 107 151 97 121 100 Z"/>
+</svg></span>Médea Baccifava</div><div class="mast night"><span class="m"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path transform="translate(1.25 16.75)" fill="currentColor" fill-rule="evenodd" d="
+    M9 10 Q22 11 36 10
+    C37 17 42 27 47 37
+    L73 91 C86 64 102 31 108 10
+    Q120 11 133 10 V15
+    C121 16 120 19 120 29
+    L121 45 135 45
+    C161 45 177 52 177 70
+    C177 82 167 91 154 95
+    C173 97 186 107 186 122
+    C186 144 166 156 137 156
+    Q100 155 81 156 L82 150
+    C100 149 104 147 104 135
+    V99 Q104 86 90 87 V81
+    Q104 80 104 70 V53 C104 47.5 103.33 41.67 103 36
+    C89 65 76 93 65 122 L61 123
+    Q58 114 52 100 L26 39
+    L23 99 C23 112 24 113 39 115
+    V121 Q21 120 4 121 V115
+    C12 114 14 112 15 99
+    L20 32 C21 20 20 17 9 15 Z
+    M121 53 V92 H130
+    C149 92 159 85 159 72
+    C159 57 146 48 121 53 Z
+    M121 100 V135
+    C121 145 125 149 138 149
+    C156 149 167 141 167 125
+    C167 107 151 97 121 100 Z"/>
+</svg></span>Médea Baccifava</div></article><article><div class="tiles"><div class="t light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path transform="translate(0.25 4)" fill="currentColor" fill-rule="evenodd" d="
+    M9 10 Q22 11 36 10
+    C37 17 42 27 47 37
+    L73 91 C86 64 102 31 108 10
+    Q120 11 133 10 V15
+    C121 16 120 19 120 29
+    Q120 31 120.125 33 L122.5 71 H136.5
+    C162.5 71 178.5 78 178.5 96
+    C178.5 108 168.5 117 155.5 121
+    C174.5 123 187.5 133 187.5 148
+    C187.5 170 167.5 182 138.5 182
+    Q101.5 181 82.5 182 L83.5 176
+    C101.5 175 105.5 173 105.5 161
+    V133 Q105.5 120 89.5 121 V115
+    Q105.5 114 105.5 104 V87
+    Q105.5 78.5 105 70 L103 36
+    C89 65 76 93 65 122 L61 123
+    Q58 114 52 100 L26 39
+    L23 99 C23 112 24 113 39 115
+    V121 Q21 120 4 121 V115
+    C12 114 14 112 15 99
+    L20 32 C21 20 20 17 9 15 Z
+    M122.5 79 V118 H131.5
+    C150.5 118 160.5 111 160.5 98
+    C160.5 83 147.5 74 122.5 79 Z
+    M122.5 126 V161
+    C122.5 171 126.5 175 139.5 175
+    C157.5 175 168.5 167 168.5 151
+    C168.5 133 152.5 123 122.5 126 Z"/>
+</svg></div><div class="t dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path transform="translate(0.25 4)" fill="currentColor" fill-rule="evenodd" d="
+    M9 10 Q22 11 36 10
+    C37 17 42 27 47 37
+    L73 91 C86 64 102 31 108 10
+    Q120 11 133 10 V15
+    C121 16 120 19 120 29
+    Q120 31 120.125 33 L122.5 71 H136.5
+    C162.5 71 178.5 78 178.5 96
+    C178.5 108 168.5 117 155.5 121
+    C174.5 123 187.5 133 187.5 148
+    C187.5 170 167.5 182 138.5 182
+    Q101.5 181 82.5 182 L83.5 176
+    C101.5 175 105.5 173 105.5 161
+    V133 Q105.5 120 89.5 121 V115
+    Q105.5 114 105.5 104 V87
+    Q105.5 78.5 105 70 L103 36
+    C89 65 76 93 65 122 L61 123
+    Q58 114 52 100 L26 39
+    L23 99 C23 112 24 113 39 115
+    V121 Q21 120 4 121 V115
+    C12 114 14 112 15 99
+    L20 32 C21 20 20 17 9 15 Z
+    M122.5 79 V118 H131.5
+    C150.5 118 160.5 111 160.5 98
+    C160.5 83 147.5 74 122.5 79 Z
+    M122.5 126 V161
+    C122.5 171 126.5 175 139.5 175
+    C157.5 175 168.5 167 168.5 151
+    C168.5 133 152.5 123 122.5 126 Z"/>
+</svg></div></div><h2>B · Waist aligned</h2><p>The M’s baseline, including its lower-right serif, sits exactly at the B’s waist, where the two bowls meet.</p><div class="mast"><span class="m"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path transform="translate(0.25 4)" fill="currentColor" fill-rule="evenodd" d="
+    M9 10 Q22 11 36 10
+    C37 17 42 27 47 37
+    L73 91 C86 64 102 31 108 10
+    Q120 11 133 10 V15
+    C121 16 120 19 120 29
+    Q120 31 120.125 33 L122.5 71 H136.5
+    C162.5 71 178.5 78 178.5 96
+    C178.5 108 168.5 117 155.5 121
+    C174.5 123 187.5 133 187.5 148
+    C187.5 170 167.5 182 138.5 182
+    Q101.5 181 82.5 182 L83.5 176
+    C101.5 175 105.5 173 105.5 161
+    V133 Q105.5 120 89.5 121 V115
+    Q105.5 114 105.5 104 V87
+    Q105.5 78.5 105 70 L103 36
+    C89 65 76 93 65 122 L61 123
+    Q58 114 52 100 L26 39
+    L23 99 C23 112 24 113 39 115
+    V121 Q21 120 4 121 V115
+    C12 114 14 112 15 99
+    L20 32 C21 20 20 17 9 15 Z
+    M122.5 79 V118 H131.5
+    C150.5 118 160.5 111 160.5 98
+    C160.5 83 147.5 74 122.5 79 Z
+    M122.5 126 V161
+    C122.5 171 126.5 175 139.5 175
+    C157.5 175 168.5 167 168.5 151
+    C168.5 133 152.5 123 122.5 126 Z"/>
+</svg></span>Médea Baccifava</div><div class="mast night"><span class="m"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <path transform="translate(0.25 4)" fill="currentColor" fill-rule="evenodd" d="
+    M9 10 Q22 11 36 10
+    C37 17 42 27 47 37
+    L73 91 C86 64 102 31 108 10
+    Q120 11 133 10 V15
+    C121 16 120 19 120 29
+    Q120 31 120.125 33 L122.5 71 H136.5
+    C162.5 71 178.5 78 178.5 96
+    C178.5 108 168.5 117 155.5 121
+    C174.5 123 187.5 133 187.5 148
+    C187.5 170 167.5 182 138.5 182
+    Q101.5 181 82.5 182 L83.5 176
+    C101.5 175 105.5 173 105.5 161
+    V133 Q105.5 120 89.5 121 V115
+    Q105.5 114 105.5 104 V87
+    Q105.5 78.5 105 70 L103 36
+    C89 65 76 93 65 122 L61 123
+    Q58 114 52 100 L26 39
+    L23 99 C23 112 24 113 39 115
+    V121 Q21 120 4 121 V115
+    C12 114 14 112 15 99
+    L20 32 C21 20 20 17 9 15 Z
+    M122.5 79 V118 H131.5
+    C150.5 118 160.5 111 160.5 98
+    C160.5 83 147.5 74 122.5 79 Z
+    M122.5 126 V161
+    C122.5 171 126.5 175 139.5 175
+    C157.5 175 168.5 167 168.5 151
+    C168.5 133 152.5 123 122.5 126 Z"/>
+</svg></span>Médea Baccifava</div></article></main>
