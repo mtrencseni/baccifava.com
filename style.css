@@ -641,3 +641,4 @@ dialog:not(#viewer) .circle { border-color: #aaa }
 .co details { margin-top: 8px }
 .co summary { cursor: pointer; color: var(--strong); font: 500 13px var(--mono) }
 .co details ul { margin-top: 8px }
+.names-head { margin-top: clamp(48px, 6vw, 110px); margin-bottom: 1.5em }

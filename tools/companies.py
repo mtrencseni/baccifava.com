@@ -47,7 +47,7 @@ h = open(PAGE).read()
 if '<!-- companies:begin -->' in h:
     h = re.sub(r'<!-- companies:begin -->.*?<!-- companies:end -->', lambda m: block, h, flags=re.S)
 else:
-    anchor = '      <section class="chart split companies"'
+    anchor = '      <ul class="names">'
     assert anchor in h
     h = h.replace(anchor, '      ' + block + '\n' + anchor, 1)
 open(PAGE, 'w').write(h)
