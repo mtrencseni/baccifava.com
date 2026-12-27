@@ -25,7 +25,7 @@
     const d = cdata[iso]; if (!d) return false;
     const share = d.n / ctotal * 100, mx = d.t[0]?.a || 1;
     card.innerHTML = `
-      <div class="mc-head"><span class="mc-country">${d.f ? `<img class="flag" src="${base}shared/flags/${esc(d.f)}.svg" alt="" width="20" height="15">` : ''}${esc(d.c)}</span><span class="mc-rank">#${d.r}</span></div>
+      <div class="mc-head"><span class="mc-country">${d.fl ? `<img class="flag" src="${base}shared/flags/${esc(d.fl)}.svg" alt="" width="20" height="15">` : ''}${esc(d.c)}</span><span class="mc-rank">#${d.r}</span></div>
       <div class="mc-big"><b>${fmt(d.n)}</b> ${d.n === 1 && TC.co1 ? TC.co1 : TC.cos}</div>
       <div class="mc-bar" aria-hidden="true"><i style="width:${Math.max(share, 1.5).toFixed(1)}%"></i></div>
       <div class="mc-meta">${share < 1 ? share.toFixed(1) : Math.round(share)}% ${TC.of} · ${fmt(d.a)} ${TC.apps}</div>
@@ -38,10 +38,10 @@
     const d = data[iso]; if (!d) return false;
     const share = d.n / total * 100;
     card.innerHTML = `
-      <div class="mc-head"><span class="mc-country">${d.f ? `<img class="flag" src="${base}shared/flags/${esc(d.f)}.svg" alt="" width="20" height="15">` : ''}${esc(d.c)}</span><span class="mc-rank" title="${T.rank}">#${d.r}</span></div>
+      <div class="mc-head"><span class="mc-country">${d.fl ? `<img class="flag" src="${base}shared/flags/${esc(d.fl)}.svg" alt="" width="20" height="15">` : ''}${esc(d.c)}</span><span class="mc-rank" title="${T.rank}">#${d.r}</span></div>
       <div class="mc-big"><b>${fmt(d.n)}</b> ${d.n === 1 && T.sp1 ? T.sp1 : T.sp}</div>
       <div class="mc-bar" aria-hidden="true"><i style="width:${Math.max(share, 1.5).toFixed(1)}%"></i></div>
-      <div class="mc-meta">${share < 1 ? share.toFixed(1) : Math.round(share)}% ${T.of}${d.f ? ` · ${T.since} ${d.f}` : ''}</div>
+      <div class="mc-meta">${share < 1 ? share.toFixed(1) : Math.round(share)}% ${T.of}${d.f ? ` · ${hu ? `${d.f} óta` : `${T.since} ${d.f}`}` : ''}</div>
       <p class="mc-label">${T.top}</p>
       <ul class="mc-people">${d.p.map(p => `<li>${avatar(p.n)}<span><strong>${esc(p.n)}</strong><small>${esc(hu && p.wh || p.w)}</small></span><em>${esc(p.e)}</em></li>`).join('')}</ul>
       ${d.co.length ? `<p class="mc-label">${T.co}</p><div class="mc-chips">${d.co.map(c => `<span>${esc(c)}</span>`).join('')}</div>` : ''}`;

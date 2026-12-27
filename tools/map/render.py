@@ -103,7 +103,7 @@ def clogo(n):
     return ''
 cdetail = {}
 for iso, c in capp.items():
-    cdetail[iso] = {'f': a2of(iso), 'c': names.get(iso) or cname.get(iso, iso), 'n': ccount[iso], 'a': sum(c.values()), 'r': crank[iso],
+    cdetail[iso] = {'fl': a2of(iso), 'c': names.get(iso) or cname.get(iso, iso), 'n': ccount[iso], 'a': sum(c.values()), 'r': crank[iso],
                     't': [{'n': k, 'a': v, 'l': clogo(k)} for k, v in c.most_common(6)]}
 detail = {}
 for iso, ks in per.items():
@@ -115,7 +115,7 @@ for iso, ks in per.items():
         person = {'n': disp[k], 'w': w, 'e': f"{ev[0][0]} {ev[0][1]}" + (f" +{len(ev)-1}" if len(ev) > 1 else '')}
         if why_hu(w) != w: person['wh'] = why_hu(w)  # Hungarian one-liner for map.js on /hu/
         people.append(person)
-    detail[iso] = {'f': a2of(iso), 'c': names.get(iso, iso), 'n': counts[iso], 'r': rank[iso], 'f': first.get(iso), 'p': people,
+    detail[iso] = {'fl': a2of(iso), 'c': names.get(iso, iso), 'n': counts[iso], 'r': rank[iso], 'f': first.get(iso), 'p': people,
                    'co': [c for c, _ in comp[iso].most_common(4)]}
 def the(n): return ('the ' + n) if n in ('United States', 'United Kingdom', 'Netherlands', 'Czech Republic', 'Philippines', 'United Arab Emirates') else n
 def tone(n):
