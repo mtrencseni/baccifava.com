@@ -1,4 +1,4 @@
-// System, light or dark (default: system). The page head sets the theme before the first paint.
+// System, light or dark (default: dark). The page head sets the theme before the first paint.
 (() => {
   const h = document.documentElement, mq = matchMedia("(prefers-color-scheme: dark)"), KEY = "baccifava-theme";
   const apply = (m) => {
@@ -16,6 +16,6 @@
     });
   });
   mq.addEventListener("change", () => apply(h.dataset.mode));
-  addEventListener("storage", (e) => { if (e.key === KEY) apply(e.newValue || "system"); });
-  apply(h.dataset.mode || "system");
+  addEventListener("storage", (e) => { if (e.key === KEY) apply(e.newValue || "dark"); });
+  apply(h.dataset.mode || "dark");
 })();

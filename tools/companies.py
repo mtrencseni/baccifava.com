@@ -3,8 +3,10 @@
 Counts people (not talks), using the company each speaker listed at that edition.
 Rewrites the block between <!-- companies:begin --> and <!-- companies:end -->."""
 import csv, re, collections, html, sys, os
-CSV = '/home/mtrencseni/writing/crafthub-research/data/speakers.csv'
-PAGE = sys.argv[1] if len(sys.argv) > 1 else '/home/mtrencseni/writing/baccifava-site/index.html'
+import os
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CSV = os.path.join(ROOT, 'data', 'speakers.csv')
+PAGE = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'index.html')
 GROUPS = [
   ('AI and Big Tech', [('OpenAI', r'openai'), ('Anthropic', r'anthropic'), ('NVIDIA', r'nvidia'), ('Google', r'google|deepmind|youtube'),
                 ('Meta', r'facebook|\bmeta\b|instagram'), ('Apple', r'\bapple\b'), ('Amazon', r'amazon|\baws\b'), ('Netflix', r'netflix'),
@@ -15,7 +17,7 @@ GROUPS = [
 ]
 SHOW = 4
 import json as _json
-_MAN = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'shared', 'people', 'manifest.json') if False else '/home/mtrencseni/writing/baccifava-site/shared/people/manifest.json'
+_MAN = os.path.join(ROOT, 'shared', 'people', 'manifest.json')
 FACES = _json.load(open(_MAN)) if os.path.exists(_MAN) else {}
 def face(p):
     f = (FACES.get(p) or {}).get('file')

@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Build hu/index.html from index.html by exact, counted replacements."""
 import sys, re, os
-SRC = "/home/mtrencseni/writing/baccifava-site/index.html"
-DST = "/home/mtrencseni/writing/baccifava-site/hu/index.html"
+import os
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SRC = os.path.join(ROOT, "index.html")
+DST = os.path.join(ROOT, "hu", "index.html")
 T = " "  # narrow no-break space (Hungarian thousands separator)
 
 t = open(SRC, encoding="utf-8").read()

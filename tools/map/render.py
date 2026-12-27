@@ -3,10 +3,10 @@
 <!-- worldmap:begin --> and <!-- worldmap:end -->, from data/speaker_countries.csv."""
 import json, math, csv, collections, re, sys, html
 import pycountry, os
-sys.path.insert(0, '/home/mtrencseni/writing/baccifava-site/tools/map')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from why_hu import why_hu
-SITE = '/home/mtrencseni/writing/baccifava-site'
-CSV = '/home/mtrencseni/writing/crafthub-research/data/speaker_countries.csv'
+SITE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+CSV = f'{SITE}/data/speaker_countries.csv'
 topo = json.load(open(f'{SITE}/tools/map/countries-110m.json'))
 sx, sy = topo['transform']['scale']; tx, ty = topo['transform']['translate']
 arcs = []
@@ -65,10 +65,10 @@ def key(n):
     n = re.sub(r'^(Dr\.?|Prof\.?)\s+', '', n.strip()); n = re.sub(r',?\s*(Ph\.?D|PhD|MD)\.?$', '', n)
     return unicodedata.normalize('NFKD', n).encode('ascii', 'ignore').decode().lower().strip()
 who = {key(r['name']): r['iso_a3'] for r in csv.DictReader(open(CSV)) if r['iso_a3']}
-HH = json.load(open('/home/mtrencseni/writing/crafthub-research/data/heavy_hitters.json'))['heavy_hitters']
+HH = json.load(open(f'{SITE}/data/heavy_hitters.json'))['heavy_hitters']
 why = {key(h['name']): re.split(r'\s*[(;]', h['why'])[0][:70] for h in HH}
 apps = collections.defaultdict(set); comp = collections.defaultdict(collections.Counter); first = {}; disp = {}; lastco = {}
-for r in csv.DictReader(open('/home/mtrencseni/writing/crafthub-research/data/speakers.csv')):
+for r in csv.DictReader(open(f'{SITE}/data/speakers.csv')):
     k = key(r['name']); iso = who.get(k)
     if not iso: continue
     apps[k].add((r['conference'], int(r['year']))); disp.setdefault(k, re.sub(r'^(Dr\.?|Prof\.?)\s+', '', r['name'].strip()))
@@ -79,9 +79,9 @@ for k, iso in who.items():
     if k in apps: per[iso].append(k)
 rank = {c: i + 1 for i, (c, _) in enumerate(counts.most_common())}
 # Companies by headquarters country (company_countries.csv), appearances deduplicated per person and edition
-cc = {r['raw_company']: r for r in csv.DictReader(open('/home/mtrencseni/writing/crafthub-research/data/company_countries.csv'))}
+cc = {r['raw_company']: r for r in csv.DictReader(open(f'{SITE}/data/company_countries.csv'))}
 capp = collections.defaultdict(collections.Counter); cname = {}; seen = set()
-for r in csv.DictReader(open('/home/mtrencseni/writing/crafthub-research/data/speakers.csv')):
+for r in csv.DictReader(open(f'{SITE}/data/speakers.csv')):
     k = (key(r['name']), r['conference'], r['edition'])
     if k in seen: continue
     seen.add(k); m = cc.get(r['company'])

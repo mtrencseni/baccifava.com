@@ -1,0 +1,2707 @@
+{
+ "method": "Curated list of widely known people (book authors, creators of well-known languages/tools/methods, famous keynoters) matched by name against all speaker lists. 'why' is a one-phrase description. Editions = every edition where the person appears in speakers.csv.",
+ "heavy_hitters": [
+  {
+   "name": "Dan North",
+   "why": "originator of Behaviour-Driven Development (also listed as Daniel Terhorst-North)",
+   "editions": [
+    "Craft 2014",
+    "Craft 2015",
+    "Craft 2016",
+    "Craft 2017",
+    "Craft 2018",
+    "Craft 2019",
+    "Craft 2021",
+    "Craft 2022",
+    "Craft 2023",
+    "Craft 2024",
+    "Craft 2025",
+    "Craft 2026"
+   ],
+   "n_editions": 12
+  },
+  {
+   "name": "Randy Shoup",
+   "why": "engineering leader at eBay, Google, WeWork; architecture speaker",
+   "editions": [
+    "Craft 2015",
+    "Craft 2017",
+    "Craft 2018",
+    "Craft 2019",
+    "Craft 2021",
+    "Craft 2022",
+    "Craft 2024",
+    "Craft 2025",
+    "Craft 2026"
+   ],
+   "n_editions": 9
+  },
+  {
+   "name": "Kevlin Henney",
+   "why": "editor of 97 Things Every Programmer Should Know",
+   "editions": [
+    "Craft 2018",
+    "Craft 2021",
+    "Craft 2022",
+    "Craft 2023",
+    "Craft 2024",
+    "Craft 2025",
+    "Craft 2026"
+   ],
+   "n_editions": 7
+  },
+  {
+   "name": "Michael Feathers",
+   "why": "author of Working Effectively with Legacy Code",
+   "editions": [
+    "Craft 2014",
+    "Craft 2015",
+    "Craft 2016",
+    "Craft 2019",
+    "Craft 2022",
+    "Craft 2023",
+    "Craft 2026"
+   ],
+   "n_editions": 7
+  },
+  {
+   "name": "Gojko Adzic",
+   "why": "author of Specification by Example and Impact Mapping",
+   "editions": [
+    "Craft 2014",
+    "Craft 2018",
+    "Craft 2021",
+    "Craft 2023",
+    "Craft 2025",
+    "Craft 2026"
+   ],
+   "n_editions": 6
+  },
+  {
+   "name": "Sam Newman",
+   "why": "author of Building Microservices",
+   "editions": [
+    "Craft 2016",
+    "Craft 2017",
+    "Craft 2018",
+    "Craft 2021",
+    "Craft 2023",
+    "Craft 2025"
+   ],
+   "n_editions": 6
+  },
+  {
+   "name": "Theo Schlossnagle",
+   "why": "author of Scalable Internet Architectures; Circonus founder",
+   "editions": [
+    "RAMP 2013",
+    "Craft 2014",
+    "Craft 2015",
+    "Craft 2017",
+    "Craft 2019",
+    "Craft 2022"
+   ],
+   "n_editions": 6
+  },
+  {
+   "name": "Adam Tornhill",
+   "why": "author of Your Code as a Crime Scene",
+   "editions": [
+    "Craft 2016",
+    "Craft 2017",
+    "Craft 2018",
+    "Craft 2023",
+    "Craft 2026"
+   ],
+   "n_editions": 5
+  },
+  {
+   "name": "Linda Rising",
+   "why": "author of Fearless Change; patterns pioneer",
+   "editions": [
+    "Craft 2018",
+    "Stretch 2020-online",
+    "Stretch 2021",
+    "Craft 2022",
+    "Craft 2023"
+   ],
+   "n_editions": 5
+  },
+  {
+   "name": "Neal Ford",
+   "why": "co-author of Fundamentals of Software Architecture",
+   "editions": [
+    "Craft 2019",
+    "Craft 2022",
+    "Craft 2023",
+    "Craft 2025",
+    "Craft 2026"
+   ],
+   "n_editions": 5
+  },
+  {
+   "name": "Adrian Cockcroft",
+   "why": "Netflix cloud architect; microservices pioneer",
+   "editions": [
+    "Craft 2016",
+    "Craft 2019",
+    "Craft 2021",
+    "Craft 2025"
+   ],
+   "n_editions": 4
+  },
+  {
+   "name": "Dave Farley",
+   "why": "co-author of Continuous Delivery",
+   "editions": [
+    "Craft 2017",
+    "Craft 2021",
+    "Craft 2022",
+    "Craft 2023"
+   ],
+   "n_editions": 4
+  },
+  {
+   "name": "Gergely Orosz",
+   "why": "The Pragmatic Engineer newsletter",
+   "editions": [
+    "Craft 2018",
+    "Craft 2021",
+    "Craft 2024",
+    "Craft 2026"
+   ],
+   "n_editions": 4
+  },
+  {
+   "name": "John Willis",
+   "why": "co-author of The DevOps Handbook",
+   "editions": [
+    "Craft 2014",
+    "Craft 2015",
+    "Craft 2024",
+    "Craft 2025"
+   ],
+   "n_editions": 4
+  },
+  {
+   "name": "Martin Kleppmann",
+   "why": "author of Designing Data-Intensive Applications",
+   "editions": [
+    "Craft 2015",
+    "Crunch 2015",
+    "Craft 2018",
+    "Craft 2021"
+   ],
+   "n_editions": 4
+  },
+  {
+   "name": "Mary Poppendieck",
+   "why": "co-author of Lean Software Development",
+   "editions": [
+    "Craft 2015",
+    "Craft 2016",
+    "Craft 2019",
+    "Craft 2021"
+   ],
+   "n_editions": 4
+  },
+  {
+   "name": "Andy Cotgreave",
+   "why": "co-author of The Big Book of Dashboards",
+   "editions": [
+    "Crunch 2016",
+    "Crunch 2019",
+    "Compass 2026"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Dave Snowden",
+   "why": "creator of the Cynefin framework",
+   "editions": [
+    "Craft 2019",
+    "Stretch 2020-online",
+    "Craft 2025"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Jeff Gothelf",
+   "why": "co-author of Lean UX",
+   "editions": [
+    "Craft 2016",
+    "Stretch 2016",
+    "Craft 2017"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Jurgen Appelo",
+   "why": "creator of Management 3.0",
+   "editions": [
+    "Stretch 2016",
+    "Stretch 2020",
+    "Craft 2023"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Mark Richards",
+   "why": "co-author of Fundamentals of Software Architecture",
+   "editions": [
+    "Craft 2023",
+    "Craft 2025",
+    "Craft 2026"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Marty Cagan",
+   "why": "author of Inspired; Silicon Valley Product Group",
+   "editions": [
+    "Craft 2015",
+    "Craft 2016",
+    "Impact 2018"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Michael Nygard",
+   "why": "author of Release It!",
+   "editions": [
+    "Craft 2014",
+    "Craft 2015",
+    "Craft 2023"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Mitchell Hashimoto",
+   "why": "HashiCorp co-founder; creator of Vagrant and Terraform",
+   "editions": [
+    "Craft 2014",
+    "Craft 2015",
+    "Craft 2016"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Patrick Debois",
+   "why": "coined the term DevOps",
+   "editions": [
+    "Craft 2016",
+    "Craft 2025",
+    "Craft 2026"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Scott Hanselman",
+   "why": "Microsoft developer advocate; Hanselminutes podcast",
+   "editions": [
+    "Stretch 2020-online",
+    "Craft 2021",
+    "Craft 2023"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Simon Brown",
+   "why": "creator of the C4 model",
+   "editions": [
+    "Craft 2014",
+    "Craft 2015",
+    "Craft 2023"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Simon Wardley",
+   "why": "creator of Wardley mapping",
+   "editions": [
+    "Stretch 2017",
+    "Craft 2018",
+    "Craft 2025"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Woody Zuill",
+   "why": "originator of mob programming",
+   "editions": [
+    "Craft 2017",
+    "Craft 2018",
+    "Craft 2021"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Allen Holub",
+   "why": "author and agile/architecture speaker",
+   "editions": [
+    "Craft 2021",
+    "Compass 2023"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Andrew Clay Shafer",
+   "why": "DevOps pioneer",
+   "editions": [
+    "Stretch 2013",
+    "Craft 2016"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Charity Majors",
+   "why": "Honeycomb co-founder; observability advocate",
+   "editions": [
+    "Craft 2016",
+    "Craft 2025"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "David Khourshid",
+   "why": "creator of XState",
+   "editions": [
+    "Craft 2019",
+    "Craft 2024"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "David Nolen",
+   "why": "ClojureScript lead",
+   "editions": [
+    "Craft 2015",
+    "Craft 2019"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Douglas Crockford",
+   "why": "popularized JSON; author of JavaScript: The Good Parts",
+   "editions": [
+    "MLOC.JS 2013",
+    "Craft 2014"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Evan Czaplicki",
+   "why": "creator of Elm",
+   "editions": [
+    "MLOC.JS 2013",
+    "Craft 2014"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Felienne Hermans",
+   "why": "author of The Programmer's Brain",
+   "editions": [
+    "Craft 2018",
+    "Craft 2021"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Gregor Hohpe",
+   "why": "co-author of Enterprise Integration Patterns",
+   "editions": [
+    "Craft 2024",
+    "Craft 2026"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Henrik Kniberg",
+   "why": "author of Scrum and XP from the Trenches",
+   "editions": [
+    "Craft 2024",
+    "Craft 2025"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Jez Humble",
+   "why": "co-author of Continuous Delivery and Accelerate",
+   "editions": [
+    "Craft 2016",
+    "Craft 2019"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "John Hughes",
+   "why": "QuickCheck co-creator; Haskell pioneer",
+   "editions": [
+    "Craft 2014",
+    "Craft 2021"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Josh Clark",
+   "why": "author of Designing for Touch",
+   "editions": [
+    "Amuse 2015",
+    "Amuse 2019"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Josh Long",
+   "why": "Spring developer advocate",
+   "editions": [
+    "Craft 2016",
+    "Craft 2021"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Kelsey Hightower",
+   "why": "Kubernetes advocate (Google)",
+   "editions": [
+    "Craft 2016",
+    "Craft 2022"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Kent Beck",
+   "why": "creator of Extreme Programming; TDD pioneer",
+   "editions": [
+    "Craft 2025",
+    "Craft 2026"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Kyle Kingsbury",
+   "why": "creator of Jepsen (distributed systems testing)",
+   "editions": [
+    "Craft 2015",
+    "Craft 2016"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Liz Rice",
+   "why": "eBPF and container security author",
+   "editions": [
+    "Craft 2017",
+    "Craft 2021"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Manuel Pais",
+   "why": "co-author of Team Topologies",
+   "editions": [
+    "Craft 2021",
+    "Craft 2023"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Martin Fowler",
+   "why": "author of Refactoring; Thoughtworks Chief Scientist",
+   "editions": [
+    "Craft 2016",
+    "Craft 2019"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Martin Thompson",
+   "why": "LMAX Disruptor co-creator; 'mechanical sympathy'",
+   "editions": [
+    "Craft 2017",
+    "Craft 2018"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Melissa Perri",
+   "why": "author of Escaping the Build Trap",
+   "editions": [
+    "Craft 2017",
+    "Compass 2023"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Michael Lopp",
+   "why": "author of Managing Humans (Rands in Repose)",
+   "editions": [
+    "Stretch 2013",
+    "Stretch 2020-online"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Nat Pryce",
+   "why": "co-author of Growing Object-Oriented Software, Guided by Tests",
+   "editions": [
+    "Craft 2014",
+    "Craft 2025"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Richard Feldman",
+   "why": "author of Elm in Action; creator of Roc",
+   "editions": [
+    "MLOC.JS 2015",
+    "Craft 2024"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Sandro Mancuso",
+   "why": "author of The Software Craftsman",
+   "editions": [
+    "Craft 2015",
+    "Craft 2016"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Steve Freeman",
+   "why": "co-author of Growing Object-Oriented Software, Guided by Tests",
+   "editions": [
+    "Craft 2014",
+    "Craft 2016"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Titus Winters",
+   "why": "Google C++ lead; co-author of Software Engineering at Google",
+   "editions": [
+    "Craft 2021",
+    "Craft 2026"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Trisha Gee",
+   "why": "Java Champion; co-author of Head First Java (3rd ed.)",
+   "editions": [
+    "Craft 2015",
+    "Craft 2016"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Venkat Subramaniam",
+   "why": "author and Java/agile speaker",
+   "editions": [
+    "Craft 2016",
+    "Craft 2023"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Vitaly Friedman",
+   "why": "Smashing Magazine co-founder",
+   "editions": [
+    "Amuse 2017",
+    "Amuse 2021"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Vlad Khononov",
+   "why": "author of Learning Domain-Driven Design",
+   "editions": [
+    "Craft 2022",
+    "Craft 2025"
+   ],
+   "n_editions": 2
+  },
+  {
+   "name": "Alistair Cockburn",
+   "why": "Agile Manifesto co-author",
+   "editions": [
+    "Craft 2023"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Alistair Croll",
+   "why": "co-author of Lean Analytics",
+   "editions": [
+    "Crunch 2015"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Alon Zakai",
+   "why": "creator of Emscripten",
+   "editions": [
+    "MLOC.JS 2013"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Andre Staltz",
+   "why": "creator of Cycle.js",
+   "editions": [
+    "MLOC.JS 2015"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Bjarne Stroustrup",
+   "why": "creator of C++",
+   "editions": [
+    "Craft 2019"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Brian Goetz",
+   "why": "Java language architect; Java Concurrency in Practice",
+   "editions": [
+    "Craft 2021"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Brian Robertson",
+   "why": "creator of Holacracy",
+   "editions": [
+    "Stretch 2015"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Bruce Eckel",
+   "why": "author of Thinking in Java",
+   "editions": [
+    "Craft 2014"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Bryan Cantrill",
+   "why": "DTrace co-creator; Oxide Computer CTO",
+   "editions": [
+    "Craft 2019"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Camille Fournier",
+   "why": "author of The Manager's Path",
+   "editions": [
+    "Craft 2015"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Casey Winters",
+   "why": "growth advisor (ex-Pinterest, Grubhub)",
+   "editions": [
+    "Impact 2018"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Chip Huyen",
+   "why": "author of Designing Machine Learning Systems and AI Engineering",
+   "editions": [
+    "Craft 2025"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Csaba Szepesvári",
+   "why": "reinforcement learning researcher (DeepMind, U. Alberta)",
+   "editions": [
+    "Reinforce 2021"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Dan McKinley",
+   "why": "author of 'Choose Boring Technology'",
+   "editions": [
+    "Crunch 2016"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Daniel Stenberg",
+   "why": "creator of curl",
+   "editions": [
+    "Craft 2017"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Dave Thomas",
+   "why": "co-author of The Pragmatic Programmer",
+   "editions": [
+    "Craft 2024"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "David Allen",
+   "why": "creator of Getting Things Done",
+   "editions": [
+    "Stretch 2014"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "David Marquet",
+   "why": "author of Turn the Ship Around!",
+   "editions": [
+    "Stretch 2014"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Diana Larsen",
+   "why": "co-author of Agile Retrospectives",
+   "editions": [
+    "Craft 2021"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Domenic Denicola",
+   "why": "web standards editor (Promises, WHATWG)",
+   "editions": [
+    "MLOC.JS 2014"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Doug Cutting",
+   "why": "creator of Hadoop and Lucene",
+   "editions": [
+    "Crunch 2015"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Eric Brewer",
+   "why": "CAP theorem",
+   "editions": [
+    "Craft 2022"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Eric Evans",
+   "why": "author of Domain-Driven Design",
+   "editions": [
+    "Craft 2014"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Gerard Meszaros",
+   "why": "author of xUnit Test Patterns",
+   "editions": [
+    "Craft 2014"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Golden Krishna",
+   "why": "author of The Best Interface Is No Interface",
+   "editions": [
+    "Amuse 2015"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Grady Booch",
+   "why": "UML co-creator",
+   "editions": [
+    "Craft 2015"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Greg Young",
+   "why": "coined CQRS; event sourcing advocate",
+   "editions": [
+    "Craft 2014"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Gwen Shapira",
+   "why": "co-author of Kafka: The Definitive Guide",
+   "editions": [
+    "Craft 2021"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Hillel Wayne",
+   "why": "formal methods writer; author of Learn TLA+",
+   "editions": [
+    "Craft 2026"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "James Clear",
+   "why": "author of Atomic Habits",
+   "editions": [
+    "Stretch 2015"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "James Shore",
+   "why": "author of The Art of Agile Development",
+   "editions": [
+    "Craft 2024"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Jeremy Keith",
+   "why": "web standards author (Clearleft)",
+   "editions": [
+    "Craft 2016"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Jessie Frazelle",
+   "why": "container/Docker engineer; Oxide co-founder",
+   "editions": [
+    "Craft 2016"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Joe Hellerstein",
+   "why": "UC Berkeley database professor; Trifacta co-founder",
+   "editions": [
+    "Craft 2021"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "John Allspaw",
+   "why": "Etsy CTO; DevOps and resilience engineering pioneer",
+   "editions": [
+    "Craft 2016"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Jonas Bonér",
+   "why": "creator of Akka; Reactive Manifesto author",
+   "editions": [
+    "Craft 2014"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "José Valim",
+   "why": "creator of Elixir",
+   "editions": [
+    "Craft 2021"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Julie Lerman",
+   "why": "Entity Framework author",
+   "editions": [
+    "Craft 2019"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Kelly Shortridge",
+   "why": "author of Security Chaos Engineering",
+   "editions": [
+    "Craft 2024"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Kief Morris",
+   "why": "author of Infrastructure as Code",
+   "editions": [
+    "Craft 2026"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Léonie Watson",
+   "why": "accessibility expert; W3C",
+   "editions": [
+    "Amuse 2017"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Matt Ranney",
+   "why": "Uber chief systems architect",
+   "editions": [
+    "Craft 2016"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Maxime Beauchemin",
+   "why": "creator of Apache Airflow and Superset",
+   "editions": [
+    "Crunch 2017"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Mel Conway",
+   "why": "Conway's law",
+   "editions": [
+    "Craft 2018"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Michelle Brush",
+   "why": "Google SRE engineering director",
+   "editions": [
+    "Craft 2026"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Mike Olson",
+   "why": "Cloudera co-founder",
+   "editions": [
+    "Crunch 2016"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Nicholas Schrock",
+   "why": "GraphQL co-creator",
+   "editions": [
+    "Crunch 2019"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Nicolas Cannasse",
+   "why": "creator of Haxe",
+   "editions": [
+    "MLOC.JS 2013"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Niels Pflaeging",
+   "why": "BetaCodex; author of Organize for Complexity",
+   "editions": [
+    "Stretch 2015"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Niklas Modig",
+   "why": "co-author of This is Lean",
+   "editions": [
+    "Stretch 2015"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Pieter Hintjens",
+   "why": "creator of ZeroMQ",
+   "editions": [
+    "Craft 2015"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Poul-Henning Kamp",
+   "why": "author of Varnish; FreeBSD kernel developer",
+   "editions": [
+    "RAMP 2013"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Rich Mironov",
+   "why": "product management author and coach",
+   "editions": [
+    "Impact 2021"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Richard Sheridan",
+   "why": "author of Joy, Inc.",
+   "editions": [
+    "Craft 2018"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Richard Wiseman",
+   "why": "psychologist; author of 59 Seconds",
+   "editions": [
+    "Craft 2024"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Sandi Metz",
+   "why": "author of Practical Object-Oriented Design in Ruby",
+   "editions": [
+    "Craft 2016"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Sara Wachter-Boettcher",
+   "why": "author of Technically Wrong",
+   "editions": [
+    "Amuse 2016"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Shriram Krishnamurthi",
+   "why": "Brown University PL professor; Racket",
+   "editions": [
+    "MLOC.JS 2014"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Steve Portigal",
+   "why": "author of Interviewing Users",
+   "editions": [
+    "Amuse 2016"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Stoyan Stefanov",
+   "why": "author of JavaScript Patterns",
+   "editions": [
+    "MLOC.JS 2014"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Tyler Akidau",
+   "why": "Apache Beam / Google Dataflow; co-author of Streaming Systems",
+   "editions": [
+    "Crunch 2018"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Wes McKinney",
+   "why": "creator of pandas",
+   "editions": [
+    "Crunch 2018"
+   ],
+   "n_editions": 1
+  },
+  {
+   "name": "Zhamak Dehghani",
+   "why": "creator of the data mesh concept",
+   "editions": [
+    "Craft 2021"
+   ],
+   "n_editions": 1
+  }
+ ],
+ "repeat_speakers_3plus": [
+  {
+   "name": "Joseph Pelrine",
+   "editions": [
+    "Stretch 2015",
+    "Craft 2016",
+    "Craft 2017",
+    "Stretch 2017",
+    "Craft 2018",
+    "Craft 2021",
+    "Stretch 2021",
+    "Craft 2022",
+    "Stretch 2022",
+    "Craft 2023",
+    "Craft 2024",
+    "Craft 2025",
+    "Compass 2026",
+    "Craft 2026"
+   ],
+   "n_editions": 14
+  },
+  {
+   "name": "Dan North",
+   "editions": [
+    "Craft 2014",
+    "Craft 2015",
+    "Craft 2016",
+    "Craft 2017",
+    "Craft 2018",
+    "Craft 2019",
+    "Craft 2021",
+    "Craft 2022",
+    "Craft 2023",
+    "Craft 2024",
+    "Craft 2025",
+    "Craft 2026"
+   ],
+   "n_editions": 12
+  },
+  {
+   "name": "Llewellyn Falco",
+   "editions": [
+    "Craft 2016",
+    "Craft 2017",
+    "Craft 2018",
+    "Craft 2019",
+    "Craft 2021",
+    "Craft 2022",
+    "Craft 2023",
+    "Craft 2024",
+    "Craft 2025",
+    "Craft 2026"
+   ],
+   "n_editions": 10
+  },
+  {
+   "name": "Randy Shoup",
+   "editions": [
+    "Craft 2015",
+    "Craft 2017",
+    "Craft 2018",
+    "Craft 2019",
+    "Craft 2021",
+    "Craft 2022",
+    "Craft 2024",
+    "Craft 2025",
+    "Craft 2026"
+   ],
+   "n_editions": 9
+  },
+  {
+   "name": "Kevlin Henney",
+   "editions": [
+    "Craft 2018",
+    "Craft 2021",
+    "Craft 2022",
+    "Craft 2023",
+    "Craft 2024",
+    "Craft 2025",
+    "Craft 2026"
+   ],
+   "n_editions": 7
+  },
+  {
+   "name": "Michael Feathers",
+   "editions": [
+    "Craft 2014",
+    "Craft 2015",
+    "Craft 2016",
+    "Craft 2019",
+    "Craft 2022",
+    "Craft 2023",
+    "Craft 2026"
+   ],
+   "n_editions": 7
+  },
+  {
+   "name": "Uwe Friedrichsen",
+   "editions": [
+    "Craft 2017",
+    "Craft 2018",
+    "Craft 2019",
+    "Craft 2021",
+    "Craft 2022",
+    "Craft 2024",
+    "Compass 2026"
+   ],
+   "n_editions": 7
+  },
+  {
+   "name": "Viktor Farcic",
+   "editions": [
+    "Craft 2015",
+    "Craft 2017",
+    "Craft 2018",
+    "Craft 2019",
+    "Craft 2021",
+    "Craft 2022",
+    "Craft 2023"
+   ],
+   "n_editions": 7
+  },
+  {
+   "name": "Gojko Adzic",
+   "editions": [
+    "Craft 2014",
+    "Craft 2018",
+    "Craft 2021",
+    "Craft 2023",
+    "Craft 2025",
+    "Craft 2026"
+   ],
+   "n_editions": 6
+  },
+  {
+   "name": "Patrick Kua",
+   "editions": [
+    "Craft 2017",
+    "Craft 2018",
+    "Craft 2021",
+    "Compass 2023",
+    "Craft 2023",
+    "Craft 2025"
+   ],
+   "n_editions": 6
+  },
+  {
+   "name": "Sam Newman",
+   "editions": [
+    "Craft 2016",
+    "Craft 2017",
+    "Craft 2018",
+    "Craft 2021",
+    "Craft 2023",
+    "Craft 2025"
+   ],
+   "n_editions": 6
+  },
+  {
+   "name": "Theo Schlossnagle",
+   "editions": [
+    "RAMP 2013",
+    "Craft 2014",
+    "Craft 2015",
+    "Craft 2017",
+    "Craft 2019",
+    "Craft 2022"
+   ],
+   "n_editions": 6
+  },
+  {
+   "name": "Adam Tornhill",
+   "editions": [
+    "Craft 2016",
+    "Craft 2017",
+    "Craft 2018",
+    "Craft 2023",
+    "Craft 2026"
+   ],
+   "n_editions": 5
+  },
+  {
+   "name": "Emily Bache",
+   "editions": [
+    "Craft 2015",
+    "Craft 2016",
+    "Craft 2019",
+    "Craft 2022",
+    "Craft 2024"
+   ],
+   "n_editions": 5
+  },
+  {
+   "name": "Jessica Kerr",
+   "editions": [
+    "Craft 2015",
+    "Craft 2016",
+    "Craft 2021",
+    "Craft 2022",
+    "Craft 2024"
+   ],
+   "n_editions": 5
+  },
+  {
+   "name": "Linda Rising",
+   "editions": [
+    "Craft 2018",
+    "Stretch 2020-online",
+    "Stretch 2021",
+    "Craft 2022",
+    "Craft 2023"
+   ],
+   "n_editions": 5
+  },
+  {
+   "name": "Neal Ford",
+   "editions": [
+    "Craft 2019",
+    "Craft 2022",
+    "Craft 2023",
+    "Craft 2025",
+    "Craft 2026"
+   ],
+   "n_editions": 5
+  },
+  {
+   "name": "Nick Tune",
+   "editions": [
+    "Craft 2017",
+    "Craft 2019",
+    "Craft 2022",
+    "Craft 2023",
+    "Craft 2025"
+   ],
+   "n_editions": 5
+  },
+  {
+   "name": "Adrian Cockcroft",
+   "editions": [
+    "Craft 2016",
+    "Craft 2019",
+    "Craft 2021",
+    "Craft 2025"
+   ],
+   "n_editions": 4
+  },
+  {
+   "name": "Adrian Mouat",
+   "editions": [
+    "Craft 2016",
+    "Craft 2017",
+    "Craft 2021",
+    "Craft 2022"
+   ],
+   "n_editions": 4
+  },
+  {
+   "name": "Anjuan Simmons",
+   "editions": [
+    "Craft 2017",
+    "Stretch 2018",
+    "Craft 2021",
+    "Craft 2022"
+   ],
+   "n_editions": 4
+  },
+  {
+   "name": "Arlo Belshee",
+   "editions": [
+    "Craft 2018",
+    "Craft 2023",
+    "Craft 2024",
+    "Craft 2026"
+   ],
+   "n_editions": 4
+  },
+  {
+   "name": "Bernd Rücker",
+   "editions": [
+    "Craft 2018",
+    "Craft 2019",
+    "Craft 2022",
+    "Craft 2023"
+   ],
+   "n_editions": 4
+  },
+  {
+   "name": "Dave Farley",
+   "editions": [
+    "Craft 2017",
+    "Craft 2021",
+    "Craft 2022",
+    "Craft 2023"
+   ],
+   "n_editions": 4
+  },
+  {
+   "name": "Gabriella Matyas-Kollar",
+   "editions": [
+    "Stretch 2020-online",
+    "Stretch 2021",
+    "Craft 2025",
+    "Craft 2026"
+   ],
+   "n_editions": 4
+  },
+  {
+   "name": "Gergely Orosz",
+   "editions": [
+    "Craft 2018",
+    "Craft 2021",
+    "Craft 2024",
+    "Craft 2026"
+   ],
+   "n_editions": 4
+  },
+  {
+   "name": "Jeremy Edberg",
+   "editions": [
+    "RAMP 2013",
+    "Craft 2015",
+    "Craft 2019",
+    "Craft 2026"
+   ],
+   "n_editions": 4
+  },
+  {
+   "name": "John Willis",
+   "editions": [
+    "Craft 2014",
+    "Craft 2015",
+    "Craft 2024",
+    "Craft 2025"
+   ],
+   "n_editions": 4
+  },
+  {
+   "name": "Lajos Papp",
+   "editions": [
+    "Craft 2015",
+    "Crunch 2015",
+    "Craft 2019",
+    "Craft 2022"
+   ],
+   "n_editions": 4
+  },
+  {
+   "name": "Martin Kleppmann",
+   "editions": [
+    "Craft 2015",
+    "Crunch 2015",
+    "Craft 2018",
+    "Craft 2021"
+   ],
+   "n_editions": 4
+  },
+  {
+   "name": "Mary Poppendieck",
+   "editions": [
+    "Craft 2015",
+    "Craft 2016",
+    "Craft 2019",
+    "Craft 2021"
+   ],
+   "n_editions": 4
+  },
+  {
+   "name": "Thomas in’t Veld",
+   "editions": [
+    "Crunch 2017",
+    "Crunch 2022",
+    "Compass 2025",
+    "Compass 2026"
+   ],
+   "n_editions": 4
+  },
+  {
+   "name": "Zoltan C. Toth",
+   "editions": [
+    "Crunch 2016",
+    "Crunch 2017",
+    "Crunch 2019",
+    "Reinforce 2019"
+   ],
+   "n_editions": 4
+  },
+  {
+   "name": "Amber Case",
+   "editions": [
+    "Craft 2014",
+    "Craft 2015",
+    "Craft 2016"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Amber Vanderburg",
+   "editions": [
+    "Stretch 2020",
+    "Stretch 2021",
+    "Stretch 2022"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Andy Cotgreave",
+   "editions": [
+    "Crunch 2016",
+    "Crunch 2019",
+    "Compass 2026"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Anjali Leon",
+   "editions": [
+    "Craft 2022",
+    "Compass 2023",
+    "Craft 2023"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "April Jefferson",
+   "editions": [
+    "Craft 2019",
+    "Craft 2022",
+    "Craft 2023"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Ashi Krishnan",
+   "editions": [
+    "Craft 2019",
+    "Craft 2024",
+    "Craft 2026"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Ben Linders",
+   "editions": [
+    "Craft 2017",
+    "Craft 2018",
+    "Stretch 2020"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Birgitta Böckeler",
+   "editions": [
+    "Craft 2019",
+    "Craft 2024",
+    "Craft 2025"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Büşra Coşkuner",
+   "editions": [
+    "Craft 2024",
+    "Craft 2025",
+    "Compass 2026"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Christian Posta",
+   "editions": [
+    "Craft 2019",
+    "Craft 2021",
+    "Craft 2022"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Daniel Bryant",
+   "editions": [
+    "Craft 2016",
+    "Craft 2017",
+    "Craft 2023"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Dave Snowden",
+   "editions": [
+    "Craft 2019",
+    "Stretch 2020-online",
+    "Craft 2025"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "David Bernstein",
+   "editions": [
+    "Craft 2018",
+    "Craft 2019",
+    "Craft 2023"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "David Leitner",
+   "editions": [
+    "Craft 2022",
+    "Craft 2023",
+    "Craft 2024"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Elena Verna",
+   "editions": [
+    "Crunch 2015",
+    "Crunch 2016",
+    "Crunch 2019"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Emilie Schario",
+   "editions": [
+    "Crunch 2021",
+    "Compass 2023",
+    "Compass 2026"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Florin Coros",
+   "editions": [
+    "Craft 2018",
+    "Craft 2025",
+    "Craft 2026"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Gareth Rushgrove",
+   "editions": [
+    "RAMP 2013",
+    "Craft 2014",
+    "Craft 2016"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Gábor Nádai",
+   "editions": [
+    "Craft 2021",
+    "Stretch 2021",
+    "Compass 2023"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Holly Cummins",
+   "editions": [
+    "Craft 2019",
+    "Craft 2021",
+    "Craft 2022"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "James Lewis",
+   "editions": [
+    "Craft 2015",
+    "Compass 2023",
+    "Craft 2024"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Jasmine Zahno",
+   "editions": [
+    "Craft 2017",
+    "Stretch 2017",
+    "Craft 2018"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Jason Yip",
+   "editions": [
+    "Compass 2023",
+    "Craft 2023",
+    "Craft 2024"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Jeff Gothelf",
+   "editions": [
+    "Craft 2016",
+    "Stretch 2016",
+    "Craft 2017"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Jurgen Appelo",
+   "editions": [
+    "Stretch 2016",
+    "Stretch 2020",
+    "Craft 2023"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Jutta Eckstein",
+   "editions": [
+    "Craft 2014",
+    "Craft 2021",
+    "Stretch 2021"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Levente Szabados",
+   "editions": [
+    "Reinforce 2019",
+    "Reinforce 2021",
+    "Compass 2023"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Marian Hartman (formally Willeke)",
+   "editions": [
+    "Craft 2022",
+    "Craft 2024",
+    "Craft 2026"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Mark Richards",
+   "editions": [
+    "Craft 2023",
+    "Craft 2025",
+    "Craft 2026"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Marty Cagan",
+   "editions": [
+    "Craft 2015",
+    "Craft 2016",
+    "Impact 2018"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Matthew Philip",
+   "editions": [
+    "Stretch 2018",
+    "Craft 2019",
+    "Craft 2022"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Michael Nygard",
+   "editions": [
+    "Craft 2014",
+    "Craft 2015",
+    "Craft 2023"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Mitchell Hashimoto",
+   "editions": [
+    "Craft 2014",
+    "Craft 2015",
+    "Craft 2016"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Nickolas Means",
+   "editions": [
+    "Stretch 2020",
+    "Craft 2022",
+    "Craft 2026"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Nyari Samushonga",
+   "editions": [
+    "Craft 2021",
+    "Stretch 2021",
+    "Craft 2022"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Pamela Pavliscak",
+   "editions": [
+    "Amuse 2016",
+    "Amuse 2019",
+    "Compass 2026"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Patrick Debois",
+   "editions": [
+    "Craft 2016",
+    "Craft 2025",
+    "Craft 2026"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Rafael Ordog",
+   "editions": [
+    "Craft 2015",
+    "Craft 2016",
+    "Craft 2018"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Richard Kasperowski",
+   "editions": [
+    "Craft 2017",
+    "Craft 2018",
+    "Craft 2021"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Sander Hoogendoorn",
+   "editions": [
+    "Craft 2024",
+    "Craft 2025",
+    "Craft 2026"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Scott Hanselman",
+   "editions": [
+    "Stretch 2020-online",
+    "Craft 2021",
+    "Craft 2023"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Shawn Fair",
+   "editions": [
+    "Stretch 2020",
+    "Stretch 2020-online",
+    "Stretch 2022"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Shirshanka Das",
+   "editions": [
+    "Crunch 2016",
+    "Crunch 2017",
+    "Crunch 2019"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Simon Brown",
+   "editions": [
+    "Craft 2014",
+    "Craft 2015",
+    "Craft 2023"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Simon Wardley",
+   "editions": [
+    "Stretch 2017",
+    "Craft 2018",
+    "Craft 2025"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Tobias Ahlin",
+   "editions": [
+    "Amuse 2018",
+    "Compass 2023",
+    "Compass 2026"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Tudor Gîrba",
+   "editions": [
+    "Craft 2017",
+    "Craft 2024",
+    "Craft 2025"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Woody Zuill",
+   "editions": [
+    "Craft 2017",
+    "Craft 2018",
+    "Craft 2021"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Zoltán Prekopcsák",
+   "editions": [
+    "Crunch 2017",
+    "Craft 2019",
+    "Reinforce 2019"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Ádám Wittmann",
+   "editions": [
+    "Compass 2023",
+    "Craft 2023",
+    "Craft 2024"
+   ],
+   "n_editions": 3
+  },
+  {
+   "name": "Éva Rambala",
+   "editions": [
+    "Stretch 2015",
+    "Stretch 2017",
+    "Craft 2024"
+   ],
+   "n_editions": 3
+  }
+ ],
+ "company_counts_total": {
+  "ThoughtWorks": 31,
+  "Google": 29,
+  "Microsoft": 25,
+  "Meta/Facebook": 19,
+  "Prezi": 16,
+  "IBM": 15,
+  "Ericsson": 14,
+  "Spotify": 12,
+  "Twitter": 11,
+  "Wise/TransferWise": 11,
+  "Uber": 10,
+  "GitHub": 10,
+  "Morgan Stanley": 10,
+  "LinkedIn": 9,
+  "Stripe": 9,
+  "Shopify": 9,
+  "Mozilla": 8,
+  "Bosch": 8,
+  "Atlassian": 7,
+  "Docker": 6,
+  "Amazon/AWS": 6,
+  "Databricks": 6,
+  "Slack": 6,
+  "Airbnb": 6,
+  "PayPal": 5,
+  "SoundCloud": 5,
+  "Netflix": 5,
+  "Confluent": 5,
+  "Honeycomb": 5,
+  "HashiCorp": 4,
+  "Cloudera": 4,
+  "Red Hat": 4,
+  "Etsy": 4,
+  "JetBrains": 4,
+  "SAP": 4,
+  "Pinterest": 4,
+  "Salesforce": 4,
+  "Oracle": 3,
+  "Elastic": 3,
+  "Yahoo": 2,
+  "Ustream": 2,
+  "Skyscanner": 2,
+  "Intercom": 2,
+  "King": 2,
+  "Booking.com": 2,
+  "Zalando": 2,
+  "OpenAI": 2,
+  "eBay": 2,
+  "Apple": 2,
+  "Datadog": 2,
+  "Nvidia": 2,
+  "LogMeIn": 1,
+  "Dropbox": 1,
+  "Intel": 1,
+  "Klarna": 1,
+  "Twilio": 1,
+  "Wix": 1,
+  "Monzo": 1,
+  "Canva": 1,
+  "Anthropic": 1,
+  "Adobe": 1,
+  "Miro": 1
+ },
+ "company_counts_by_edition": {
+  "MLOC.JS 2013": {
+   "Google": 2,
+   "Mozilla": 1,
+   "PayPal": 1,
+   "IBM": 1,
+   "Meta/Facebook": 1,
+   "SoundCloud": 1
+  },
+  "RAMP 2013": {
+   "SoundCloud": 2,
+   "Yahoo": 1,
+   "Netflix": 1,
+   "LogMeIn": 1,
+   "Dropbox": 1,
+   "Microsoft": 1
+  },
+  "Stretch 2013": {
+   "Spotify": 2
+  },
+  "Craft 2014": {
+   "Twitter": 2,
+   "Ustream": 2,
+   "Meta/Facebook": 1,
+   "PayPal": 1,
+   "Prezi": 1,
+   "HashiCorp": 1,
+   "ThoughtWorks": 1,
+   "Yahoo": 1
+  },
+  "MLOC.JS 2014": {
+   "Google": 1,
+   "Mozilla": 1,
+   "Intel": 1,
+   "PayPal": 1,
+   "Meta/Facebook": 1
+  },
+  "Redefine 2014": {
+   "Prezi": 3
+  },
+  "Stretch 2014": {
+   "Ericsson": 1,
+   "Prezi": 1,
+   "PayPal": 1,
+   "Klarna": 1
+  },
+  "Amuse 2015": {
+   "Google": 1,
+   "Meta/Facebook": 1,
+   "Mozilla": 1,
+   "Twitter": 1,
+   "SAP": 1
+  },
+  "Craft 2015": {
+   "ThoughtWorks": 3,
+   "IBM": 2,
+   "Google": 1,
+   "Elastic": 1,
+   "Cloudera": 1,
+   "Twitter": 1,
+   "PayPal": 1,
+   "Red Hat": 1,
+   "Netflix": 1,
+   "Docker": 1,
+   "Etsy": 1,
+   "LinkedIn": 1,
+   "HashiCorp": 1,
+   "Atlassian": 1,
+   "JetBrains": 1
+  },
+  "Crunch 2015": {
+   "Pinterest": 1,
+   "Cloudera": 1,
+   "Spotify": 1,
+   "Skyscanner": 1
+  },
+  "MLOC.JS 2015": {
+   "Oracle": 2,
+   "Mozilla": 2
+  },
+  "Amuse 2016": {
+   "Google": 1,
+   "Microsoft": 1,
+   "Meta/Facebook": 1,
+   "Intercom": 1
+  },
+  "Craft 2016": {
+   "Docker": 4,
+   "Twitter": 3,
+   "Etsy": 3,
+   "ThoughtWorks": 3,
+   "Uber": 3,
+   "Google": 2,
+   "JetBrains": 2,
+   "Stripe": 2,
+   "HashiCorp": 2,
+   "Microsoft": 1,
+   "SoundCloud": 1,
+   "Amazon/AWS": 1
+  },
+  "Crunch 2016": {
+   "Skyscanner": 1,
+   "Uber": 1,
+   "King": 1,
+   "Meta/Facebook": 1,
+   "IBM": 1,
+   "Cloudera": 1,
+   "SoundCloud": 1,
+   "LinkedIn": 1,
+   "Spotify": 1,
+   "Pinterest": 1,
+   "Databricks": 1
+  },
+  "Stretch 2016": {
+   "Ericsson": 1,
+   "Spotify": 1
+  },
+  "Amuse 2017": {
+   "Airbnb": 1
+  },
+  "Craft 2017": {
+   "Mozilla": 2,
+   "Amazon/AWS": 2,
+   "Google": 2,
+   "IBM": 2,
+   "ThoughtWorks": 2,
+   "Docker": 1,
+   "Ericsson": 1,
+   "Salesforce": 1,
+   "Prezi": 1,
+   "Wise/TransferWise": 1,
+   "Slack": 1,
+   "Red Hat": 1
+  },
+  "Crunch 2017": {
+   "Wise/TransferWise": 2,
+   "LinkedIn": 2,
+   "Netflix": 1,
+   "Uber": 1,
+   "King": 1,
+   "GitHub": 1,
+   "Airbnb": 1,
+   "Google": 1,
+   "Pinterest": 1,
+   "Slack": 1,
+   "Databricks": 1,
+   "Prezi": 1
+  },
+  "Stretch 2017": {
+   "Prezi": 1
+  },
+  "Amuse 2018": {
+   "Google": 2,
+   "Shopify": 1,
+   "Microsoft": 1,
+   "Intercom": 1,
+   "Spotify": 1,
+   "Meta/Facebook": 1,
+   "Airbnb": 1
+  },
+  "Craft 2018": {
+   "ThoughtWorks": 2,
+   "Atlassian": 2,
+   "Microsoft": 2,
+   "Stripe": 1,
+   "Confluent": 1,
+   "Airbnb": 1,
+   "Uber": 1,
+   "Twitter": 1,
+   "Red Hat": 1,
+   "Prezi": 1
+  },
+  "Crunch 2018": {
+   "LinkedIn": 2,
+   "Uber": 2,
+   "Morgan Stanley": 2,
+   "Slack": 1,
+   "Elastic": 1,
+   "Confluent": 1,
+   "Google": 1
+  },
+  "Impact 2018": {
+   "Prezi": 1,
+   "Wise/TransferWise": 1
+  },
+  "Stretch 2018": {
+   "Ericsson": 2,
+   "ThoughtWorks": 1,
+   "Morgan Stanley": 1
+  },
+  "Amuse 2019": {
+   "Google": 3,
+   "Booking.com": 1,
+   "Meta/Facebook": 1,
+   "Shopify": 1
+  },
+  "Craft 2019": {
+   "ThoughtWorks": 4,
+   "IBM": 3,
+   "GitHub": 2,
+   "Atlassian": 2,
+   "Prezi": 2,
+   "Amazon/AWS": 1,
+   "Morgan Stanley": 1,
+   "Microsoft": 1,
+   "Twitter": 1,
+   "Twilio": 1,
+   "Wix": 1
+  },
+  "Crunch 2019": {
+   "Pinterest": 1,
+   "Elastic": 1,
+   "Confluent": 1,
+   "Zalando": 1,
+   "LinkedIn": 1,
+   "Meta/Facebook": 1
+  },
+  "Reinforce 2019": {
+   "Ericsson": 2,
+   "Uber": 1,
+   "OpenAI": 1,
+   "Microsoft": 1,
+   "IBM": 1,
+   "Google": 1,
+   "Databricks": 1
+  },
+  "Stretch 2020": {
+   "Prezi": 1,
+   "GitHub": 1
+  },
+  "Stretch 2020-online": {
+   "SAP": 1,
+   "Morgan Stanley": 1,
+   "Prezi": 1,
+   "Microsoft": 1,
+   "Zalando": 1
+  },
+  "Amuse 2021": {
+   "IBM": 1,
+   "Google": 1,
+   "LinkedIn": 1
+  },
+  "Craft 2021": {
+   "Microsoft": 3,
+   "Google": 2,
+   "Salesforce": 2,
+   "Amazon/AWS": 1,
+   "Oracle": 1,
+   "Uber": 1,
+   "Honeycomb": 1,
+   "Meta/Facebook": 1,
+   "Confluent": 1,
+   "IBM": 1,
+   "GitHub": 1,
+   "Slack": 1,
+   "Bosch": 1,
+   "eBay": 1,
+   "Stripe": 1,
+   "ThoughtWorks": 1
+  },
+  "Crunch 2021": {
+   "Microsoft": 3,
+   "Meta/Facebook": 1,
+   "Wise/TransferWise": 1
+  },
+  "Impact 2021": {
+   "Wise/TransferWise": 1,
+   "Microsoft": 1
+  },
+  "Reinforce 2021": {
+   "Microsoft": 3,
+   "Ericsson": 2,
+   "Databricks": 1,
+   "Google": 1,
+   "Twitter": 1
+  },
+  "Stretch 2021": {
+   "Morgan Stanley": 5,
+   "GitHub": 1,
+   "Prezi": 1
+  },
+  "Amuse 2022": {
+   "Netflix": 1,
+   "Shopify": 1
+  },
+  "Craft 2022": {
+   "Microsoft": 2,
+   "Google": 2,
+   "Shopify": 2,
+   "Stripe": 2,
+   "GitHub": 1,
+   "Slack": 1,
+   "Red Hat": 1,
+   "Honeycomb": 1,
+   "Amazon/AWS": 1,
+   "Spotify": 1,
+   "ThoughtWorks": 1,
+   "eBay": 1,
+   "IBM": 1
+  },
+  "Crunch 2022": {
+   "Meta/Facebook": 2,
+   "Shopify": 2,
+   "Twitter": 1,
+   "Apple": 1,
+   "Datadog": 1
+  },
+  "Impact 2022": {
+   "Google": 1,
+   "Wise/TransferWise": 1
+  },
+  "Reinforce 2022": {
+   "Ericsson": 2,
+   "Google": 1
+  },
+  "Stretch 2022": {
+   "Prezi": 1
+  },
+  "Compass 2023": {
+   "Spotify": 3,
+   "Meta/Facebook": 2,
+   "Airbnb": 2,
+   "Shopify": 1,
+   "ThoughtWorks": 1,
+   "Datadog": 1,
+   "Salesforce": 1,
+   "Microsoft": 1,
+   "GitHub": 1,
+   "Bosch": 1
+  },
+  "Craft 2023": {
+   "Bosch": 4,
+   "Microsoft": 2,
+   "ThoughtWorks": 2,
+   "Spotify": 2,
+   "Atlassian": 2,
+   "Stripe": 1,
+   "Slack": 1,
+   "Meta/Facebook": 1,
+   "Apple": 1,
+   "SAP": 1,
+   "Honeycomb": 1,
+   "Wise/TransferWise": 1,
+   "GitHub": 1,
+   "Netflix": 1,
+   "Google": 1
+  },
+  "Craft 2024": {
+   "Ericsson": 2,
+   "ThoughtWorks": 2,
+   "Nvidia": 1,
+   "Honeycomb": 1,
+   "Stripe": 1,
+   "Google": 1,
+   "JetBrains": 1,
+   "GitHub": 1,
+   "Bosch": 1
+  },
+  "Compass 2025": {
+   "ThoughtWorks": 1,
+   "Databricks": 1
+  },
+  "Craft 2025": {
+   "ThoughtWorks": 3,
+   "Booking.com": 1,
+   "Honeycomb": 1,
+   "Wise/TransferWise": 1,
+   "Stripe": 1,
+   "Monzo": 1
+  },
+  "Compass 2026": {
+   "Meta/Facebook": 1,
+   "Bosch": 1,
+   "Microsoft": 1,
+   "SAP": 1,
+   "Wise/TransferWise": 1,
+   "Databricks": 1,
+   "Confluent": 1,
+   "LinkedIn": 1,
+   "Miro": 1
+  },
+  "Craft 2026": {
+   "ThoughtWorks": 4,
+   "Meta/Facebook": 2,
+   "IBM": 2,
+   "Nvidia": 1,
+   "Canva": 1,
+   "Wise/TransferWise": 1,
+   "Ericsson": 1,
+   "Mozilla": 1,
+   "Anthropic": 1,
+   "Google": 1,
+   "Shopify": 1,
+   "Cloudera": 1,
+   "OpenAI": 1,
+   "Adobe": 1
+  }
+ },
+ "faang_by_edition": {
+  "MLOC.JS 2013": {
+   "faang": 3,
+   "speakers": 17,
+   "share": 0.176
+  },
+  "RAMP 2013": {
+   "faang": 2,
+   "speakers": 15,
+   "share": 0.133
+  },
+  "Stretch 2013": {
+   "faang": 0,
+   "speakers": 14,
+   "share": 0.0
+  },
+  "MLOC.JS 2014": {
+   "faang": 2,
+   "speakers": 15,
+   "share": 0.133
+  },
+  "Stretch 2014": {
+   "faang": 0,
+   "speakers": 17,
+   "share": 0.0
+  },
+  "Craft 2014": {
+   "faang": 1,
+   "speakers": 55,
+   "share": 0.018
+  },
+  "Redefine 2014": {
+   "faang": 0,
+   "speakers": 22,
+   "share": 0.0
+  },
+  "MLOC.JS 2015": {
+   "faang": 0,
+   "speakers": 11,
+   "share": 0.0
+  },
+  "Stretch 2015": {
+   "faang": 0,
+   "speakers": 21,
+   "share": 0.0
+  },
+  "Craft 2015": {
+   "faang": 2,
+   "speakers": 59,
+   "share": 0.034
+  },
+  "Amuse 2015": {
+   "faang": 2,
+   "speakers": 16,
+   "share": 0.125
+  },
+  "Crunch 2015": {
+   "faang": 0,
+   "speakers": 18,
+   "share": 0.0
+  },
+  "Stretch 2016": {
+   "faang": 0,
+   "speakers": 19,
+   "share": 0.0
+  },
+  "Craft 2016": {
+   "faang": 4,
+   "speakers": 75,
+   "share": 0.053
+  },
+  "Amuse 2016": {
+   "faang": 3,
+   "speakers": 14,
+   "share": 0.214
+  },
+  "Crunch 2016": {
+   "faang": 1,
+   "speakers": 32,
+   "share": 0.031
+  },
+  "Stretch 2017": {
+   "faang": 0,
+   "speakers": 18,
+   "share": 0.0
+  },
+  "Craft 2017": {
+   "faang": 4,
+   "speakers": 87,
+   "share": 0.046
+  },
+  "Amuse 2017": {
+   "faang": 0,
+   "speakers": 14,
+   "share": 0.0
+  },
+  "Crunch 2017": {
+   "faang": 2,
+   "speakers": 29,
+   "share": 0.069
+  },
+  "Stretch 2018": {
+   "faang": 0,
+   "speakers": 21,
+   "share": 0.0
+  },
+  "Craft 2018": {
+   "faang": 2,
+   "speakers": 99,
+   "share": 0.02
+  },
+  "Amuse 2018": {
+   "faang": 4,
+   "speakers": 14,
+   "share": 0.286
+  },
+  "Crunch 2018": {
+   "faang": 1,
+   "speakers": 30,
+   "share": 0.033
+  },
+  "Impact 2018": {
+   "faang": 0,
+   "speakers": 12,
+   "share": 0.0
+  },
+  "Craft 2019": {
+   "faang": 2,
+   "speakers": 81,
+   "share": 0.025
+  },
+  "Amuse 2019": {
+   "faang": 4,
+   "speakers": 15,
+   "share": 0.267
+  },
+  "Crunch 2019": {
+   "faang": 1,
+   "speakers": 27,
+   "share": 0.037
+  },
+  "Reinforce 2019": {
+   "faang": 2,
+   "speakers": 21,
+   "share": 0.095
+  },
+  "Stretch 2020": {
+   "faang": 0,
+   "speakers": 17,
+   "share": 0.0
+  },
+  "Stretch 2020-online": {
+   "faang": 1,
+   "speakers": 28,
+   "share": 0.036
+  },
+  "Stretch 2021": {
+   "faang": 0,
+   "speakers": 27,
+   "share": 0.0
+  },
+  "Craft 2021": {
+   "faang": 7,
+   "speakers": 84,
+   "share": 0.083
+  },
+  "Amuse 2021": {
+   "faang": 1,
+   "speakers": 10,
+   "share": 0.1
+  },
+  "Crunch 2021": {
+   "faang": 4,
+   "speakers": 21,
+   "share": 0.19
+  },
+  "Impact 2021": {
+   "faang": 1,
+   "speakers": 8,
+   "share": 0.125
+  },
+  "Reinforce 2021": {
+   "faang": 4,
+   "speakers": 27,
+   "share": 0.148
+  },
+  "Stretch 2022": {
+   "faang": 0,
+   "speakers": 14,
+   "share": 0.0
+  },
+  "Craft 2022": {
+   "faang": 5,
+   "speakers": 85,
+   "share": 0.059
+  },
+  "Amuse 2022": {
+   "faang": 1,
+   "speakers": 12,
+   "share": 0.083
+  },
+  "Crunch 2022": {
+   "faang": 3,
+   "speakers": 20,
+   "share": 0.15
+  },
+  "Impact 2022": {
+   "faang": 1,
+   "speakers": 5,
+   "share": 0.2
+  },
+  "Reinforce 2022": {
+   "faang": 1,
+   "speakers": 17,
+   "share": 0.059
+  },
+  "Craft 2023": {
+   "faang": 6,
+   "speakers": 89,
+   "share": 0.067
+  },
+  "Compass 2023": {
+   "faang": 3,
+   "speakers": 84,
+   "share": 0.036
+  },
+  "Craft 2024": {
+   "faang": 1,
+   "speakers": 91,
+   "share": 0.011
+  },
+  "Craft 2025": {
+   "faang": 0,
+   "speakers": 92,
+   "share": 0.0
+  },
+  "Compass 2025": {
+   "faang": 0,
+   "speakers": 16,
+   "share": 0.0
+  },
+  "Craft 2026": {
+   "faang": 3,
+   "speakers": 94,
+   "share": 0.032
+  },
+  "Compass 2026": {
+   "faang": 2,
+   "speakers": 63,
+   "share": 0.032
+  }
+ },
+ "totals": {
+  "editions_in_dataset": 50,
+  "editions_complete": 49,
+  "distinct_speakers": 1372,
+  "speaker_appearances": 1792,
+  "sessions_titled": 1831,
+  "talks": 1591,
+  "keynotes": 42,
+  "workshops": 246,
+  "faang_appearances": 86,
+  "faang_share_of_appearances": 0.048,
+  "faang_definition": "Google (incl. DeepMind, YouTube), Meta/Facebook, Amazon/AWS, Apple, Netflix, Microsoft; by company field at that edition",
+  "appearances_with_company": 1638,
+  "countries": null,
+  "countries_note": "speaker countries are not shown on the sites for most editions; not computed"
+ }
+}

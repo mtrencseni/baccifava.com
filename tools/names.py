@@ -2,8 +2,10 @@
 """Add when and what each speaker in the "Some of the names" list presented (talk title, month, conference),
 from speakers.csv and editions.json. Idempotent: rewrites each <li> in <ul class="names">."""
 import csv, json, re, html, unicodedata
-D = '/home/mtrencseni/writing/crafthub-research/data'
-PAGE = '/home/mtrencseni/writing/baccifava-site/index.html'
+import os
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+D = os.path.join(ROOT, 'data')
+PAGE = os.path.join(ROOT, 'index.html')
 MONTHS = dict(jan='January', feb='February', mar='March', apr='April', may='May', jun='June', jul='July',
               aug='August', sep='September', oct='October', nov='November', dec='December')
 def norm(n):
@@ -16,7 +18,7 @@ def month(conf, year):
     return MONTHS.get(m.group(1).lower()) if m else None
 rows = list(csv.DictReader(open(f'{D}/speakers.csv')))
 import os
-MAN = '/home/mtrencseni/writing/baccifava-site/shared/people/manifest.json'
+MAN = os.path.join(ROOT, 'shared', 'people', 'manifest.json')
 faces = json.load(open(MAN)) if os.path.exists(MAN) else {}
 def slug(n): return re.sub(r'[^a-z0-9]+', '-', norm(n)).strip('-')
 h = open(PAGE).read()
