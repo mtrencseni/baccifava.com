@@ -1,0 +1,5 @@
+- `mb-1.svg` **Lapidaria** — A broad Roman M shares its right stem with the B, with flared feet and a low central point inspired by the Trajan inscription.
+- `mb-2.svg` **Punto inciso** — A diamond interpunct separates two narrow capitals with the upright rhythm of Roman numerals.
+- `mb-3.svg` **Aldina** — The M’s right foot becomes the head of the B in a stepped pair drawn with the soft curves of Venetian Old Style type.
+- `mb-4.svg` **Corsiva** — The lower bowl of a sloping B sweeps back under the M in a single pen flourish.
+- `mb-5.svg` **Sigillo** — The serifs of the M and both bowls of the B follow the rim of a round signet.

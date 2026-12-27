@@ -14,6 +14,17 @@ GROUPS = [
                  ('Mozilla', r'mozilla'), ('Docker', r'docker')]),
 ]
 SHOW = 4
+# Monochrome brand marks from Simple Icons (CC0), stored in tools/logos-co/.
+import os
+LOGO = {'OpenAI': 'openai', 'Anthropic': 'anthropic', 'NVIDIA': 'nvidia', 'Databricks': 'databricks', 'Google': 'google',
+        'Meta': 'meta', 'Apple': 'apple', 'Amazon': 'amazon', 'Netflix': 'netflix', 'Microsoft': 'microsoft', 'Tesla': 'tesla',
+        'Stripe': 'stripe', 'Airbnb': 'airbnb', 'Spotify': 'spotify', 'Uber': 'uber', 'Shopify': 'shopify', 'Twitter': 'twitter',
+        'LinkedIn': 'linkedin', 'GitHub': 'github', 'Slack': 'slack', 'Atlassian': 'atlassian', 'Mozilla': 'mozilla', 'Docker': 'docker'}
+def logo(name):
+    f = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'logos-co', LOGO.get(name, '') + '.svg')
+    if name not in LOGO or not os.path.exists(f): return ''
+    d = re.search(r'<path d="([^"]+)"', open(f).read()).group(1)
+    return f'<svg class="co-logo" viewBox="0 0 24 24" aria-hidden="true"><path d="{d}"/></svg>'
 rows = list(csv.DictReader(open(CSV)))
 def clean(n): return re.sub(r',?\s*(Ph\.?D|PhD|Phd)\.?$', '', n.strip()).replace('Dr. ', '')
 out = []
@@ -35,7 +46,7 @@ for group, cos in GROUPS:
         shown, rest = order[:SHOW], order[SHOW:]
         more = (f'<details><summary>and {len(rest)} more</summary><ul>{"".join(li(p) for p in rest)}</ul></details>' if rest else '')
         n = len(people)
-        tiles.append(f'<div class="co"><h4>{name}</h4><p class="co-n"><b>{n}</b> speaker{"s" if n != 1 else ""}</p><ul>{"".join(li(p) for p in shown)}</ul>{more}</div>')
+        tiles.append(f'<div class="co"><h4>{logo(name)}{name}</h4><p class="co-n"><b>{n}</b> speaker{"s" if n != 1 else ""}</p><ul>{"".join(li(p) for p in shown)}</ul>{more}</div>')
     out.append(f'<p class="co-group">{group}</p><div class="co-wall">{"".join(tiles)}</div>')
 block = ('<!-- companies:begin -->\n      <section class="chart known" aria-labelledby="known-title">\n'
          '        <div class="split"><h3 id="known-title">From the companies you know</h3>'
