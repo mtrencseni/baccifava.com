@@ -66,9 +66,9 @@ const subjects = {
 };
 
 const colors = {
-  Craft: '#f65324', Compass: '#2448a1', Stretch: '#16826d', Amuse: '#bb4185',
-  Crunch: '#74b7da', Impact: '#e5a301', Reinforce: '#7054a0',
-  'MLOC.JS': '#272726', RAMP: '#957251', Redefine: '#a3b638'
+  Craft: '#2f7fc4', Compass: '#1e4f74', Stretch: '#3fa7a0', Amuse: '#b57bc8',
+  Crunch: '#9dcaeb', Impact: '#e2b24a', Reinforce: '#6c7fd1',
+  'MLOC.JS': '#14303f', RAMP: '#8fa9b8', Redefine: '#8cc7a1'
 };
 const brands = Object.keys(colors);
 // Most recent first: the charts start with 2026.
