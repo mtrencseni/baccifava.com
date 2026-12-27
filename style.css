@@ -752,3 +752,16 @@ dialog:not(#viewer) .circle { border-color: #aaa }
   display: grid; place-items: center; background: var(--sunk); border: 2px solid var(--line); color: var(--strong);
   font: 700 clamp(15px, 1.2vw, 20px) var(--mono); letter-spacing: 0 }
 .avatar img { width: 100%; height: 100%; object-fit: cover; display: block }
+.map-switch { margin-block: 1.2em 0 }
+.mc-cos { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px }
+.mc-cos li { display: grid; grid-template-columns: 26px minmax(0, 1fr) 70px 28px; gap: 9px; align-items: center }
+.mc-logo { width: 22px; height: 22px; fill: var(--strong) }
+.mc-mono { display: grid; place-items: center; border-radius: 6px; background: var(--sunk); border: 1px solid var(--line); color: var(--strong); font: 700 9px var(--mono) }
+.mc-cos strong { font-size: 14px; letter-spacing: -.02em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+.mc-cbar { height: 6px; border-radius: 99px; background: var(--sunk); overflow: hidden } .mc-cbar i { display: block; height: 100%; background: var(--orange); border-radius: 99px }
+.mc-cos em { font: normal 12px var(--mono); color: var(--strong); text-align: right }
+/* logos in "Where speakers worked" */
+.companies .company-bars li { grid-template-columns: 1.5em 7.5em minmax(0,1fr) 2em }
+.bar-logo { width: 1.2em; height: 1.2em; fill: var(--strong) }
+.bar-mono { display: grid; place-items: center; border-radius: 4px; background: var(--sunk); border: 1px solid var(--line); color: var(--strong); font: 700 .55em var(--mono); width: 2.1em; height: 2.1em }
+.company-bars svg.bar-logo { background: none; width: 1.25em; height: 1.25em }

@@ -3,6 +3,8 @@
 <!-- worldmap:begin --> and <!-- worldmap:end -->, from data/speaker_countries.csv."""
 import json, math, csv, collections, re, sys, html
 import pycountry
+sys.path.insert(0, '/home/mtrencseni/writing/baccifava-site/tools/map')
+from why_hu import why_hu
 SITE = '/home/mtrencseni/writing/baccifava-site'
 CSV = '/home/mtrencseni/writing/crafthub-research/data/speaker_countries.csv'
 topo = json.load(open(f'{SITE}/tools/map/countries-110m.json'))
@@ -70,13 +72,43 @@ per = collections.defaultdict(list)
 for k, iso in who.items():
     if k in apps: per[iso].append(k)
 rank = {c: i + 1 for i, (c, _) in enumerate(counts.most_common())}
+# Companies by headquarters country (company_countries.csv), appearances deduplicated per person and edition
+cc = {r['raw_company']: r for r in csv.DictReader(open('/home/mtrencseni/writing/crafthub-research/data/company_countries.csv'))}
+capp = collections.defaultdict(collections.Counter); cname = {}; seen = set()
+for r in csv.DictReader(open('/home/mtrencseni/writing/crafthub-research/data/speakers.csv')):
+    k = (key(r['name']), r['conference'], r['edition'])
+    if k in seen: continue
+    seen.add(k); m = cc.get(r['company'])
+    if m and m['iso_a3']: capp[m['iso_a3']][m['company']] += 1; cname[m['iso_a3']] = m['hq_country']
+ccount = {iso: len(c) for iso, c in capp.items()}
+crank = {c: i + 1 for i, c in enumerate(sorted(ccount, key=lambda c: -ccount[c]))}
+LOGOS = f'{SITE}/tools/logos-co'
+import os
+def cslug(n):
+    n = re.sub(r'\(.*?\)', '', n); n = unicodedata.normalize('NFKD', n).encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]', '', n)
+ALIAS = {'google': 'google', 'meta': 'meta', 'amazon': 'amazon', 'thoughtworks': 'thoughtworks', 'x': 'x', 'twitter': 'twitter'}
+def clogo(n):
+    for sl in (cslug(n), cslug(n.split()[0]) if n.split() else ''):
+        f = f'{LOGOS}/{sl}.svg'
+        if sl and os.path.exists(f):
+            m = re.search(r'<path d="([^"]+)"', open(f).read())
+            if m: return m.group(1)
+    return ''
+cdetail = {}
+for iso, c in capp.items():
+    cdetail[iso] = {'c': names.get(iso) or cname.get(iso, iso), 'n': ccount[iso], 'a': sum(c.values()), 'r': crank[iso],
+                    't': [{'n': k, 'a': v, 'l': clogo(k)} for k, v in c.most_common(6)]}
 detail = {}
 for iso, ks in per.items():
     ks.sort(key=lambda k: (k not in why, -len(apps[k]), disp[k]))
     people = []
     for k in ks[:5]:
-        ev = sorted(apps[k], key=lambda x: -x[1])
-        people.append({'n': disp[k], 'w': why.get(k) or lastco.get(k, ''), 'e': f"{ev[0][0]} {ev[0][1]}" + (f" +{len(ev)-1}" if len(ev) > 1 else '')})
+        ev = sorted(apps[k], key=lambda x: (-x[1], x[0]))
+        w = why.get(k) or lastco.get(k, '')
+        person = {'n': disp[k], 'w': w, 'e': f"{ev[0][0]} {ev[0][1]}" + (f" +{len(ev)-1}" if len(ev) > 1 else '')}
+        if why_hu(w) != w: person['wh'] = why_hu(w)  # Hungarian one-liner for map.js on /hu/
+        people.append(person)
     detail[iso] = {'c': names.get(iso, iso), 'n': counts[iso], 'r': rank[iso], 'f': first.get(iso), 'p': people,
                    'co': [c for c, _ in comp[iso].most_common(4)]}
 def the(n): return ('the ' + n) if n in ('United States', 'United Kingdom', 'Netherlands', 'Czech Republic', 'Philippines', 'United Arab Emirates') else n
@@ -88,42 +120,49 @@ for g in topo['objects']['countries']['geometries']:
     name = g['properties']['name']
     if name == 'Antarctica' or not g.get('arcs'): continue
     code = a3(g.get('id')) or {'Kosovo': 'XKX', 'N. Cyprus': 'CYP', 'Somaliland': 'SOM'}.get(name)
-    n = counts.get(code, 0)
+    n = counts.get(code, 0); nc = ccount.get(code, 0)
     label = f"{html.escape(names.get(code, name))}: {n} speaker{'s' if n != 1 else ''}" if n else html.escape(name)
     d = d_of(g)
-    attr = f' data-iso="{code}"' if n else ''
+    attr = f' data-iso="{code}" data-ts="{tone(n)}" data-tc="{tone(nc)}"' if (n or nc) else ''
     paths.append(f'<path class="m{tone(n)}"{attr} d="{d}"><title>{label}</title></path>')
-    geo.append((code, n, d, label))
+    geo.append((code, n, d, label, attr))
 ex0, ey0 = P(-11, 71); ex1, ey1 = P(41, 34)
 ex0 = P(-11, 50)[0]; ex1 = P(41, 50)[0]
 def in_eu(d):
     xs = [float(v) for v in re.findall(r'[ML]([-\d.]+) ', d)]; ys = [float(v) for v in re.findall(r'[ML][-\d.]+ ([-\d.]+)', d)]
     return xs and min(xs) < ex1 and max(xs) > ex0 and min(ys) < ey1 and max(ys) > ey0
-eu_paths = ''.join(f'<path class="m{tone(n)}"' + (f' data-iso="{c}"' if n else '') + f' d="{d}"><title>{lab}</title></path>' for c, n, d, lab in geo if in_eu(d))
+eu_paths = ''.join(f'<path class="m{tone(n)}"{attr} d="{d}"><title>{lab}</title></path>' for c, n, d, lab, attr in geo if in_eu(d))
 # Budapest marker
 bx, by = P(19.04, 47.5)
 top = counts.most_common(15)
 mx = top[0][1]
 rows = ''.join(f'<li><span>{html.escape(names[c])}</span><svg viewBox="0 0 {mx} 1" preserveAspectRatio="none" aria-hidden="true"><rect width="{n}" height="1"/></svg><b>{n}</b></li>' for c, n in top)
+ctop = sorted(ccount.items(), key=lambda x: -x[1])[:15]; cmx = ctop[0][1]
+crows = ''.join(f'<li><span>{html.escape(cdetail[c]["c"])}</span><svg viewBox="0 0 {cmx} 1" preserveAspectRatio="none" aria-hidden="true"><rect width="{n}" height="1"/></svg><b>{n}</b></li>' for c, n in ctop)
+ncomp = sum(ccount.values())
 ncountries = len(counts)
 legend = ''.join(f'<em><i class="m{t}"></i>{lab}</em>' for t, lab in ((1, '1'), (2, '2–4'), (3, '5–9'), (4, '10–24'), (5, '25–59'), (6, '60–149'), (7, '150+')))
 block = f'''<!-- worldmap:begin -->
       <section class="chart worldmap" aria-labelledby="map-title">
         <div class="split"><h3 id="map-title">Where our speakers came from</h3>
-          <p>{total:,} speakers from {ncountries} countries. The most came from {the(names[top[0][0]])}, {the(names[top[1][0]])} and {the(names[top[2][0]])}.</p></div>
+          <div><p class="map-sum" data-mode="speakers">{total:,} speakers from {ncountries} countries. {(lambda t: t[0].upper() + t[1:])(the(names[top[0][0]]))} had the most speakers, followed by {the(names[top[1][0]])} and {the(names[top[2][0]])}.</p>
+          <p class="map-sum" data-mode="companies" hidden>{ncomp:,} companies from {len(ccount)} countries sent speakers. Most are headquartered in {the(cdetail[ctop[0][0]]["c"])}, {the(cdetail[ctop[1][0]]["c"])} and {the(cdetail[ctop[2][0]]["c"])}.</p>
+          <div class="switch map-switch" role="group" aria-label="Show on the map"><button type="button" aria-pressed="true" data-map="speakers">Speakers</button><button type="button" aria-pressed="false" data-map="companies">Companies</button></div></div></div>
         <figure class="map"><svg viewBox="0 0 {W} {H}" role="img" aria-labelledby="map-title map-desc"><desc id="map-desc">World map shaded by the number of speakers from each country.</desc>
           <g id="world-countries" class="countries">{''.join(paths)}</g>
           <circle class="bud" cx="{bx:.1f}" cy="{by:.1f}" r="5"/>
           <rect class="zoombox" x="{ex0:.1f}" y="{ey0:.1f}" width="{ex1-ex0:.1f}" height="{ey1-ey0:.1f}"/>
         </svg></figure>
-        <div class="map-legend"><em class="lab">Speakers</em>{legend}</div>
+        <div class="map-legend"><em class="lab" data-mode="speakers">Speakers</em><em class="lab" data-mode="companies" hidden>Companies</em>{legend}</div>
         <div class="split map-top">
           <figure class="map europe"><p class="chart-label">Europe</p><svg viewBox="{ex0:.1f} {ey0:.1f} {ex1-ex0:.1f} {ey1-ey0:.1f}" role="img" aria-label="Europe, zoomed in"><g class="countries">{eu_paths}</g><circle class="bud" cx="{bx:.1f}" cy="{by:.1f}" r="2.2"/><text class="bud-l" x="{bx + 3.5:.1f}" y="{by + 1.6:.1f}">Budapest</text></svg></figure>
-          <div><p class="chart-label">Top 15 countries</p><ul class="company-bars country-bars">{rows}</ul></div>
+          <div data-mode="speakers"><p class="chart-label">Top 15 countries by speakers</p><ul class="company-bars country-bars">{rows}</ul></div>
+          <div data-mode="companies" hidden><p class="chart-label">Top 15 countries by companies</p><ul class="company-bars country-bars">{crows}</ul></div>
         </div>
         <div class="map-card" hidden aria-live="polite"></div>
         <script type="application/json" id="map-data">{json.dumps(detail, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')}</script>
-        <p class="note">Hover or tap a country to see who came from there.</p>
+        <script type="application/json" id="map-data-co">{json.dumps(cdetail, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')}</script>
+        <p class="note">Hover or tap a country to see who came from there, or switch to companies.</p>
       </section>
       <!-- worldmap:end -->'''
 h = open(f'{SITE}/index.html').read()

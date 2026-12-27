@@ -503,6 +503,71 @@ rep('<p class="note">Hover or tap a country to see who came from there.</p>',
 rep('<p class="note">Google includes DeepMind and YouTube, Meta includes Facebook, Amazon includes AWS.</p>',
     '<p class="note">A Google-be beleszámít a DeepMind és a YouTube, a Metába a Facebook, az Amazonba az AWS.</p>')
 
+# Copy-edited prose (current wording of index.html); tr() matches text whether or not '&' is escaped
+for en, hu in [
+    ('Hi, I’m Médea. I started MLOC.JS in 2013 with 17 speakers, and then scaled CraftHub to 1,300+ speakers and 30,000+ attendees by 2026. Come meet the people who built CraftHub with me!',
+     f'Szia, Médea vagyok. 2013-ban 17 előadóval elindítottam az MLOC.JS-t, aztán 2026-ra 1{T}300+ előadóig és 30{T}000+ résztvevőig növeltem a CraftHubot. Gyere, ismerd meg azokat, akikkel együtt építettük fel!'),
+    ('<p class="label">On stage</p>', '<p class="label">Színpadon</p>'),
+    ('Hosting Craft, Compass, Stretch and Impact', 'Házigazdaként a Crafton, a Compasson, a Stretchen és az Impacton'),
+    ('Médea on stage in her yellow Impact shirt, hosting Impact 2022', 'Médea sárga Impact-pólójában a színpadon, az Impact 2022 házigazdájaként'),
+    ('Wide shot of Médea hosting Craft 2023 under the giant craft letters on the main stage',
+     'Nagy látószögű kép Médeáról, a Craft 2023 házigazdájáról, az óriási craft betűk alatt a nagyszínpadon'),
+    ('In 2026 we ran 155 talks at two conferences, up from 43 talks at three in 2013. Our busiest year for speakers was 2021, with 177 appearances across six conferences.',
+     '2026-ban két konferencián 155 előadást tartottunk, míg 2013-ban hármon 43-at. Előadók szempontjából 2021 volt a legsűrűbb évünk: hat konferencián 177 előadói fellépéssel.'),
+    ('Select a year to see the numbers for each conference.', 'Válassz ki egy évet, hogy lásd a konferenciánkénti számokat.'),
+    ('Craft has reported 2,000+ attendees every year since 2024. Compass reported 1,300+ in 2026. The first Stretch, in 2013, had almost 300.',
+     f'A Craft 2024 óta minden évben 2{T}000+ résztvevőről számolt be. A Compass 2026-ban 1{T}300+ résztvevőről. Az első, 2013-as Stretchen közel 300-an voltak.'),
+    ('We started in 2013 with JavaScript, scaling and leadership. Then we added Craft for software development, followed by conferences on UX, data and product. We had one session on AI and machine learning in 2016 and 97 in 2026.',
+     '2013-ban JavaScripttel, skálázással és vezetéssel kezdtünk. Aztán jött a Craft a szoftverfejlesztésnek, majd a UX-ről, az adatról és a termékről szóló konferenciák. AI-ról és gépi tanulásról 2016-ban egy programpontunk volt, 2026-ban 97.'),
+    ('Speakers by company', 'Előadók cégenként'),
+    ('Engineers, researchers and leaders from AI labs, Big Tech and scale-ups spoke in Budapest. We grouped speakers by the company they listed at the time, most recent first.',
+     'AI-laborok, a Big Tech és scale-upok mérnökei, kutatói és vezetői adtak elő Budapesten. Az előadókat az akkor megadott cégük szerint csoportosítottuk, a legutóbbiakkal kezdve.'),
+    ('We counted DeepMind and YouTube under Google, Facebook under Meta and AWS under Amazon.',
+     'A DeepMindot és a YouTube-ot a Google-höz, a Facebookot a Metához, az AWS-t az Amazonhoz számoltuk.'),
+    ('A few of our speakers', 'Néhány előadónk'),
+    ('What they’re known for and what they talked about.', 'Miről ismertek, és miről beszéltek nálunk.'),
+    ('I was on the organizing team at Prezi. We worked with LogMeIn and Ustream to put on two sold-out conferences at Design Terminal in Budapest.',
+     'A Prezi szervezőcsapatában dolgoztam. A LogMeIn-nel és az Ustreammel közösen két teltházas konferenciát rendeztünk a budapesti Design Terminalban.'),
+    ('At MLOC.JS in February, developers talked about writing JavaScript at scale. RAMP in July was about building a backend that could grow from one user to 100 million.',
+     'Februárban az MLOC.JS-en a fejlesztők a nagy léptékű JavaScript-fejlesztésről beszélgettek. A júliusi RAMP arról szólt, hogyan lehet olyan backendet építeni, amely egyetlen felhasználóról 100 millióra tud nőni.'),
+    ('We held MLOC.JS at Prezi’s House of Ideas in February. In April we were at Bálna Budapest, where Prezi and Ustream put on our first conference on the craft of building software.',
+     'Februárban a Prezi House of Ideasben rendeztük az MLOC.JS-t. Áprilisban a Bálna Budapestben voltunk, ahol a Prezi és az Ustream megrendezte első konferenciánkat a szoftverkészítés mesterségéről.'),
+    ('Amuse was for people who designed user experiences, and Crunch was for people who worked with data.',
+     'Az Amuse azoknak szólt, akik felhasználói élményt terveztek, a Crunch pedig azoknak, akik adatokkal dolgoztak.'),
+    ('In April the hall filled up for Craft. Six months later we were back, this time with Amuse and Crunch. Val Head and Léonie Watson spoke at Amuse, and Charles Smith from Netflix spoke at Crunch.',
+     'Áprilisban megtelt a csarnok a Craftra. Hat hónappal később visszatértünk, ezúttal az Amuse-zal és a Crunch-csal. Az Amuse-on Val Head és Léonie Watson adott elő, a Crunchon pedig Charles Smith a Netflixtől.'),
+    ('On October 29 we added a third conference at the railway park. Impact was about product management, and Marty Cagan and Casey Winters were among the speakers. One ticket now covered Impact, Amuse and Crunch.',
+     'Október 29-én egy harmadik konferenciával bővültünk a vasúttörténeti parkban. Az Impact a termékmenedzsmentről szólt, az előadók között volt Marty Cagan és Casey Winters. Egyetlen jeggyel immár az Impactre, az Amuse-ra és a Crunchra is be lehetett jutni.'),
+    ('In March we held the first Reinforce, our conference on artificial intelligence and machine learning. We started with workshops at Ericsson House, then moved to Uránia for two days of talks in the theater.',
+     'Márciusban megrendeztük az első Reinforce-ot, a mesterséges intelligenciáról és a gépi tanulásról szóló konferenciánkat. Workshopokkal kezdtünk az Ericsson House-ban, aztán két nap előadásra átköltöztünk az Uránia mozitermébe.'),
+    ('We held Stretch at Uránia in February. Because of COVID-19, we postponed Reinforce, canceled Amuse and Crunch, and went a year without a Craft conference. We ran our first online hackathon. In December we held Stretch again, this time online.',
+     'Februárban az Urániában tartottuk a Stretchet. A COVID-19 miatt elhalasztottuk a Reinforce-ot, lemondtuk az Amuse-t és a Crunchot, és egy évig Craft konferencia nélkül maradtunk. Megrendeztük az első online hackathonunkat. Decemberben újra megtartottuk a Stretchet, ezúttal online.'),
+    ('Reinforce went online in March. On May 27, we opened the first online Craft, with sessions running into June. We also held CraftHack and Hack&Heal online for the first time.',
+     'Márciusban a Reinforce online költözött. Május 27-én megnyitottuk az első online Craftot, amelynek programja júniusba is átnyúlt. A CraftHacket és a Hack&Heal-t is ekkor rendeztük meg először online.'),
+    ('Impact, Amuse and Crunch returned in October. We held Stretch online in December.',
+     'Októberben visszatért az Impact, az Amuse és a Crunch. Decemberben online tartottuk a Stretchet.'),
+    ('Médea presenting a prize check at JunctionX Budapest, October 2021', 'Médea átad egy díjcsekket a JunctionX Budapesten, 2021 októberében'),
+    ('In June we were back at the railway park for Craft, miniature train rides and all. For the first time, people could join us there or online. CraftHack and Hack&Heal went hybrid too.',
+     'Júniusban a Crafttal visszatértünk a vasúttörténeti parkba, kisvonatozással együtt. Először lehetett választani: a helyszínen vagy online tartani velünk. A CraftHack és a Hack&Heal is hibrid lett.'),
+    ('We opened Crunch on October 3 at Central European University’s Budapest campus. Impact followed on the 5th, and we finished the week with the Amuse talks. In November we went back to Uránia for Stretch.',
+     'Október 3-án a Közép-európai Egyetem (CEU) budapesti kampuszán nyitottuk meg a Crunchot. 5-én az Impact következett, a hetet pedig az Amuse előadásaival zártuk. Novemberben a Stretch-csel visszatértünk az Urániába.'),
+    ('Wide shot of Médea on the Stretch 2022 stage with the stretch letters and screen',
+     'Nagy látószögű kép Médeáról a Stretch 2022 színpadán, a stretch betűkkel és a kivetítővel'),
+    ('The Hack&Heal 2022 organizers in turquoise shirts holding the Hack&Heal sign at the photo wall, with Médea in the middle',
+     'A Hack&Heal 2022 türkiz pólós szervezői a Hack&Heal táblával a fotófalnál, középen Médea'),
+    ('We paired Craft with CraftHack for the first time in May.', 'Májusban először rendeztük meg a Craftot a CraftHackkel együtt.'),
+    ('Close-up of Médea hosting Craft 2023 in a craft hub shirt with the letter C behind her',
+     'Közeli kép Médeáról, a Craft 2023 házigazdájáról, craft hub pólóban, mögötte a C betű'),
+    ('Médea in a bumper car at the Craft 2024 carnival', 'Médea dodzsemben a Craft 2024 vidámparkjában'),
+    ('Workshops and the main stage', 'Workshopok és nagyszínpad'),
+    ('At the end of May we started Craft with workshops. Then came two days of talks at the railway museum with Kent Beck, Charity Majors and Chip Huyen.',
+     'Május végén workshopokkal kezdtük a Craftot. Ezután két nap előadás következett a vasúti múzeumban, ahol Kent Beck, Charity Majors és Chip Huyen is fellépett.'),
+    ('On October 1 and 2, we held Compass AI & Tech Summit under the glass roof of Eiffel Art Studios, a former railway works. Compass reported 1,300+ attendees.',
+     f'Október 1-jén és 2-án az Eiffel Műhelyház üvegteteje alatt, egy egykori vasúti műhelyben rendeztük meg a Compass AI & Tech Summitot. A Compass 1{T}300+ résztvevőről számolt be.'),
+    ('Médea with the Craft 2026 crew in the hexagonal arch', 'Médea a Craft 2026 stábjával a hatszögletű kapuban'),
+]:
+    tr(en, hu)
+
 # hreflang alternates
 alt = '  <link rel="alternate" hreflang="en" href="https://baccifava.com/">\n  <link rel="alternate" hreflang="hu" href="https://baccifava.com/hu/">\n'
 if 'hreflang="en" href="https://baccifava.com/"' not in t:
@@ -517,13 +582,13 @@ for m in MISSING: print("not found:", m)
 # Prints every text node, alt, aria-label and title in hu/index.html that is also on the
 # English page and still contains something other than names, numbers and conference names.
 from html.parser import HTMLParser
-NAME_TAGS = {'strong', 'h4', 'i', 'b', 'em', 'code', 'q'}     # names, book/talk titles, counts
+NAME_TAGS = {'strong', 'h4', 'i', 'code', 'q'}     # names, company names, book and talk titles
 ATTRS = ('alt', 'aria-label', 'title', 'content')
 KNOWN = set("""Craft Conference Compass Tech Summit AI Data UX Session Sessions Stage Stretch Online Amuse Crunch
 Impact Reinforce MLOC.JS RAMP Redefine CraftHack Hack&Heal JunctionX Budapest Médea Baccifava CraftHub Prezi
 LogMeIn Ustream IBM Bosch BOSCH powered by & · / , ; : ( ) + * HU EN Magyar English Google Cloud Netflix AWS
 Airbnb Uber JavaScript frontend ML ThoughtWorks Wise Morgan Stanley""".split())
-IGNORE = {'#f3fdfd', 'width=device-width, initial-scale=1', 'JavaScript / frontend', 'UX / design', 'AI / ML'}
+IGNORE = {'#f3fdfd', 'December', 'width=device-width, initial-scale=1', 'JavaScript / frontend', 'UX / design', 'AI / ML'}
 class Strings(HTMLParser):
     def __init__(self):
         super().__init__(); self.out = []; self.stack = []; self.skip = 0; self.names = set()
@@ -554,4 +619,4 @@ def residue(s):
 english = set(strings(open(SRC, encoding="utf-8").read()))
 left = [s for s in dict.fromkeys(strings(t)) if s in english and s.split(': ', 1)[-1] not in IGNORE and residue(s)]
 print(f"leftover English strings: {len(left)}")
-for s in left: print("  EN?", s[:160])
+for s in left: print("  EN?", s if "-v" in sys.argv else s[:160])
