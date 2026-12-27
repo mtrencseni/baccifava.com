@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the "Speakers from the companies you know" wall in index.html from speakers.csv.
+"""Generate the "Speakers by company" wall in index.html from speakers.csv.
 Counts people (not talks), using the company each speaker listed at that edition.
 Rewrites the block between <!-- companies:begin --> and <!-- companies:end -->."""
 import csv, re, collections, html, sys
@@ -49,9 +49,9 @@ for group, cos in GROUPS:
         tiles.append(f'<div class="co"><h4>{logo(name)}{name}</h4><p class="co-n"><b>{n}</b> speaker{"s" if n != 1 else ""}</p><ul>{"".join(li(p) for p in shown)}</ul>{more}</div>')
     out.append(f'<p class="co-group">{group}</p><div class="co-wall">{"".join(tiles)}</div>')
 block = ('<!-- companies:begin -->\n      <section class="chart known" aria-labelledby="known-title">\n'
-         '        <div class="split"><h3 id="known-title">From the companies you know</h3>'
-         '<p>Engineers, researchers and leaders from the AI labs, Big Tech and the best-known scale-ups came to Budapest to speak. '
-         'Most recent first, with the company each speaker listed at the time.</p></div>\n        '
+         '        <div class="split"><h3 id="known-title">Speakers by company</h3>'
+         '<p>Engineers, researchers and leaders from AI labs, Big Tech and scale-ups spoke in Budapest. '
+         'We grouped speakers by the company they listed at the time, most recent first.</p></div>\n        '
          + '\n        '.join(out) +
          '\n      </section>\n      <!-- companies:end -->')
 h = open(PAGE).read()
