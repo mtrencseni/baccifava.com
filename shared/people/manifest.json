@@ -1,0 +1,972 @@
+{
+ "Douglas Crockford": {
+  "file": "douglas-crockford.jpg",
+  "source": "https://web.archive.org/web/20140512173724im_/http://craft-conf.com/2014/themes/craftconf/img/speakers/DouglasCrockford.png",
+  "page": "https://web.archive.org/web/20140512173724/http://craft-conf.com/2014/"
+ },
+ "Eric Evans": {
+  "file": "eric-evans.jpg",
+  "source": "https://web.archive.org/web/20140512173724im_/http://craft-conf.com/2014/themes/craftconf/img/speakers/EricEvans.png",
+  "page": "https://web.archive.org/web/20140512173724/http://craft-conf.com/2014/"
+ },
+ "Mary Poppendieck": {
+  "file": "mary-poppendieck.jpg",
+  "source": "https://craft-conf.com/images/2016/speakers/MaryPoppendieck.png",
+  "page": "https://craft-conf.com/2016/workshops"
+ },
+ "Doug Cutting": {
+  "file": "doug-cutting.jpg",
+  "source": "https://web.archive.org/web/20161008182152im_/http://www.crunchconf.com/assets/speaker-doug-cutting.jpg",
+  "page": "https://web.archive.org/web/20161008182152/http://www.crunchconf.com:80/2015/"
+ },
+ "James Clear": {
+  "file": "james-clear.jpg",
+  "source": "https://stretchcon.com/assets/stretch/2015/images/speaker-jamesclear.jpg",
+  "page": "https://stretchcon.com/2015"
+ },
+ "Martin Fowler": {
+  "file": "martin-fowler.jpg",
+  "source": "https://craft-conf.com/images/2019/speakers/1546454645-MartinFowler.png",
+  "page": "https://craft-conf.com/2019/schedule"
+ },
+ "Léonie Watson": {
+  "file": "leonie-watson.jpg",
+  "source": "https://amuseconf.com/assets/amuse/2017/images/speaker-leonie-watson.jpg",
+  "page": "https://amuseconf.com/2017"
+ },
+ "Marty Cagan": {
+  "file": "marty-cagan.jpg",
+  "source": "https://craft-conf.com/images/2016/speakers/MartyCagan.png",
+  "page": "https://craft-conf.com/2016/workshops"
+ },
+ "Bjarne Stroustrup": {
+  "file": "bjarne-stroustrup.jpg",
+  "source": "https://craft-conf.com/images/2019/speakers/1546000385-BjarneStroustrup.png",
+  "page": "https://craft-conf.com/2019/schedule"
+ },
+ "Gergely Orosz": {
+  "file": "gergely-orosz.jpg",
+  "source": "https://craft-conf.com/images/2026/craft/speakers/6a6192e8355606dc0a95266ac03c89c4.webp",
+  "page": "https://craft-conf.com/2026/speakers"
+ },
+ "Charity Majors": {
+  "file": "charity-majors.jpg",
+  "source": "https://craft-conf.com/images/2025/craft/speakers/7c758c7d40051b996679553abb19a913.webp",
+  "page": "https://craft-conf.com/2025/speakers"
+ },
+ "Chip Huyen": {
+  "file": "chip-huyen.jpg",
+  "source": "https://craft-conf.com/images/2025/craft/speakers/8d6d538692ba752ab1e4b3d6c0d4e7e4.webp",
+  "page": "https://craft-conf.com/2025/speakers"
+ },
+ "Kent Beck": {
+  "file": "kent-beck.jpg",
+  "source": "https://craft-conf.com/images/2026/craft/speakers/1248f56c7b0d29998c47c792e8c5b1d0.webp",
+  "page": "https://craft-conf.com/2026/speakers"
+ },
+ "Andy Cotgreave": {
+  "file": "andy-cotgreave.jpg",
+  "source": "https://compassaitechsummit.com/wp-content/uploads/2026/08/Andy.jpg",
+  "page": "https://compassaitechsummit.com/schedule/"
+ },
+ "Kyle Kingsbury": {
+  "file": "kyle-kingsbury.jpg",
+  "source": "https://web.archive.org/web/20150507112123im_/http://craft-conf.com/img/2015/speakers/KyleKingsbury.png",
+  "page": "https://web.archive.org/web/20150507112123/http://craft-conf.com/2015"
+ },
+ "Jez Humble": {
+  "file": "jez-humble.jpg",
+  "source": "https://craft-conf.com/images/2016/speakers/JezHumble.jpg",
+  "page": "https://craft-conf.com/2016/workshops"
+ },
+ "Kelsey Hightower": {
+  "file": "kelsey-hightower.jpg",
+  "source": "https://craft-conf.com/images/2016/speakers/KelseyHightower.jpg",
+  "page": "https://craft-conf.com/2016/workshops"
+ },
+ "Adrian Cockcroft": {
+  "file": "adrian-cockcroft.jpg",
+  "source": "https://craft-conf.com/images/2025/craft/speakers/d78aa5355c34da2db674fb57fb8fd991.webp",
+  "page": "https://craft-conf.com/2025/speakers"
+ },
+ "Tim Wagner": {
+  "file": "tim-wagner.jpg",
+  "source": "https://craft-conf.com/images/2017/speakers/TimWagner.png",
+  "page": "https://craft-conf.com/2017/schedule"
+ },
+ "Maxime Beauchemin": {
+  "file": "maxime-beauchemin.jpg",
+  "source": "https://web.archive.org/web/20180518024923im_/http://crunchconf.com/assets/speaker-maxime_beauchemin.jpg",
+  "page": "https://web.archive.org/web/20180518024923/http://crunchconf.com:80/2017/"
+ },
+ "Charles Smith": {
+  "file": "charles-smith.jpg",
+  "source": "https://web.archive.org/web/20180518024923im_/http://crunchconf.com/assets/speaker-charles_smith.jpg",
+  "page": "https://web.archive.org/web/20180518024923/http://crunchconf.com:80/2017/"
+ },
+ "Sam Newman": {
+  "file": "sam-newman.jpg",
+  "source": "https://craft-conf.com/images/2025/craft/speakers/d104ba1acdd69271b926bb8c5bc5cde6.webp",
+  "page": "https://craft-conf.com/2025/speakers"
+ },
+ "Gojko Adzic": {
+  "file": "gojko-adzic.jpg",
+  "source": "https://craft-conf.com/images/2026/craft/speakers/e993770af03ac4c98d60e1f5ca1ea50f.webp",
+  "page": "https://craft-conf.com/2026/speakers"
+ },
+ "Josh Tobin": {
+  "file": "josh-tobin.jpg",
+  "source": "https://reinforceconf.com/images/2019/speakers/1549270072-JoshTobin.png",
+  "page": "https://reinforceconf.com/2019/schedule"
+ },
+ "Ryan Lopopolo": {
+  "file": "ryan-lopopolo.jpg",
+  "source": "https://craft-conf.com/images/2026/craft/speakers/bf4aa26577d69ac27dbb36739d53312e.webp",
+  "page": "https://craft-conf.com/2026/speakers"
+ },
+ "Kashyap Murali": {
+  "file": "kashyap-murali.jpg",
+  "source": "https://craft-conf.com/images/2026/craft/speakers/ac2084fdf5eabaa01d50ff02780ce0e1.webp",
+  "page": "https://craft-conf.com/2026/speakers"
+ },
+ "Aaron Erickson": {
+  "file": "aaron-erickson.jpg",
+  "source": "https://craft-conf.com/images/2026/craft/speakers/dd52fd63a368a5f6442bc8075a5a0ea0.webp",
+  "page": "https://craft-conf.com/2026/speakers"
+ },
+ "Conor Hoekstra": {
+  "file": "conor-hoekstra.jpg",
+  "source": "https://craft-conf.com/images/2024/craft/speakers/b8727ab7959ae55b5be15555e3d75185.webp",
+  "page": "https://craft-conf.com/2024/speakers"
+ },
+ "Oleksandra Bovkun": {
+  "file": "oleksandra-bovkun.jpg",
+  "source": "https://compassaitechsummit.com/wp-content/uploads/2026/03/Oleksandra.jpg",
+  "page": "https://compassaitechsummit.com/schedule/"
+ },
+ "Corey Zumar": {
+  "file": "corey-zumar.jpg",
+  "source": "https://reinforceconf.com/images/2021/speakers/1606217806-CoreyZ.png",
+  "page": "https://reinforceconf.com/2021"
+ },
+ "Zoltan C. Toth": {
+  "file": "zoltan-c-toth.jpg",
+  "source": "https://crunchconf.com/images/2019/speakers/1558516690-ZoltanCToth.png",
+  "page": "https://crunchconf.com/2019/workshops"
+ },
+ "Michelle Brush": {
+  "file": "michelle-brush.jpg",
+  "source": "https://craft-conf.com/images/2026/craft/speakers/bab6d163688feb8d54872339ff0d953b.webp",
+  "page": "https://craft-conf.com/2026/speakers"
+ },
+ "Mark Thompson": {
+  "file": "mark-thompson.jpg",
+  "source": "https://craft-conf.com/images/2024/craft/speakers/63631644ae39216dce104f92612eb691.webp",
+  "page": "https://craft-conf.com/2024/speakers"
+ },
+ "Viola Petra": {
+  "file": "viola-petra.jpg",
+  "source": "https://craft-conf.com/images/2023/craft/speakers/083cc8b7ba865baa5577ad0aa34d0279.webp",
+  "page": "https://craft-conf.com/2023/speakers"
+ },
+ "Daniel Thomason": {
+  "file": "daniel-thomason.jpg",
+  "source": "https://impact-conf.com/images/2022/impact/speakers/91c98534c51ed20bed4c96da5ec00c47.png",
+  "page": "https://impact-conf.com/2022/speakers"
+ },
+ "Eric Brewer": {
+  "file": "eric-brewer.jpg",
+  "source": "https://craft-conf.com/images/2022/speakers/1638536676-EricBrewer.jpg",
+  "page": "https://craft-conf.com/2022/talks"
+ },
+ "Sercan Arik": {
+  "file": "sercan-arik.jpg",
+  "source": "https://reinforceconf.com/images/2022/speakers/1643733276-SercanArik.png",
+  "page": "https://reinforceconf.com/2022/speaker/sercan-arik"
+ },
+ "Amy Unruh": {
+  "file": "amy-unruh.jpg",
+  "source": "https://craft-conf.com/images/2021/speakers/1615428632-AmyUnruh.jpg",
+  "page": "https://craft-conf.com/2021/schedule"
+ },
+ "Csaba Szepesvári": {
+  "file": "csaba-szepesvari.jpg",
+  "source": "https://reinforceconf.com/images/2020/speakers/1581497186-CsabaSzepesvari.png",
+  "page": "https://reinforceconf.com/2021"
+ },
+ "Rachel Ilan Simpson": {
+  "file": "rachel-ilan-simpson.jpg",
+  "source": "https://amuseconf.com/images/2021/speakers/1629990854-RachelSimpson.png",
+  "page": "https://amuseconf.com/2021/speakers"
+ },
+ "Titus Winters": {
+  "file": "titus-winters.jpg",
+  "source": "https://craft-conf.com/images/2026/craft/speakers/d6ccd617cb3e0a354331db74a3526a0d.webp",
+  "page": "https://craft-conf.com/2026/speakers"
+ },
+ "Jon Bloom": {
+  "file": "jon-bloom.jpg",
+  "source": "https://amuseconf.com/assets/amuse/2019/images/speaker-bloom.jpg",
+  "page": "https://amuseconf.com/2019/speakers"
+ },
+ "Leonid Kuligin": {
+  "file": "leonid-kuligin.jpg",
+  "source": "https://reinforceconf.com/images/2019/speakers/1540118595-LeonidKuligin.png",
+  "page": "https://reinforceconf.com/2019/schedule"
+ },
+ "Melissa Smith": {
+  "file": "melissa-smith.jpg",
+  "source": "https://amuseconf.com/assets/amuse/2019/images/speaker-smith.jpg",
+  "page": "https://amuseconf.com/2019/speakers"
+ },
+ "Tony Aube": {
+  "file": "tony-aube.jpg",
+  "source": "https://amuseconf.com/assets/amuse/2019/images/speaker-aube.jpg",
+  "page": "https://amuseconf.com/2019/speakers"
+ },
+ "Adrian Zumbrunnen": {
+  "file": "adrian-zumbrunnen.jpg",
+  "source": "https://amuseconf.com/assets/amuse/2018/images/speaker-zumbrunnen.jpg",
+  "page": "https://amuseconf.com/2018/speakers"
+ },
+ "Yvonne Gando": {
+  "file": "yvonne-gando.jpg",
+  "source": "https://amuseconf.com/assets/amuse/2018/images/speaker-gando.jpg",
+  "page": "https://amuseconf.com/2018/speakers"
+ },
+ "Felix Krause": {
+  "file": "felix-krause.jpg",
+  "source": "https://craft-conf.com/images/2017/speakers/FelixKrause.png",
+  "page": "https://craft-conf.com/2017/schedule"
+ },
+ "Melanie Warrick": {
+  "file": "melanie-warrick.jpg",
+  "source": "https://web.archive.org/web/20180518024923im_/http://crunchconf.com/assets/speaker-melanie_warrick.jpg",
+  "page": "https://web.archive.org/web/20180518024923/http://crunchconf.com:80/2017/"
+ },
+ "Steve Francia": {
+  "file": "steve-francia.jpg",
+  "source": "https://craft-conf.com/images/2017/speakers/SteveFrancia.png",
+  "page": "https://craft-conf.com/2017/schedule"
+ },
+ "Francesc Campoy": {
+  "file": "francesc-campoy.jpg",
+  "source": "https://craft-conf.com/images/2016/speakers/FrancescCampoy.png",
+  "page": "https://craft-conf.com/2016/workshops"
+ },
+ "Adewale Oshineye": {
+  "file": "adewale-oshineye.jpg",
+  "source": "https://web.archive.org/web/20150507112123im_/http://craft-conf.com/img/2015/speakers/AdewaleOshineye.png",
+  "page": "https://web.archive.org/web/20150507112123/http://craft-conf.com/2015"
+ },
+ "Andrew Doherty": {
+  "file": "andrew-doherty.jpg",
+  "source": "https://amuseconf.com/assets/amuse/2015/images/speaker-andrew-doherty.jpg",
+  "page": "https://amuseconf.com/2015"
+ },
+ "Ben L. Titzer": {
+  "file": "ben-l-titzer.jpg",
+  "source": "https://web.archive.org/web/20140327190236im_/http://mloc-js.com/2014/themes/mlocjs/img/speakers/ben_l_titzer.png",
+  "page": "https://web.archive.org/web/20140327190236/http://mloc-js.com/2014/"
+ },
+ "Evan Czaplicki": {
+  "file": "evan-czaplicki.jpg",
+  "source": "https://web.archive.org/web/20140512173724im_/http://craft-conf.com/2014/themes/craftconf/img/speakers/EvanCzaplicki.png",
+  "page": "https://web.archive.org/web/20140512173724/http://craft-conf.com/2014/"
+ },
+ "Filip Hráček": {
+  "file": "filip-hracek.jpg",
+  "source": "https://web.archive.org/web/20140127110702im_/http://mloc-js.com/2013/img/speakers/speaker-filip-hracek-google.jpg",
+  "page": "https://web.archive.org/web/20140127110702/http://mloc-js.com/2013/"
+ },
+ "Anna Herasymenko": {
+  "file": "anna-herasymenko.jpg",
+  "source": "https://compassaitechsummit.com/wp-content/uploads/2026/09/1777894247637.png",
+  "page": "https://compassaitechsummit.com/schedule/"
+ },
+ "Gábor Gollnhofer": {
+  "file": "gabor-gollnhofer.jpg",
+  "source": "https://compassaitechsummit.com/wp-content/uploads/2026/09/Gabor-Gollnhofer_arckep.jpg",
+  "page": "https://compassaitechsummit.com/schedule/"
+ },
+ "Ian Thomas": {
+  "file": "ian-thomas.jpg",
+  "source": "https://craft-conf.com/images/2026/craft/speakers/71f102e58cd30ad00ac3b6b76c1151e3.webp",
+  "page": "https://craft-conf.com/2026/speakers"
+ },
+ "Jacob Kahn": {
+  "file": "jacob-kahn.jpg",
+  "source": "https://craft-conf.com/images/2026/craft/speakers/60bf31d11f27ef66c4f61e177c855bf8.webp",
+  "page": "https://craft-conf.com/2026/speakers"
+ },
+ "Debbie Widjaja": {
+  "file": "debbie-widjaja.jpg",
+  "source": "https://impact-conf.com/images/2023/impact/speakers/43c9c9d8ae62a737095addb8e844ff8e.webp",
+  "page": "https://impact-conf.com/2023/speakers"
+ },
+ "Mustafa Kurtuldu": {
+  "file": "mustafa-kurtuldu.jpg",
+  "source": "https://amuseconf.com/images/2023/amuse/speakers/0234534e46b782f3959302f6aee073ee.webp",
+  "page": "https://amuseconf.com/2023/speakers"
+ },
+ "Ameesha Mittal": {
+  "file": "ameesha-mittal.jpg",
+  "source": "https://crunchconf.com/images/2022/crunch/speakers/93e049bf4c3504aa81a5f51929c53f94.png",
+  "page": "https://crunchconf.com/2022/speaker/ameesha-mittal"
+ },
+ "Torq Pagdin": {
+  "file": "torq-pagdin.jpg",
+  "source": "https://crunchconf.com/images/2022/crunch/speakers/f10fdca240000271e6aa4bccbf1e458b.png",
+  "page": "https://crunchconf.com/2022/schedule"
+ },
+ "Chloe Goh": {
+  "file": "chloe-goh.jpg",
+  "source": "https://crunchconf.com/images/2021/speakers/1630665259-ChloeGoh.png",
+  "page": "https://crunchconf.com/2021/schedule"
+ },
+ "Dmitry Vinnik": {
+  "file": "dmitry-vinnik.jpg",
+  "source": "https://craft-conf.com/images/2021/speakers/1622143268-DmitryVinnik.jpg",
+  "page": "https://craft-conf.com/2021/schedule"
+ },
+ "Mike Atherton": {
+  "file": "mike-atherton.jpg",
+  "source": "https://amuseconf.com/assets/amuse/2019/images/speaker-atherton.jpg",
+  "page": "https://amuseconf.com/2019/speakers"
+ },
+ "Ákos Láda": {
+  "file": "akos-lada.jpg",
+  "source": "https://crunchconf.com/images/2019/speakers/1553632313-akoslada.png",
+  "page": "https://crunchconf.com/2019/schedule"
+ },
+ "Paul Andre": {
+  "file": "paul-andre.jpg",
+  "source": "https://amuseconf.com/assets/amuse/2018/images/speaker-andre.jpg",
+  "page": "https://amuseconf.com/2018/speakers"
+ },
+ "Marton Trencseni": {
+  "file": "marton-trencseni.jpg",
+  "source": "https://web.archive.org/web/20171008231201im_/http://crunchconf.com/assets/speaker-marton-trencseni.jpg?20160925",
+  "page": "https://web.archive.org/web/20171008231201/http://crunchconf.com:80/2016/"
+ },
+ "Anna Bloom": {
+  "file": "anna-bloom.jpg",
+  "source": "https://amuseconf.com/assets/amuse/2015/images/speaker-anna-bloom.jpg",
+  "page": "https://amuseconf.com/2015"
+ },
+ "Ben Mathews": {
+  "file": "ben-mathews.jpg",
+  "source": "https://web.archive.org/web/20140512173724im_/http://craft-conf.com/2014/themes/craftconf/img/speakers/BenMathews.png",
+  "page": "https://web.archive.org/web/20140512173724/http://craft-conf.com/2014/"
+ },
+ "Stoyan Stefanov": {
+  "file": "stoyan-stefanov.jpg",
+  "source": "https://web.archive.org/web/20140327190236im_/http://mloc-js.com/2014/themes/mlocjs/img/speakers/stoyan_stefanov.png",
+  "page": "https://web.archive.org/web/20140327190236/http://mloc-js.com/2014/"
+ },
+ "Michael Bolin": {
+  "file": "michael-bolin.jpg",
+  "source": "https://web.archive.org/web/20140127110702im_/http://mloc-js.com/2013/img/speakers/speaker-michael-bolin-facebook.jpg",
+  "page": "https://web.archive.org/web/20140127110702/http://mloc-js.com/2013/"
+ },
+ "Katie Gamanji": {
+  "file": "katie-gamanji.jpg",
+  "source": "https://craft-conf.com/images/2023/craft/speakers/e01cf279ba46ac566d33291b2f899a4e.webp",
+  "page": "https://craft-conf.com/2023/speakers"
+ },
+ "Márton Balassi": {
+  "file": "marton-balassi.jpg",
+  "source": "https://crunchconf.com/images/2022/crunch/speakers/12ae417f7e6ca6da1aa069ce6ebd4a27.png",
+  "page": "https://crunchconf.com/2022/schedule"
+ },
+ "Luca Mezzalira": {
+  "file": "luca-mezzalira.jpg",
+  "source": "https://craft-conf.com/images/2022/craft/speakers/f89dff9297b12f7248d7ec88751e17fd.png",
+  "page": "https://craft-conf.com/2022/talks"
+ },
+ "Danilo Poccia": {
+  "file": "danilo-poccia.jpg",
+  "source": "https://craft-conf.com/images/2017/speakers/DaniloPoccia.png",
+  "page": "https://craft-conf.com/2017/workshops"
+ },
+ "Tejas Shikhare": {
+  "file": "tejas-shikhare.jpg",
+  "source": "https://craft-conf.com/images/2023/craft/speakers/142a3cb2e8e7d4a755217a37c7e08280.webp",
+  "page": "https://craft-conf.com/2023/speakers"
+ },
+ "Candace Myers": {
+  "file": "candace-myers.jpg",
+  "source": "https://amuseconf.com/images/2022/amuse/speakers/7e0aa2fb990e12c9c8d043809b48f8fb.png",
+  "page": "https://amuseconf.com/2022/speakers"
+ },
+ "Jeremy Edberg": {
+  "file": "jeremy-edberg.jpg",
+  "source": "https://craft-conf.com/images/2026/craft/speakers/ed71cd93c88e63ff0e58cda53439d551.webp",
+  "page": "https://craft-conf.com/2026/speakers"
+ },
+ "Bryce Johnson": {
+  "file": "bryce-johnson.jpg",
+  "source": "https://compassaitechsummit.com/wp-content/uploads/2026/06/brycejo.jpg",
+  "page": "https://compassaitechsummit.com/schedule/"
+ },
+ "Konstantin Klemmer": {
+  "file": "konstantin-klemmer.jpg",
+  "source": "https://reinforceconf.com/images/2023/reinforce/speakers/aa1c7656ddcd1fd3e50044f47bcf5053.webp",
+  "page": "https://reinforceconf.com/2023/speakers"
+ },
+ "Markus A Kuppe": {
+  "file": "markus-a-kuppe.jpg",
+  "source": "https://craft-conf.com/images/2023/craft/speakers/6d1d6dbe9c848c9f6237f424fc551686.webp",
+  "page": "https://craft-conf.com/2023/speakers"
+ },
+ "Scott Hanselman": {
+  "file": "scott-hanselman.jpg",
+  "source": "https://craft-conf.com/images/2023/craft/speakers/6c93ff2e30b7f7d07248a250036ef3c9.webp",
+  "page": "https://craft-conf.com/2023/speakers"
+ },
+ "Debbie O'Brien": {
+  "file": "debbie-o-brien.jpg",
+  "source": "https://craft-conf.com/images/2022/speakers/1643808050-DebbieOBrien.jpg",
+  "page": "https://craft-conf.com/2022/talks"
+ },
+ "József Vadkerti": {
+  "file": "jozsef-vadkerti.jpg",
+  "source": "https://craft-conf.com/images/2022/craft/speakers/922a60a94fbce5cd152b8b4b2d8cd361.png",
+  "page": "https://craft-conf.com/2022/talks"
+ },
+ "Amit Sharma": {
+  "file": "amit-sharma.jpg",
+  "source": "https://reinforceconf.com/images/2021/speakers/1604955868-AmitS.png",
+  "page": "https://reinforceconf.com/2021"
+ },
+ "Brian Houck": {
+  "file": "brian-houck.jpg",
+  "source": "https://craft-conf.com/images/2021/speakers/1621201410-BrianHouck.jpg",
+  "page": "https://craft-conf.com/2021/schedule"
+ },
+ "Cheng Zhang": {
+  "file": "cheng-zhang.jpg",
+  "source": "https://reinforceconf.com/images/2021/speakers/1604954131-ChengZ.png",
+  "page": "https://reinforceconf.com/2021"
+ },
+ "David Aronchick": {
+  "file": "david-aronchick.jpg",
+  "source": "https://reinforceconf.com/images/2020/speakers/1581497098-DavidAronchick.png",
+  "page": "https://reinforceconf.com/2021"
+ },
+ "Dmitry Soshnikov": {
+  "file": "dmitry-soshnikov.jpg",
+  "source": "https://crunchconf.com/images/2021/speakers/1632955682-DmitrySoshnikov.png",
+  "page": "https://crunchconf.com/2021/speaker/DmitrySoshnikov"
+ },
+ "Francesca Lazzeri": {
+  "file": "francesca-lazzeri.jpg",
+  "source": "https://crunchconf.com/images/2021/speakers/1632955671-FrancescaLazzeri.png",
+  "page": "https://crunchconf.com/2021/schedule"
+ },
+ "Rich Caruana": {
+  "file": "rich-caruana.jpg",
+  "source": "https://crunchconf.com/images/2021/speakers/1626943062-RichCaruana.jpg",
+  "page": "https://crunchconf.com/2021/schedule"
+ },
+ "Sharon Lo": {
+  "file": "sharon-lo.jpg",
+  "source": "https://impact-conf.com/images/2021/speakers/1626139860-SharonLo.jpg",
+  "page": "https://impact-conf.com/2021/speakers"
+ },
+ "Tom Zimmermann": {
+  "file": "tom-zimmermann.jpg",
+  "source": "https://craft-conf.com/images/2021/speakers/1621191489-TomZimmermann.jpg",
+  "page": "https://craft-conf.com/2021/schedule"
+ },
+ "David Khourshid": {
+  "file": "david-khourshid.jpg",
+  "source": "https://craft-conf.com/images/2024/craft/speakers/5aa97186c5768a3756d55c69dcb713b7.webp",
+  "page": "https://craft-conf.com/2024/speakers"
+ },
+ "Karoly Bozo": {
+  "file": "karoly-bozo.jpg",
+  "source": "https://reinforceconf.com/images/2019/speakers/1553123626-KarolyBozo.png",
+  "page": "https://reinforceconf.com/2019/schedule"
+ },
+ "Cheryl Platz": {
+  "file": "cheryl-platz.jpg",
+  "source": "https://amuseconf.com/assets/amuse/2018/images/speaker-platz.jpg",
+  "page": "https://amuseconf.com/2018/speakers"
+ },
+ "Kathleen Dollard": {
+  "file": "kathleen-dollard.jpg",
+  "source": "https://craft-conf.com/images/2018/speakers/KathleenDollard.png",
+  "page": "https://craft-conf.com/2018/schedule"
+ },
+ "Matthew Roche": {
+  "file": "matthew-roche.jpg",
+  "source": "https://craft-conf.com/images/2018/speakers/1515083391-MatthewRoche.png",
+  "page": "https://craft-conf.com/2018/schedule"
+ },
+ "Bart De Smet": {
+  "file": "bart-de-smet.jpg",
+  "source": "https://craft-conf.com/images/2016/speakers/BartDeSmet.jpeg",
+  "page": "https://craft-conf.com/2016/schedule"
+ },
+ "Basak Haznedaroglu": {
+  "file": "basak-haznedaroglu.jpg",
+  "source": "https://amuseconf.com/assets/amuse/2016/images/speaker-basak-haznedaroglu.jpg",
+  "page": "https://amuseconf.com/2016"
+ },
+ "Raymond Chen": {
+  "file": "raymond-chen.jpg",
+  "source": "https://web.archive.org/web/20130804004700im_/http://rampconf.com/themes/rampconf/img/raymondchen.jpg",
+  "page": "https://web.archive.org/web/20130804004700/http://rampconf.com/"
+ },
+ "Colin Breck": {
+  "file": "colin-breck.jpg",
+  "source": "https://craft-conf.com/images/2025/craft/speakers/f8b25b5690e23b5c91c2d195dd2f0a40.webp",
+  "page": "https://craft-conf.com/2025/speakers"
+ },
+ "Daniel Bolívar": {
+  "file": "daniel-bolivar.jpg",
+  "source": "https://craft-conf.com/images/2025/craft/speakers/5ae12e43d9a2bb55c1c191bb20373990.webp",
+  "page": "https://craft-conf.com/2025/speakers"
+ },
+ "Jon Moore": {
+  "file": "jon-moore.jpg",
+  "source": "https://craft-conf.com/images/2024/craft/speakers/d5fa0e89799690610e8be80f6932408d.webp",
+  "page": "https://craft-conf.com/2024/speakers"
+ },
+ "Ainsley Escorce-Jones": {
+  "file": "ainsley-escorce-jones.jpg",
+  "source": "https://craft-conf.com/images/2023/craft/speakers/d413e0382fca76411835420ede82b193.webp",
+  "page": "https://craft-conf.com/2023/speakers"
+ },
+ "Prajakta Kalekar": {
+  "file": "prajakta-kalekar.jpg",
+  "source": "https://craft-conf.com/images/2022/craft/speakers/382d994c4103613c88f495b280d9a740.png",
+  "page": "https://craft-conf.com/2022/talks"
+ },
+ "Smruti Patel": {
+  "file": "smruti-patel.jpg",
+  "source": "https://craft-conf.com/images/2022/speakers/1645177064-SmrutiPatel.png",
+  "page": "https://craft-conf.com/2022/talks"
+ },
+ "Aditya Mukerjee": {
+  "file": "aditya-mukerjee.jpg",
+  "source": "https://craft-conf.com/images/2018/speakers/1518071890-AdityaMukerjee.png",
+  "page": "https://craft-conf.com/2018/schedule"
+ },
+ "Jessica Kerr": {
+  "file": "jessica-kerr.jpg",
+  "source": "https://craft-conf.com/images/2024/craft/speakers/ae924108b0d5a7becbfc6c0baffe4f0d.webp",
+  "page": "https://craft-conf.com/2024/speakers"
+ },
+ "Philip Weiss": {
+  "file": "philip-weiss.jpg",
+  "source": "https://crunchconf.com/images/2023/crunch/speakers/257cccb672655be8458eccdb3a88f0af.webp",
+  "page": "https://crunchconf.com/2023/speakers"
+ },
+ "Theresa Johnson": {
+  "file": "theresa-johnson.jpg",
+  "source": "https://crunchconf.com/images/2023/crunch/speakers/8115ad8f64430b85f48f75fa9d99204c.webp",
+  "page": "https://crunchconf.com/2023/speakers"
+ },
+ "Gabriel Peal": {
+  "file": "gabriel-peal.jpg",
+  "source": "https://craft-conf.com/images/2018/speakers/1515031911-GabrielPeal.png",
+  "page": "https://craft-conf.com/2018/schedule"
+ },
+ "Rebecca Gray": {
+  "file": "rebecca-gray.jpg",
+  "source": "https://amuseconf.com/assets/amuse/2018/images/speaker-gray.jpg",
+  "page": "https://amuseconf.com/2018/speakers"
+ },
+ "Chris Monnier": {
+  "file": "chris-monnier.jpg",
+  "source": "https://amuseconf.com/assets/amuse/2017/images/speaker-chris-monnier.jpg",
+  "page": "https://amuseconf.com/2017"
+ },
+ "Bianca Berning": {
+  "file": "bianca-berning.jpg",
+  "source": "https://amuseconf.com/images/2023/amuse/speakers/70c6b3d50c421caf9524cb7afaf034e2.webp",
+  "page": "https://amuseconf.com/2023/speakers"
+ },
+ "Niklas Gustavsson": {
+  "file": "niklas-gustavsson.jpg",
+  "source": "https://craft-conf.com/images/2023/craft/speakers/76c7364fefc890574c6a53150c9ba2b5.webp",
+  "page": "https://craft-conf.com/2023/speakers"
+ },
+ "Nivia Henry": {
+  "file": "nivia-henry.jpg",
+  "source": "https://craft-conf.com/images/2023/craft/speakers/c7d139f014c5a3f211a11d4c9206dd86.webp",
+  "page": "https://craft-conf.com/2023/speakers"
+ },
+ "Samantha Coffman": {
+  "file": "samantha-coffman.jpg",
+  "source": "https://impact-conf.com/images/2023/impact/speakers/4cc9b21fd35f27fb70f6fed8ca474ff6.webp",
+  "page": "https://impact-conf.com/2023/speakers"
+ },
+ "Sonja Ericsson": {
+  "file": "sonja-ericsson.jpg",
+  "source": "https://crunchconf.com/images/2023/crunch/speakers/f85914768fb7a59bc8f79045a22cb707.webp",
+  "page": "https://crunchconf.com/2023/speakers"
+ },
+ "Mohammed Aboullaite": {
+  "file": "mohammed-aboullaite.jpg",
+  "source": "https://craft-conf.com/images/2022/craft/speakers/d544f40e4c2bd59a90623659adf87cb9.png",
+  "page": "https://craft-conf.com/2022/talks"
+ },
+ "Leah Reich": {
+  "file": "leah-reich.jpg",
+  "source": "https://amuseconf.com/assets/amuse/2018/images/speaker-reich.jpg",
+  "page": "https://amuseconf.com/2018/speakers"
+ },
+ "Joakim Sundén": {
+  "file": "joakim-sunden.jpg",
+  "source": "https://stretchcon.com/assets/stretch/2017/images/speaker-joakimsunden.jpg",
+  "page": "https://stretchcon.com/2017"
+ },
+ "Sebastiano Armeli": {
+  "file": "sebastiano-armeli.jpg",
+  "source": "https://stretchcon.com/assets/stretch/2016/images/speaker-sebastianoarmeli.jpg",
+  "page": "https://stretchcon.com/2016"
+ },
+ "Wouter de Bie": {
+  "file": "wouter-de-bie.jpg",
+  "source": "https://web.archive.org/web/20171008231201im_/http://crunchconf.com/assets/speaker-wouter-de-bie.jpg?20160925",
+  "page": "https://web.archive.org/web/20171008231201/http://crunchconf.com:80/2016/"
+ },
+ "Esh Kumar": {
+  "file": "esh-kumar.jpg",
+  "source": "https://web.archive.org/web/20161008182152im_/http://www.crunchconf.com/assets/speaker-esh.jpg",
+  "page": "https://web.archive.org/web/20161008182152/http://www.crunchconf.com:80/2015/"
+ },
+ "Brendan Marsh": {
+  "file": "brendan-marsh.jpg",
+  "source": "https://web.archive.org/web/20140117033546im_/http://stretchcon.com/2013/themes/stretchcon/img/spotify.jpg",
+  "page": "https://web.archive.org/web/20140117033546/http://stretchcon.com:80/2013/"
+ },
+ "Kristian Lindwall": {
+  "file": "kristian-lindwall.jpg",
+  "source": "https://web.archive.org/web/20140117033546im_/http://stretchcon.com/2013/themes/stretchcon/img/spotify.jpg",
+  "page": "https://web.archive.org/web/20140117033546/http://stretchcon.com:80/2013/"
+ },
+ "Carissa Blossom": {
+  "file": "carissa-blossom.jpg",
+  "source": "https://craft-conf.com/images/2021/speakers/1618508876-CarissaBlossom.jpg",
+  "page": "https://craft-conf.com/2021/schedule"
+ },
+ "Andrea Pasqua": {
+  "file": "andrea-pasqua.jpg",
+  "source": "https://reinforceconf.com/images/2019/speakers/1540118412-andreapasqua.png",
+  "page": "https://reinforceconf.com/2019/schedule"
+ },
+ "Atul Gupte": {
+  "file": "atul-gupte.jpg",
+  "source": "https://web.archive.org/web/20181113041943im_/https://www.crunchconf.com/assets/speaker-atul_gupte.png",
+  "page": "https://web.archive.org/web/20181113041943/https://www.crunchconf.com/"
+ },
+ "Milene Darnis": {
+  "file": "milene-darnis.jpg",
+  "source": "https://web.archive.org/web/20181113041943im_/https://www.crunchconf.com/assets/speaker-milene_darnis.jpg",
+  "page": "https://web.archive.org/web/20181113041943/https://www.crunchconf.com/"
+ },
+ "Danny Yuan": {
+  "file": "danny-yuan.jpg",
+  "source": "https://web.archive.org/web/20171008231201im_/http://crunchconf.com/assets/speaker-danny-yuan.jpg?20160925",
+  "page": "https://web.archive.org/web/20171008231201/http://crunchconf.com:80/2016/"
+ },
+ "Kris Kowal": {
+  "file": "kris-kowal.jpg",
+  "source": "https://craft-conf.com/images/2016/speakers/KrisKowal.png",
+  "page": "https://craft-conf.com/2016/schedule"
+ },
+ "Matt Ranney": {
+  "file": "matt-ranney.jpg",
+  "source": "https://craft-conf.com/images/2016/speakers/MattRanney.jpg",
+  "page": "https://craft-conf.com/2016/schedule"
+ },
+ "Raffi Krikorian": {
+  "file": "raffi-krikorian.jpg",
+  "source": "https://craft-conf.com/images/2016/speakers/RaffiKrikorian.jpg",
+  "page": "https://craft-conf.com/2016/schedule"
+ },
+ "Nickolas Means": {
+  "file": "nickolas-means.jpg",
+  "source": "https://craft-conf.com/images/2026/craft/speakers/21dee45ced636dd08a4081a2dc148a35.webp",
+  "page": "https://craft-conf.com/2026/speakers"
+ },
+ "Farai Madzima": {
+  "file": "farai-madzima.jpg",
+  "source": "https://amuseconf.com/images/2022/amuse/speakers/5a500f5aaf0f751697b18808b2280cf9.png",
+  "page": "https://amuseconf.com/2022/speakers"
+ },
+ "Kirsten Westeinde": {
+  "file": "kirsten-westeinde.jpg",
+  "source": "https://craft-conf.com/images/2022/craft/speakers/822affe0131ffc0f4d4e23f4953d176b.png",
+  "page": "https://craft-conf.com/2022/talks"
+ },
+ "Saúl Cabrera": {
+  "file": "saul-cabrera.jpg",
+  "source": "https://craft-conf.com/images/2022/craft/speakers/0dfe89c652516ac120389a6145ed925c.png",
+  "page": "https://craft-conf.com/2022/talks"
+ },
+ "Victoria Bukta": {
+  "file": "victoria-bukta.jpg",
+  "source": "https://crunchconf.com/images/2022/crunch/speakers/e79e85cc9dcd8012aced193dd815e41d.png",
+  "page": "https://crunchconf.com/2022/schedule"
+ },
+ "Yizhar Toren": {
+  "file": "yizhar-toren.jpg",
+  "source": "https://crunchconf.com/images/2022/crunch/speakers/e934cab83906cf69ce49f71935b9f462.png",
+  "page": "https://crunchconf.com/2022/schedule"
+ },
+ "Yesenia Perez-Cruz": {
+  "file": "yesenia-perez-cruz.jpg",
+  "source": "https://amuseconf.com/assets/amuse/2019/images/speaker-perez-cruz.jpg",
+  "page": "https://amuseconf.com/2019/speakers"
+ },
+ "Amy Thibodeau": {
+  "file": "amy-thibodeau.jpg",
+  "source": "https://amuseconf.com/assets/amuse/2018/images/speaker-thibodeau.jpg",
+  "page": "https://amuseconf.com/2018/speakers"
+ },
+ "Catherine Zhou": {
+  "file": "catherine-zhou.jpg",
+  "source": "https://crunchconf.com/images/2022/crunch/speakers/ba215208a25cf11f33cb39f734cc5e3b.png",
+  "page": "https://crunchconf.com/2022/schedule"
+ },
+ "Jigyasa Grover": {
+  "file": "jigyasa-grover.jpg",
+  "source": "https://reinforceconf.com/images/2020/speakers/1582025129-JiGro.png",
+  "page": "https://reinforceconf.com/2021"
+ },
+ "Gloria Liu": {
+  "file": "gloria-liu.jpg",
+  "source": "https://craft-conf.com/images/2019/speakers/1547078547-GloriaLiu.png",
+  "page": "https://craft-conf.com/2019/schedule"
+ },
+ "Lisa White": {
+  "file": "lisa-white.jpg",
+  "source": "https://craft-conf.com/images/2018/speakers/1524236228-LisaWhite.png",
+  "page": "https://craft-conf.com/2018/schedule"
+ },
+ "Boaz Avital": {
+  "file": "boaz-avital.jpg",
+  "source": "https://craft-conf.com/images/2016/speakers/BoazAvital.png",
+  "page": "https://craft-conf.com/2016/schedule"
+ },
+ "Caitie McCaffrey": {
+  "file": "caitie-mccaffrey.jpg",
+  "source": "https://web.archive.org/web/20150507112123im_/http://craft-conf.com/img/2015/speakers/CaitieMcCaffrey.png",
+  "page": "https://web.archive.org/web/20150507112123/http://craft-conf.com/2015"
+ },
+ "Yao Yue": {
+  "file": "yao-yue.jpg",
+  "source": "https://craft-conf.com/images/2016/speakers/YaoYue.jpg",
+  "page": "https://craft-conf.com/2016/schedule"
+ },
+ "Rita Parada": {
+  "file": "rita-parada.jpg",
+  "source": "https://amuseconf.com/assets/amuse/2015/images/speaker-rita-parada.jpg",
+  "page": "https://amuseconf.com/2015"
+ },
+ "Andy Piper": {
+  "file": "andy-piper.jpg",
+  "source": "https://web.archive.org/web/20140512173724im_/http://craft-conf.com/2014/themes/craftconf/img/speakers/AndyPiper.png",
+  "page": "https://web.archive.org/web/20140512173724/http://craft-conf.com/2014/"
+ },
+ "Jeff Hodges": {
+  "file": "jeff-hodges.jpg",
+  "source": "https://web.archive.org/web/20140512173724im_/http://craft-conf.com/2014/themes/craftconf/img/speakers/JeffHodges.png",
+  "page": "https://web.archive.org/web/20140512173724/http://craft-conf.com/2014/"
+ },
+ "Praveen Kumar Bodigutla": {
+  "file": "praveen-kumar-bodigutla.jpg",
+  "source": "https://compassaitechsummit.com/wp-content/uploads/2026/06/profile-photo-compass-–-kozepes-e1780410686543.jpeg",
+  "page": "https://compassaitechsummit.com/schedule/"
+ },
+ "Renee Reid": {
+  "file": "renee-reid.jpg",
+  "source": "https://amuseconf.com/images/2021/speakers/1632131216-ReneeReid.png",
+  "page": "https://amuseconf.com/2021/speakers"
+ },
+ "Shirshanka Das": {
+  "file": "shirshanka-das.jpg",
+  "source": "https://web.archive.org/web/20180518024923im_/http://crunchconf.com/assets/speaker-shirshanka-das.jpg",
+  "page": "https://web.archive.org/web/20180518024923/http://crunchconf.com:80/2017/"
+ },
+ "Kishore Gopalakrishna": {
+  "file": "kishore-gopalakrishna.jpg",
+  "source": "https://web.archive.org/web/20181113041943im_/https://www.crunchconf.com/assets/speaker-kishore_gopalakrishna.jpg",
+  "page": "https://web.archive.org/web/20181113041943/https://www.crunchconf.com/"
+ },
+ "Shrikanth Shankar": {
+  "file": "shrikanth-shankar.jpg",
+  "source": "https://web.archive.org/web/20180518024923im_/http://crunchconf.com/assets/speaker-shrikanth_shankar.jpg",
+  "page": "https://web.archive.org/web/20180518024923/http://crunchconf.com:80/2017/"
+ },
+ "Martin Kleppmann": {
+  "file": "martin-kleppmann.jpg",
+  "source": "https://web.archive.org/web/20150507112123im_/http://craft-conf.com/img/2015/speakers/MartinKleppmann.png",
+  "page": "https://web.archive.org/web/20150507112123/http://craft-conf.com/2015"
+ },
+ "Tamás Szabó": {
+  "file": "tamas-szabo.jpg",
+  "source": "https://craft-conf.com/images/2024/craft/speakers/520b52b9ddba8043810122e9298cb192.webp",
+  "page": "https://craft-conf.com/2024/speakers"
+ },
+ "Rizel Scarlett": {
+  "file": "rizel-scarlett.jpg",
+  "source": "https://craft-conf.com/images/2023/craft/speakers/1d55e405bd9e6557c3980954a70d7673.webp",
+  "page": "https://craft-conf.com/2023/speakers"
+ },
+ "Tobias Ahlin": {
+  "file": "tobias-ahlin.jpg",
+  "source": "https://compassaitechsummit.com/wp-content/uploads/2026/09/tobias_ahlin_talk.jpeg",
+  "page": "https://compassaitechsummit.com/schedule/"
+ },
+ "Douglas Creager": {
+  "file": "douglas-creager.jpg",
+  "source": "https://craft-conf.com/images/2022/craft/speakers/072d18c0cac8ec1575b8b6affb88e7d0.png",
+  "page": "https://craft-conf.com/2022/talks"
+ },
+ "Allison McMillan": {
+  "file": "allison-mcmillan.jpg",
+  "source": "https://stretchcon.com/images/2021/speakers/1634632974-AlisonMcMillan.jpg",
+  "page": "https://stretchcon.com/2021/speakers"
+ },
+ "Jovel Crisostomo": {
+  "file": "jovel-crisostomo.jpg",
+  "source": "https://craft-conf.com/images/2021/speakers/1620249284-JovelCrisostomo.jpg",
+  "page": "https://craft-conf.com/2021/schedule"
+ },
+ "Ashi Krishnan": {
+  "file": "ashi-krishnan.jpg",
+  "source": "https://craft-conf.com/images/2026/craft/speakers/456bc9f4cc99e7edf4ee09c37fe5fc5a.webp",
+  "page": "https://craft-conf.com/2026/speakers"
+ },
+ "Katrina Owen": {
+  "file": "katrina-owen.jpg",
+  "source": "https://craft-conf.com/images/2019/speakers/1555277626-KatrinaOwen.png",
+  "page": "https://craft-conf.com/2019/schedule"
+ },
+ "Lee Faus": {
+  "file": "lee-faus.jpg",
+  "source": "https://web.archive.org/web/20180518024923im_/http://crunchconf.com/assets/speaker-lee_faus.jpg",
+  "page": "https://web.archive.org/web/20180518024923/http://crunchconf.com:80/2017/"
+ },
+ "Frank Chen": {
+  "file": "frank-chen.jpg",
+  "source": "https://craft-conf.com/images/2023/craft/speakers/7997c31d14c153a97a8d55280cf8b561.webp",
+  "page": "https://craft-conf.com/2023/speakers"
+ },
+ "Maude Lemaire": {
+  "file": "maude-lemaire.jpg",
+  "source": "https://craft-conf.com/images/2021/speakers/1615646523-MaudeLemaire.jpg",
+  "page": "https://craft-conf.com/2021/schedule"
+ },
+ "Ananth Packkildurai": {
+  "file": "ananth-packkildurai.jpg",
+  "source": "https://web.archive.org/web/20181113041943im_/https://www.crunchconf.com/assets/speaker-ananth_packkildurai.png",
+  "page": "https://web.archive.org/web/20181113041943/https://www.crunchconf.com/"
+ },
+ "Valera Zakharov": {
+  "file": "valera-zakharov.jpg",
+  "source": "https://craft-conf.com/images/2017/speakers/ValeraZakharov.png",
+  "page": "https://craft-conf.com/2017/schedule"
+ },
+ "Supriya Srivatsa": {
+  "file": "supriya-srivatsa.jpg",
+  "source": "https://craft-conf.com/images/2023/craft/speakers/667dc86cc69cc415e00e0e8362ca0d42.webp",
+  "page": "https://craft-conf.com/2023/speakers"
+ },
+ "Sven Peters": {
+  "file": "sven-peters.jpg",
+  "source": "https://craft-conf.com/images/2023/craft/speakers/2f49c15f2a07b98aadb0d4813af47a4b.webp",
+  "page": "https://craft-conf.com/2023/speakers"
+ },
+ "Bart Szulc": {
+  "file": "bart-szulc.jpg",
+  "source": "https://craft-conf.com/images/2019/speakers/1555964357-BartSzulc.png",
+  "page": "https://craft-conf.com/2019/schedule"
+ },
+ "Kasia Balcerzak": {
+  "file": "kasia-balcerzak.jpg",
+  "source": "https://craft-conf.com/images/2019/speakers/1556093878-KasiaBalcerzak.png",
+  "page": "https://craft-conf.com/2019/schedule"
+ },
+ "Iccha Sethi": {
+  "file": "iccha-sethi.jpg",
+  "source": "https://craft-conf.com/images/2018/speakers/1514563994-IcchaSethi.png",
+  "page": "https://craft-conf.com/2018/schedule"
+ },
+ "Leo Kyrpychenko": {
+  "file": "leo-kyrpychenko.jpg",
+  "source": "https://craft-conf.com/images/2018/speakers/1518145762-LeoKyrpychenko.png",
+  "page": "https://craft-conf.com/2018/schedule"
+ },
+ "Chelsea Troy": {
+  "file": "chelsea-troy.jpg",
+  "source": "https://craft-conf.com/images/2026/craft/speakers/43ed6281e6e5e4630784aa9f9b92585c.webp",
+  "page": "https://craft-conf.com/2026/speakers"
+ },
+ "Daniel Stenberg": {
+  "file": "daniel-stenberg.jpg",
+  "source": "https://craft-conf.com/images/2017/speakers/DanielStenberg.png",
+  "page": "https://craft-conf.com/2017/schedule"
+ },
+ "Felix Klock": {
+  "file": "felix-klock.jpg",
+  "source": "https://craft-conf.com/images/2017/speakers/FelixKlock.png",
+  "page": "https://craft-conf.com/2017/schedule"
+ },
+ "Benjamin Bouvier": {
+  "file": "benjamin-bouvier.jpg",
+  "source": "https://web.archive.org/web/20150727075941im_/http://mloc-js.com/2015/themes/mlocjs/img/speakers/benjamin_bouvier.jpg",
+  "page": "https://web.archive.org/web/20150727075941/http://mloc-js.com/2015/"
+ },
+ "Bill Selman": {
+  "file": "bill-selman.jpg",
+  "source": "https://amuseconf.com/assets/amuse/2015/images/speaker-bill-sellman.jpg",
+  "page": "https://amuseconf.com/2015"
+ },
+ "Guillaume Marty": {
+  "file": "guillaume-marty.jpg",
+  "source": "https://web.archive.org/web/20150727075941im_/http://mloc-js.com/2015/themes/mlocjs/img/speakers/guillaume_marty.jpg",
+  "page": "https://web.archive.org/web/20150727075941/http://mloc-js.com/2015/"
+ },
+ "Eddy Bruel": {
+  "file": "eddy-bruel.jpg",
+  "source": "https://web.archive.org/web/20140327190236im_/http://mloc-js.com/2014/themes/mlocjs/img/speakers/eddy_bruel.jpg",
+  "page": "https://web.archive.org/web/20140327190236/http://mloc-js.com/2014/"
+ },
+ "Alon Zakai": {
+  "file": "alon-zakai.jpg",
+  "source": "https://web.archive.org/web/20140127110702im_/http://mloc-js.com/2013/img/speakers/speaker-alon-zakai-mozilla.jpg",
+  "page": "https://web.archive.org/web/20140127110702/http://mloc-js.com/2013/"
+ },
+ "Diogo Monica": {
+  "file": "diogo-monica.jpg",
+  "source": "https://craft-conf.com/images/2017/speakers/DiogoMonica.png",
+  "page": "https://craft-conf.com/2017/schedule"
+ },
+ "Amir Chaudhry": {
+  "file": "amir-chaudhry.jpg",
+  "source": "https://craft-conf.com/images/2016/speakers/AmirChaudhry.jpg",
+  "page": "https://craft-conf.com/2016/schedule"
+ },
+ "Jessie Frazelle": {
+  "file": "jessie-frazelle.jpg",
+  "source": "https://craft-conf.com/images/2016/speakers/JessieFrazelle.jpg",
+  "page": "https://craft-conf.com/2016/schedule"
+ },
+ "Jérôme Petazzoni": {
+  "file": "jerome-petazzoni.jpg",
+  "source": "https://craft-conf.com/images/2016/speakers/JeromePetazzoni.png",
+  "page": "https://craft-conf.com/2016/workshops"
+ },
+ "John Willis": {
+  "file": "john-willis.jpg",
+  "source": "https://web.archive.org/web/20150507112123im_/http://craft-conf.com/img/2015/speakers/JohnWillis.png",
+  "page": "https://web.archive.org/web/20150507112123/http://craft-conf.com/2015"
+ }
+}
