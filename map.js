@@ -18,7 +18,7 @@
   const avatar = n => faces[n]?.file
     ? `<img class="mc-face" src="${base}shared/people/${esc(faces[n].file)}" alt="" width="40" height="40" loading="lazy">`
     : `<span class="mc-face mc-initials" aria-hidden="true">${esc(initials(n))}</span>`;
-  const TC = hu ? { cos: 'cég', apps: 'előadói fellépés', top: 'Legtöbb előadó', of: 'az összes cégből' }
+  const TC = hu ? { cos: 'cég', apps: 'előadói fellépés', top: 'Top cégek', of: 'az összes cégből' }
                 : { cos: 'companies', co1: 'company', apps: 'speaker appearances', top: 'Top companies', of: 'of all companies' };
   const ctotal = Object.values(cdata).reduce((a, d) => a + d.n, 0);
   function renderCo(iso) {

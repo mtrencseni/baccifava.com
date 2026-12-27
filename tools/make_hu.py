@@ -506,7 +506,7 @@ rep('<p class="note">Google includes DeepMind and YouTube, Meta includes Faceboo
 # Copy-edited prose (current wording of index.html); tr() matches text whether or not '&' is escaped
 for en, hu in [
     ('Hi, I’m Médea. I started MLOC.JS in 2013 with 17 speakers, and then scaled CraftHub to 1,300+ speakers and 30,000+ attendees by 2026. Come meet the people who built CraftHub with me!',
-     f'Szia, Médea vagyok. 2013-ban 17 előadóval elindítottam az MLOC.JS-t, aztán 2026-ra 1{T}300+ előadóig és 30{T}000+ résztvevőig növeltem a CraftHubot. Gyere, ismerd meg azokat, akikkel együtt építettük fel!'),
+     f'Szia, Médea vagyok. 2013-ban 17 előadóval elindítottam az MLOC.JS-t, aztán 2026-ra 1{T}300+ előadóig és 30{T}000+ résztvevőig növeltem a CraftHubot. Gyere, ismerd meg azokat, akik velem együtt építették fel a CraftHubot!'),
     ('<p class="label">On stage</p>', '<p class="label">Színpadon</p>'),
     ('Hosting Craft, Compass, Stretch and Impact', 'Házigazdaként a Crafton, a Compasson, a Stretchen és az Impacton'),
     ('Médea on stage in her yellow Impact shirt, hosting Impact 2022', 'Médea sárga Impact-pólójában a színpadon, az Impact 2022 házigazdájaként'),
@@ -565,6 +565,72 @@ for en, hu in [
     ('On October 1 and 2, we held Compass AI & Tech Summit under the glass roof of Eiffel Art Studios, a former railway works. Compass reported 1,300+ attendees.',
      f'Október 1-jén és 2-án az Eiffel Műhelyház üvegteteje alatt, egy egykori vasúti műhelyben rendeztük meg a Compass AI & Tech Summitot. A Compass 1{T}300+ résztvevőről számolt be.'),
     ('Médea with the Craft 2026 crew in the hexagonal arch', 'Médea a Craft 2026 stábjával a hatszögletű kapuban'),
+]:
+    tr(en, hu)
+
+# Text review rounds 1-3 (current wording of index.html)
+rep('<p class="map-sum" data-mode="speakers">1,367 speakers from 45 countries. The United States had the most speakers, followed by Hungary and the United Kingdom.</p>',
+    f'<p class="map-sum" data-mode="speakers">1{T}367 előadó 45 országból. A legtöbb előadó az Egyesült Államokból érkezett, utána Magyarországról és az Egyesült Királyságból.</p>')
+rep('<p class="map-sum" data-mode="companies" hidden>873 companies from 44 countries sent speakers. Most are headquartered in the United States, the United Kingdom and Germany.</p>',
+    '<p class="map-sum" data-mode="companies" hidden>873 cég küldött előadót 44 országból. A legtöbbjük székhelye az Egyesült Államokban, az Egyesült Királyságban és Németországban van.</p>')
+rep('aria-label="Show on the map"', 'aria-label="Megjelenítés a térképen"')
+rep('data-map="speakers">Speakers</button>', 'data-map="speakers">Előadók</button>')
+rep('data-map="companies">Companies</button>', 'data-map="companies">Cégek</button>')
+rep('<em class="lab" data-mode="speakers">Speakers</em>', '<em class="lab" data-mode="speakers">Előadók</em>')
+rep('<em class="lab" data-mode="companies" hidden>Companies</em>', '<em class="lab" data-mode="companies" hidden>Cégek</em>')
+rep('<p class="chart-label">Top 15 countries by speakers</p>', '<p class="chart-label">Top 15 ország előadók szerint</p>')
+rep('<p class="chart-label">Top 15 countries by companies</p>', '<p class="chart-label">Top 15 ország cégek szerint</p>')
+rep('<p class="note">Hover or tap a country to see who came from there, or switch to companies.</p>',
+    '<p class="note">Vidd az egeret egy ország fölé, vagy koppints rá, és megmutatjuk, kik jöttek onnan. A cégeket is megnézheted.</p>')
+rep('>Timeline<', '>Idővonal<')
+rep('On October 5 and 6, we combined Stretch, Reinforce, Amuse, Crunch and Impact into <strong>Compass Tech Summit</strong>. The program covered engineering leadership, AI, UX, data and product management.',
+    'Október 5-én és 6-án összevontuk a Stretchet, a Reinforce-ot, az Amuse-t, a Crunchot és az Impactet: így lett a <strong>Compass Tech Summit</strong>. A program a mérnöki vezetést, az AI-t, a UX-et, az adatot és a termékmenedzsmentet ölelte fel.')
+for en, hu in [
+    ('Médea Baccifava’s photo essay on organizing tech conferences in Budapest, including MLOC.JS and RAMP with the Prezi team in 2013 and Craft and Compass today.',
+     'Médea Baccifava fotóesszéje a budapesti tech konferenciák szervezéséről, a Prezi csapatával 2013-ban rendezett MLOC.JS-től és RAMP-tól a mai Craftig és Compassig.'),
+    ('A hall full of people facing the Craft stage with its orange flower and craft letters',
+     'Zsúfolásig telt terem a Craft színpada előtt, a narancssárga virággal és a craft betűkkel'),
+    ('Each row links to the organizer’s attendance count.', 'Minden sor a szervező által közölt résztvevőszámra mutat.'),
+    ('We counted 31 appearances by speakers from ThoughtWorks, the most for any company. Speakers from Google, Microsoft, Meta, Amazon, Netflix and Apple made 86 appearances between them.',
+     'A ThoughtWorks előadói 31-szer léptek fel nálunk, ez a legtöbb az összes cég közül. A Google, a Microsoft, a Meta, az Amazon, a Netflix és az Apple előadói együtt 86 alkalommal léptek fel.'),
+    ('Prezi’s Budapest office has tall arched windows, a white vaulted ceiling and long rows of desks and plants',
+     'A Prezi budapesti irodája magas, íves ablakokkal, fehér boltíves mennyezettel, hosszú asztalsorokkal és növényekkel'),
+    ('Prezi’s Budapest office, where I helped plan our first conferences', 'A Prezi budapesti irodája, ahol segítettem megtervezni az első konferenciáinkat'),
+    ('We held MLOC.JS at Prezi’s House of Ideas in February. In April we were at Bálna Budapest, where Prezi and Ustream put on the first Craft, our conference on software development.',
+     'Februárban a Prezi House of Ideasben rendeztük az MLOC.JS-t. Áprilisban a Bálna Budapestben voltunk, ahol a Prezi és az Ustream megrendezte az első Craftot, a szoftverfejlesztésről szóló konferenciánkat.'),
+    ('Eric Evans, Douglas Crockford and Dan North spoke at Craft. That October, Prezi hosted Redefine, a design conference at the Uránia National Film Theatre.',
+     'A Crafton Eric Evans, Douglas Crockford és Dan North is előadott. Abban az évben októberben a Prezi az Uránia Nemzeti Filmszínházban rendezte meg a Redefine-t, egy designkonferenciát.'),
+    ('Two new conferences in October', 'Két új konferencia októberben'),
+    ('Steam locomotives lined up on the turntable in front of the roundhouse at the Hungarian Railway History Park',
+     'Gőzmozdonyok sorakoznak a fordítókorongon a körfűtőház előtt a Magyar Vasúttörténeti Parkban'),
+    ('The roundhouse at the Hungarian Railway History Park, Craft’s home since 2016',
+     'A körfűtőház a Magyar Vasúttörténeti Parkban, 2016 óta a Craft otthona'),
+    ('On October 29 we added a third conference at the railway park. Marty Cagan and Casey Winters spoke at Impact, our conference on product management. One ticket now covered Impact, Amuse and Crunch.',
+     'Október 29-én egy harmadik konferenciával bővültünk a vasúttörténeti parkban. Az Impacton, a termékmenedzsmentről szóló konferenciánkon Marty Cagan és Casey Winters is előadott. Egyetlen jeggyel immár az Impactre, az Amuse-ra és a Crunchra is be lehetett jutni.'),
+    ('Seven years after MLOC.JS, Gergely Hodicska, Károly Varga and I founded CraftHub. We set it up as an independent spin-off of Prezi and IBM Budapest Lab, formerly Ustream.',
+     'Hét évvel az MLOC.JS után Hodicska Gergellyel és Varga Károllyal megalapítottuk a CraftHubot. A Prezi és az IBM Budapest Lab (korábban Ustream) önálló spin-offjaként hoztuk létre.'),
+    ('Reinforce went online in March. Our first online Craft started on May 27, and the sessions ran into June. We also held CraftHack and Hack&Heal online for the first time.',
+     'Márciusban a Reinforce online költözött. Az első online Craftunk május 27-én kezdődött, és a program júniusba is átnyúlt. A CraftHacket és a Hack&Heal-t is ekkor rendeztük meg először online.'),
+    ('In June we were back at the railway park for Craft, miniature train rides and all. For the first time, people could join us there or online. We gave CraftHack and Hack&Heal participants the same choice.',
+     'Júniusban a Crafttal visszatértünk a vasúttörténeti parkba, kisvonatozással együtt. Először lehetett választani: a helyszínen vagy online tartani velünk. A CraftHack és a Hack&Heal résztvevői is ugyanígy választhattak.'),
+    ('Two attendees laughing together, one with a laptop', 'Két nevető résztvevő, egyiküknél laptop'),
+    ('Five conferences become Compass', 'Öt konferenciából lett a Compass'),
+    ('People smiling in the Compass audience', 'Mosolygó emberek a Compass közönségében'),
+    ('We held our tenth Craft at the railway museum, a decade after the first one at Bálna Budapest. Gergely Orosz, Kelly Shortridge and Richard Wiseman were among the speakers.',
+     'A tizedik Craftot a vasúti múzeumban rendeztük, tíz évvel azután, hogy az elsőt a Bálna Budapestben tartottuk. Az előadók között volt Gergely Orosz, Kelly Shortridge és Richard Wiseman.'),
+    ('We postponed the Compass summit and held two smaller sessions instead, one on AI in October and one on UX in November.',
+     'A Compass summitot elhalasztottuk, helyette két kisebb sessiont tartottunk: októberben egyet az AI-ról, novemberben egyet a UX-ről.'),
+    ('Compass returned as the AI & Data Summit. We spent November 12 on AI and November 13 on data. A separate UX session followed two weeks later.',
+     'A Compass AI & Data Summit néven tért vissza. November 12-e az AI-ról, november 13-a az adatról szólt. Két héttel később egy külön UX session következett.'),
+    ('Today we run two conferences, Craft and Compass. Craft reported 2,000+ attendees this year. We held the talks on June 4 and 5 at the Hungarian Railway Museum.',
+     f'Ma két konferenciát szervezünk, a Craftot és a Compasst. A Craft idén 2{T}000+ résztvevőről számolt be. Az előadásokat június 4-én és 5-én tartottuk a Magyar Vasúttörténeti Parkban.'),
+    ('The screen at Craft shows a speaker in a red hat', 'A Craft kivetítőjén egy piros kalapos előadó'),
+    ('On October 1 and 2, we held Compass AI & Tech Summit under the glass roof of Eiffel Art Studios, a former railroad workshop. Compass reported 1,300+ attendees.',
+     f'Október 1-jén és 2-án az Eiffel Műhelyház üvegteteje alatt, egy egykori vasúti javítóműhelyben rendeztük meg a Compass AI & Tech Summitot. A Compass 1{T}300+ résztvevőről számolt be.'),
+    ('I’m a co-founder of CraftHub and head of relationships. As part of the Prezi team, I helped organize MLOC.JS in Budapest in 2013.',
+     'A CraftHub társalapítója vagyok, és én felelek a kapcsolatokért. A Prezi csapatának tagjaként 2013-ban segítettem megszervezni Budapesten az MLOC.JS-t.'),
+    ('In 2020, Gergely Hodicska, Károly Varga and I founded CraftHub. When I say “we” here, I mean the team that’s put on these conferences with me since the beginning.',
+     '2020-ban Hodicska Gergellyel és Varga Károllyal megalapítottuk a CraftHubot. Amikor itt azt írom, hogy „mi”, azt a csapatot értem, amely a kezdetektől velem együtt rendezi ezeket a konferenciákat.'),
 ]:
     tr(en, hu)
 

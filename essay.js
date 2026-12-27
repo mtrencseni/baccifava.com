@@ -99,11 +99,10 @@ viewer.addEventListener('keydown', event => {
 });
 
 const covers = [
-  ['p75', 'Craft Conference, 2026'],
+  ['p74', 'Craft Conference, 2026'],
   ['p45', 'Craft Conference, 2023'],
   ['p41', 'Craft Conference, 2022'],
   ['p21', 'Compass, 2025'],
-  ['p72', 'Craft Conference, 2026'],
   ['p25', 'Compass, 2026']
 ];
 let cover = 0;
