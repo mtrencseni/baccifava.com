@@ -833,3 +833,22 @@ dialog:not(#viewer) .circle { border-color: #aaa }
   .print-wrap:hover .cta, .print-wrap:focus-within .cta { transform: rotate(0deg); margin-left: 0; margin-right: 0; margin-top: 0 }
 }
 @media (prefers-reduced-motion: reduce) { .cta, .print-wrap .print { transition: none } }
+/* Phones: full contact card beside the photo; a tap straightens both and zooms them in */
+@media (max-width: 600px) {
+  .print-wrap { left: auto; right: 16px; top: 16px; width: min(326px, calc(100vw - 52px)); display: flex; flex-direction: row-reverse; align-items: flex-start;
+    transform-origin: top right; transition: transform .35s cubic-bezier(.2,.8,.2,1) }
+  .print-wrap .print { width: 118px; flex: none; transform: rotate(3deg) }
+  .cta { flex: 1; min-width: 0; grid-auto-flow: row; justify-content: stretch; align-items: start; gap: .3em; margin: 26px -8px 0 0;
+    padding: 1.2em .75em .7em; font-size: 10.5px; transform: rotate(-3deg) }
+  .cta-title { font-size: 1.95em; margin: 0 0 .1em }
+  .cta a, .cta a:not(:first-of-type) { display: flex; min-height: 24px }
+  .cta a span { display: inline; overflow: visible; white-space: nowrap }
+  .cover { padding-top: 200px }
+  .print-wrap.zoom { transform: scale(1.12); z-index: 5 }
+  .print-wrap.zoom .print { transform: rotate(0deg) }
+  .print-wrap.zoom .cta { transform: rotate(0deg); margin-right: 0; margin-top: 0; align-self: stretch; align-content: center }
+}
+@media (max-width: 600px) and (prefers-reduced-motion: reduce) { .print-wrap { transition: none } }
+/* About links in the menu */
+.menu-about { display: flex; flex-wrap: wrap; gap: .4em 1.6em; padding: 14px var(--pad) 18px; border-bottom: 1px solid var(--line) }
+.menu-about a.out { margin-top: 0; font-size: clamp(15px, 2.4vw, 18px) }

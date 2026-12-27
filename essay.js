@@ -38,9 +38,20 @@ function openDialog(dialog) {
   dialog.scrollTop = 0;
 }
 
+// On touch screens a tap on the cover photo straightens it and the contact note and zooms them in,
+// instead of opening About (About and its links are in the menu).
+const touch = matchMedia('(hover: none)');
+const printWrap = find('.print-wrap');
 all('[data-open]').forEach(button => {
-  button.addEventListener('click', () => openDialog(document.getElementById(button.dataset.open)));
+  button.addEventListener('click', () => {
+    if (touch.matches && button.classList.contains('print')) { printWrap.classList.toggle('zoom'); return; }
+    openDialog(document.getElementById(button.dataset.open));
+  });
 });
+document.addEventListener('click', event => {
+  if (printWrap && !printWrap.contains(event.target)) printWrap.classList.remove('zoom');
+});
+window.addEventListener('scroll', () => printWrap && printWrap.classList.remove('zoom'), { passive: true });
 all('[data-close], #overview a').forEach(button => {
   button.addEventListener('click', () => button.closest('dialog').close());
 });
