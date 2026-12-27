@@ -56,7 +56,7 @@ img { display: block; width: 100%; height: auto; object-fit: cover }
 }
 .name { color: var(--orange); gap: .48em; font-weight: 700; font-size: clamp(21px,1.68vw,30px); letter-spacing: -.055em }
 .star { color: var(--orange); width: 1.46em; height: 1.46em }
-.logo { color: var(--orange); width: min(3.8em, calc(var(--head) - 8px)); height: min(3.8em, calc(var(--head) - 8px)); flex: none }
+.logo { color: var(--orange); width: 1.5em; height: 1.5em; flex: none }
 .masthead nav a { display: flex; align-items: center }
 .masthead nav { gap: clamp(22px,2.7vw,56px) }
 .masthead button, .masthead nav a, footer > * { min-height: 44px }
@@ -733,3 +733,22 @@ dialog:not(#viewer) .circle { border-color: #aaa }
 .mc-people em { font: normal 11px var(--mono); color: var(--strong); white-space: nowrap }
 .mc-chips { display: flex; flex-wrap: wrap; gap: 6px }
 .mc-chips span { font-size: 12px; padding: 3px 9px; border-radius: 99px; background: var(--sunk); border: 1px solid var(--line) }
+/* "On every stage" strip of Médea hosting, right after the welcome (photos are 1024 px: never wider) */
+.stages { padding: clamp(40px, 5vw, 90px) var(--edge) 0 }
+.stages-head h2 { font-size: clamp(28px, 3.2vw, 56px); letter-spacing: -.05em; line-height: 1.05; margin: .2em 0 .7em; text-wrap: balance }
+.stage-strip { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--gap) }
+.stage-strip figure { margin: 0; min-width: 0 }
+.stage-strip img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; display: block; max-width: 1024px }
+.stage-strip figcaption { margin-top: 8px }
+@media (max-width: 860px) { .stage-strip { grid-template-columns: repeat(5, 70vw); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px } .stage-strip figure { scroll-snap-align: start } }
+/* Names list: avatar, who, what and when */
+.names a { align-items: center; justify-content: flex-start }
+.names .who { flex: 1; min-width: 0 }
+.names .why { display: block }
+.names .talk { display: block; margin-top: .45em; font-size: .82em; line-height: 1.35; color: var(--muted-c) }
+.names .talk q { color: var(--black); font-style: italic }
+.names .event { align-self: flex-start; margin-top: .5em }
+.avatar { flex: none; width: clamp(52px, 4.2vw, 72px); height: clamp(52px, 4.2vw, 72px); border-radius: 50%; overflow: hidden;
+  display: grid; place-items: center; background: var(--sunk); border: 2px solid var(--line); color: var(--strong);
+  font: 700 clamp(15px, 1.2vw, 20px) var(--mono); letter-spacing: 0 }
+.avatar img { width: 100%; height: 100%; object-fit: cover; display: block }

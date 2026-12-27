@@ -5,7 +5,7 @@ const years = all('.ruler a');
 const chapters = all('.chapter');
 const gallery = find('#gallery');
 const viewer = find('#viewer');
-const photos = all('figure');
+const photos = all('figure:has(img)');
 const thumbnails = find('.thumbnails');
 let currentYear = 0;
 let currentPhoto = 0;
@@ -99,6 +99,7 @@ viewer.addEventListener('keydown', event => {
 });
 
 const covers = [
+  ['p75', 'Craft Conference, 2026'],
   ['p45', 'Craft Conference, 2023'],
   ['p41', 'Craft Conference, 2022'],
   ['p21', 'Compass, 2025'],
