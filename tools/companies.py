@@ -1,0 +1,54 @@
+#!/usr/bin/env python3
+"""Generate the "Speakers from the companies you know" wall in index.html from speakers.csv.
+Counts people (not talks), using the company each speaker listed at that edition.
+Rewrites the block between <!-- companies:begin --> and <!-- companies:end -->."""
+import csv, re, collections, html, sys
+CSV = '/home/mtrencseni/writing/crafthub-research/data/speakers.csv'
+PAGE = sys.argv[1] if len(sys.argv) > 1 else '/home/mtrencseni/writing/baccifava-site/index.html'
+GROUPS = [
+  ('AI', [('OpenAI', r'openai'), ('Anthropic', r'anthropic'), ('NVIDIA', r'nvidia'), ('Databricks', r'databricks')]),
+  ('Big Tech', [('Google', r'google|deepmind|youtube'), ('Meta', r'facebook|\bmeta\b|instagram'), ('Apple', r'\bapple\b'),
+                ('Amazon', r'amazon|\baws\b'), ('Netflix', r'netflix'), ('Microsoft', r'microsoft'), ('Tesla', r'tesla')]),
+  ('Scale-ups', [('Stripe', r'stripe'), ('Airbnb', r'airbnb'), ('Spotify', r'spotify'), ('Uber', r'\buber\b'), ('Shopify', r'shopify'),
+                 ('Twitter', r'twitter'), ('LinkedIn', r'linkedin'), ('GitHub', r'github'), ('Slack', r'\bslack\b'), ('Atlassian', r'atlassian'),
+                 ('Mozilla', r'mozilla'), ('Docker', r'docker')]),
+]
+SHOW = 4
+rows = list(csv.DictReader(open(CSV)))
+def clean(n): return re.sub(r',?\s*(Ph\.?D|PhD|Phd)\.?$', '', n.strip()).replace('Dr. ', '')
+out = []
+for group, cos in GROUPS:
+    tiles = []
+    for name, pat in cos:
+        people = collections.OrderedDict()
+        for r in rows:
+            if re.search(pat, r['company'].lower()):
+                p = clean(r['name']); people.setdefault(p, set()).add((r['conference'], int(r['year'])))
+        if not people: continue
+        def last(p): return max(y for _, y in people[p])
+        order = sorted(people, key=lambda p: (-last(p), p))
+        def li(p):
+            by = collections.defaultdict(list)
+            for c, y in sorted(people[p], key=lambda x: (-x[1], x[0])): by[c].append(y)
+            ev = '; '.join(f"{c} {', '.join(map(str, sorted(set(ys), reverse=True)))}" for c, ys in by.items())
+            return f'<li><strong>{html.escape(p)}</strong> <span>{html.escape(ev)}</span></li>'
+        shown, rest = order[:SHOW], order[SHOW:]
+        more = (f'<details><summary>and {len(rest)} more</summary><ul>{"".join(li(p) for p in rest)}</ul></details>' if rest else '')
+        n = len(people)
+        tiles.append(f'<div class="co"><h4>{name}</h4><p class="co-n"><b>{n}</b> speaker{"s" if n != 1 else ""}</p><ul>{"".join(li(p) for p in shown)}</ul>{more}</div>')
+    out.append(f'<p class="co-group">{group}</p><div class="co-wall">{"".join(tiles)}</div>')
+block = ('<!-- companies:begin -->\n      <section class="chart known" aria-labelledby="known-title">\n'
+         '        <div class="split"><h3 id="known-title">From the companies you know</h3>'
+         '<p>Engineers, researchers and leaders from the AI labs, Big Tech and the best-known scale-ups came to Budapest to speak. '
+         'Most recent first, with the company each speaker listed at the time.</p></div>\n        '
+         + '\n        '.join(out) +
+         '\n      </section>\n      <!-- companies:end -->')
+h = open(PAGE).read()
+if '<!-- companies:begin -->' in h:
+    h = re.sub(r'<!-- companies:begin -->.*?<!-- companies:end -->', lambda m: block, h, flags=re.S)
+else:
+    anchor = '      <section class="chart split companies"'
+    assert anchor in h
+    h = h.replace(anchor, '      ' + block + '\n' + anchor, 1)
+open(PAGE, 'w').write(h)
+print('ok')
