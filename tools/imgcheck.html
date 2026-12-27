@@ -1,0 +1,47 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>image size check</title></head>
+<body>
+<!-- Loads one draft in a same-origin iframe at a given width, scrolls it through so lazy images load,
+     then lists every <img> (and CSS background image) shown larger than its natural size.
+     Usage: imgcheck.html?page=astra-1&w=1440   (result in <pre id="out"> when data-done="1") -->
+<iframe id="f" style="border:0"></iframe>
+<pre id="out"></pre>
+<script>
+const q = new URLSearchParams(location.search);
+const page = q.get("page"), w = +(q.get("w") || 1440), dpr = +(q.get("dpr") || 1);
+const f = document.getElementById("f");
+f.style.width = w + "px"; f.style.height = "900px";
+f.src = page ? "/" + page + "/" : "/";
+f.onload = async () => {
+  const d = f.contentDocument, win = f.contentWindow;
+  d.querySelectorAll("img[loading=lazy]").forEach(i => i.loading = "eager");
+  const H = d.documentElement.scrollHeight;
+  for (let y = 0; y < H; y += 600) { win.scrollTo(0, y); await new Promise(r => setTimeout(r, 120)); }
+  await Promise.all([...d.images].map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r; })));
+  const rows = [];
+  for (const i of d.images) {
+    const r = i.getBoundingClientRect();
+    if (!i.naturalWidth || r.width < 40) continue;
+    const cs = win.getComputedStyle(i);
+    // object-fit: cover crops; the needed source size is the larger of the two scale factors
+    const sx = r.width * dpr / i.naturalWidth, sy = r.height * dpr / i.naturalHeight;
+    const s = cs.objectFit === "cover" ? Math.max(sx, sy) : (cs.objectFit === "contain" ? Math.min(sx, sy) : sx);
+    if (s > 1.05) rows.push([s.toFixed(2), Math.round(r.width) + "x" + Math.round(r.height), i.naturalWidth + "x" + i.naturalHeight, (i.currentSrc || i.src).split("/").pop()]);
+  }
+  for (const el of d.querySelectorAll("*")) {
+    const bg = win.getComputedStyle(el).backgroundImage;
+    const m = bg && bg.match(/url\("?([^")]+)"?\)/);
+    if (!m || !/\.(jpe?g|png|webp)$/i.test(m[1])) continue;
+    const r = el.getBoundingClientRect(); if (r.width < 40) continue;
+    const im = new Image(); im.src = m[1]; await im.decode().catch(() => {});
+    if (!im.naturalWidth) continue;
+    const s = Math.max(r.width * dpr / im.naturalWidth, r.height * dpr / im.naturalHeight);
+    if (s > 1.05) rows.push([s.toFixed(2), Math.round(r.width) + "x" + Math.round(r.height), im.naturalWidth + "x" + im.naturalHeight, "(bg) " + m[1].split("/").pop()]);
+  }
+  rows.sort((a, b) => b[0] - a[0]);
+  const out = document.getElementById("out");
+  out.textContent = rows.length ? rows.map(r => r.join("  ")).join("\n") : "OK: no image is shown larger than its natural size";
+  out.dataset.done = "1";
+};
+</script>
+</body></html>

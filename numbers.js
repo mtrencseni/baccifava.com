@@ -53,7 +53,7 @@ const programs = [
   ["Compass", "2026", 63, 62, 8],
 ];
 
-// Selected per_year_primary counts from topics.json, 2013 through 2026.
+// Selected per_year_primary counts from topics.json, 2013 through 2026 (reversed below).
 const subjects = {
   'JavaScript / frontend': [20, 19, 12, 4, 6, 2, 4, 0, 5, 4, 4, 2, 1, 0],
   'Backend / scaling': [12, 7, 8, 13, 12, 15, 12, 3, 12, 8, 6, 3, 7, 6],
@@ -71,7 +71,9 @@ const colors = {
   'MLOC.JS': '#272726', RAMP: '#957251', Redefine: '#a3b638'
 };
 const brands = Object.keys(colors);
-const calendar = [...new Set(programs.map(row => Number(row[1].slice(0, 4))))];
+// Most recent first: the charts start with 2026.
+const calendar = [...new Set(programs.map(row => Number(row[1].slice(0, 4))))].sort((a, b) => b - a);
+for (const name in subjects) subjects[name].reverse();
 const key = name => `<i style="background:${colors[name]}" aria-hidden="true"></i>`;
 find('.legend').innerHTML = brands.map(name => `<span>${key(name)}${name}</span>`).join('');
 
