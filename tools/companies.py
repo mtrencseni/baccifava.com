@@ -6,10 +6,10 @@ import csv, re, collections, html, sys
 CSV = '/home/mtrencseni/writing/crafthub-research/data/speakers.csv'
 PAGE = sys.argv[1] if len(sys.argv) > 1 else '/home/mtrencseni/writing/baccifava-site/index.html'
 GROUPS = [
-  ('AI', [('OpenAI', r'openai'), ('Anthropic', r'anthropic'), ('NVIDIA', r'nvidia'), ('Databricks', r'databricks')]),
-  ('Big Tech', [('Google', r'google|deepmind|youtube'), ('Meta', r'facebook|\bmeta\b|instagram'), ('Apple', r'\bapple\b'),
-                ('Amazon', r'amazon|\baws\b'), ('Netflix', r'netflix'), ('Microsoft', r'microsoft'), ('Tesla', r'tesla')]),
-  ('Scale-ups', [('Stripe', r'stripe'), ('Airbnb', r'airbnb'), ('Spotify', r'spotify'), ('Uber', r'\buber\b'), ('Shopify', r'shopify'),
+  ('AI and Big Tech', [('OpenAI', r'openai'), ('Anthropic', r'anthropic'), ('NVIDIA', r'nvidia'), ('Google', r'google|deepmind|youtube'),
+                ('Meta', r'facebook|\bmeta\b|instagram'), ('Apple', r'\bapple\b'), ('Amazon', r'amazon|\baws\b'), ('Netflix', r'netflix'),
+                ('Microsoft', r'microsoft'), ('Tesla', r'tesla')]),
+  ('Scale-ups', [('Databricks', r'databricks'), ('Stripe', r'stripe'), ('Airbnb', r'airbnb'), ('Spotify', r'spotify'), ('Uber', r'\buber\b'), ('Shopify', r'shopify'),
                  ('Twitter', r'twitter'), ('LinkedIn', r'linkedin'), ('GitHub', r'github'), ('Slack', r'\bslack\b'), ('Atlassian', r'atlassian'),
                  ('Mozilla', r'mozilla'), ('Docker', r'docker')]),
 ]
