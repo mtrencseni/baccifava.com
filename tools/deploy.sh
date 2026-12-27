@@ -4,5 +4,5 @@
 # inherit a default ACL that gives medea write access too. -rlt (not -a) so those ACLs apply.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-rsync -rlt --delete --exclude-from=.deployignore ./ /var/www/baccifava.com/
+rsync -rlt --omit-dir-times --delete --exclude-from=.deployignore ./ /var/www/baccifava.com/
 echo "deployed $(git rev-parse --short HEAD)$(git diff --quiet || echo ' + uncommitted changes') to https://baccifava.com"
